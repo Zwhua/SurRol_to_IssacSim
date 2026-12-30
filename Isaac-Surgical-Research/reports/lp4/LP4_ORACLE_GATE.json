@@ -1,0 +1,160 @@
+{
+  "status": "PASS",
+  "release": true,
+  "checks": {
+    "layout_coverage": true,
+    "replay": true,
+    "her_contract": true,
+    "contacts": true,
+    "oracle": true,
+    "random": true
+  },
+  "limits": {
+    "source_development": "3B-RandomLayout-DDPGBC/configs/development_layouts.json",
+    "oracle_full_min": 27,
+    "oracle_total": 30,
+    "repeat_seeds": [
+      720001,
+      720007,
+      720013,
+      720019,
+      720025
+    ],
+    "pilot_count": 5,
+    "initial_eef_error_m": 0.001,
+    "initial_needle_speed_m_s": 0.015,
+    "repeat_marker_m": 0.0005,
+    "repeat_angle_rad": 0.03,
+    "reward_distance_m": 0.005,
+    "source_oracle_development": "30/30",
+    "source_oracle_sealed": "100/100",
+    "random_full_max": 0,
+    "terminate_below_mib": 1024,
+    "source_horizon": 50
+  },
+  "counts": {
+    "oracle": {
+      "n": 30,
+      "unique": 30,
+      "median_mm": 0.37007328024702846,
+      "mean_return": -39.1,
+      "approach": 30,
+      "aligned": 30,
+      "jaw_closed": 30,
+      "same_object_contact": 30,
+      "ever_grasp": 29,
+      "ever_lift": 29,
+      "is_success": 29,
+      "final": 29,
+      "hold5": 29,
+      "full": 29,
+      "ever_single": 0,
+      "categories": {
+        "central": {
+          "n": 14,
+          "full": 13,
+          "failures": {
+            "no_constraint": 1
+          }
+        },
+        "negative-outer": {
+          "n": 8,
+          "full": 8,
+          "failures": {}
+        },
+        "positive-outer": {
+          "n": 8,
+          "full": 8,
+          "failures": {}
+        }
+      },
+      "failures": {
+        "no_constraint": 1
+      }
+    },
+    "random": {
+      "n": 30,
+      "unique": 30,
+      "median_mm": 40.477681552420016,
+      "mean_return": -50.0,
+      "approach": 0,
+      "aligned": 0,
+      "jaw_closed": 30,
+      "same_object_contact": 0,
+      "ever_grasp": 0,
+      "ever_lift": 0,
+      "is_success": 0,
+      "final": 0,
+      "hold5": 0,
+      "full": 0,
+      "ever_single": 0,
+      "categories": {
+        "central": {
+          "n": 14,
+          "full": 0,
+          "failures": {
+            "no_approach": 14
+          }
+        },
+        "negative-outer": {
+          "n": 8,
+          "full": 0,
+          "failures": {
+            "no_approach": 8
+          }
+        },
+        "positive-outer": {
+          "n": 8,
+          "full": 0,
+          "failures": {
+            "no_approach": 8
+          }
+        }
+      },
+      "failures": {
+        "no_approach": 30
+      }
+    },
+    "oracle_repeat": {
+      "n": 5,
+      "unique": 5,
+      "median_mm": 0.38455308617361333,
+      "mean_return": -37.4,
+      "approach": 5,
+      "aligned": 5,
+      "jaw_closed": 5,
+      "same_object_contact": 5,
+      "ever_grasp": 5,
+      "ever_lift": 5,
+      "is_success": 5,
+      "final": 5,
+      "hold5": 5,
+      "full": 5,
+      "ever_single": 0,
+      "categories": {
+        "central": {
+          "n": 3,
+          "full": 3,
+          "failures": {}
+        },
+        "negative-outer": {
+          "n": 2,
+          "full": 2,
+          "failures": {}
+        }
+      },
+      "failures": {}
+    }
+  },
+  "resets": 65,
+  "repeat_resets": 5,
+  "other_policy_resets": 30,
+  "grasp_events": {
+    "authored": 34,
+    "layouts": 29,
+    "unsafe_authors": 0,
+    "release": {
+      "reset": 34
+    }
+  }
+}

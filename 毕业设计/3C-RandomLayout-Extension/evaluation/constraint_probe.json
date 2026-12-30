@@ -1,0 +1,26 @@
+[
+  {
+    "point": 20000,
+    "seed": 720022,
+    "removed": 2,
+    "warnings": 1,
+    "trace_exact": true,
+    "telemetry": "evaluation/constraint_probe_20000_720022.constraints.json"
+  },
+  {
+    "point": 25000,
+    "seed": 720003,
+    "removed": 1,
+    "warnings": 0,
+    "trace_exact": true,
+    "telemetry": "evaluation/constraint_probe_25000_720003.constraints.json"
+  },
+  {
+    "point": 30000,
+    "seed": 720014,
+    "removed": 2,
+    "warnings": 1,
+    "trace_exact": true,
+    "telemetry": "evaluation/constraint_probe_30000_720014.constraints.json"
+  }
+]

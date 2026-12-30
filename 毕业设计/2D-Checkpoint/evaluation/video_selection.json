@@ -1,0 +1,34 @@
+{
+  "videos": {
+    "historical_72413_15000_success": {
+      "case": "historical_15000",
+      "seed": 620001,
+      "label": "Historical 72413 15000 success"
+    },
+    "historical_72413_20000_failure": {
+      "case": "historical_20000",
+      "seed": 620001,
+      "label": "Historical 72413 20000 failure"
+    },
+    "last_72421_success": {
+      "case": "last_72421",
+      "seed": 650001,
+      "label": "2D last_72421 success"
+    },
+    "last_72422_success": {
+      "case": "last_72422",
+      "seed": 650001,
+      "label": "2D last_72422 success"
+    },
+    "best_72422_success": {
+      "case": "best_72422",
+      "seed": 650001,
+      "label": "2D best_72422 success"
+    },
+    "last_72423_success": {
+      "case": "last_72423",
+      "seed": 650001,
+      "label": "2D last_72423 success"
+    }
+  }
+}

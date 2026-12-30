@@ -1,0 +1,38 @@
+[
+  {
+    "point": 30000,
+    "seed": 720028,
+    "complete": true,
+    "final_mm": 2.0453094481218606,
+    "record": "evaluation/video_30000_720028_successful.json",
+    "video": "videos/30000_720028_successful.mp4",
+    "sha256": "67090fd067532da8b59502370663c64df0a92a2f35a60df45518fbf71c42c850",
+    "frames": 51,
+    "trace_exact": true,
+    "constraint_enumeration": "evaluation/video_30000_720028_successful.constraints.json"
+  },
+  {
+    "point": 30000,
+    "seed": 720018,
+    "complete": false,
+    "final_mm": 34.5237271496715,
+    "record": "evaluation/video_30000_720018_incomplete.json",
+    "video": "videos/30000_720018_incomplete.mp4",
+    "sha256": "1b29ad239a71442f169f167515f5aa470e10f5c9652a31033b5af74d04b0ca1b",
+    "frames": 51,
+    "trace_exact": true,
+    "constraint_enumeration": "evaluation/video_30000_720018_incomplete.constraints.json"
+  },
+  {
+    "point": 30000,
+    "seed": 720002,
+    "complete": true,
+    "final_mm": 1.712769991178071,
+    "record": "evaluation/video_30000_720002_successful.json",
+    "video": "videos/30000_720002_successful.mp4",
+    "sha256": "51ed4bbdf87f84a2e075d35cbebc13954e963b0078d104be1ef98e5804c0f6a5",
+    "frames": 51,
+    "trace_exact": true,
+    "constraint_enumeration": "evaluation/video_30000_720002_successful.constraints.json"
+  }
+]

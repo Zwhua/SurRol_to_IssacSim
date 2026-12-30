@@ -1,0 +1,26 @@
+{
+  "stage": "1A",
+  "engineering_checks_passed": true,
+  "environment_steps": 600,
+  "optimizer_update_pairs": 200,
+  "nonzero_exploration_steps": 500,
+  "inference_episodes_per_model": 3,
+  "video": {
+    "initial": {
+      "codec_name": "h264",
+      "width": 640,
+      "height": 480,
+      "duration": "10.200000",
+      "nb_frames": "51"
+    },
+    "trained": {
+      "codec_name": "h264",
+      "width": 640,
+      "height": 480,
+      "duration": "10.200000",
+      "nb_frames": "51"
+    }
+  },
+  "source_files_and_assets_verified": 240,
+  "scope": "Training/inference engineering check. Stage 1B learning-performance gate has not been run."
+}

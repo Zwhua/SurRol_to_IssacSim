@@ -1,0 +1,7 @@
+random B {'train': 1200, 'val': 30, 'test': 100, 'demo': 30}
+random I {'train': 1200, 'val': 30, 'test': 100, 'demo': 30}
+fixed B {'train': 1200, 'val': 3, 'test': 10, 'demo': 30}
+fixed I {'train': 1200, 'val': 3, 'test': 10, 'demo': 30}
+reach B {'train': 1200, 'val': 30, 'test': 100, 'demo': 0}
+reach I {'train': 1200, 'val': 30, 'test': 100, 'demo': 0}
+BC active min max 15077 15200

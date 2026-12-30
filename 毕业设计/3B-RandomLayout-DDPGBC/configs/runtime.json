@@ -1,0 +1,12 @@
+{
+  "python": "3.7.16",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-debian-trixie-sid",
+  "torch": "1.13.1+cpu",
+  "bullet_api": 202010061,
+  "packages": {
+    "gym": "0.15.6",
+    "numpy": "1.21.6",
+    "pybullet": "3.0.9",
+    "matplotlib": "3.5.3"
+  }
+}

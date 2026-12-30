@@ -1,0 +1,220 @@
+{
+  "best": 20000,
+  "ranking": [
+    20000,
+    15000,
+    10000,
+    5000
+  ],
+  "score": 11,
+  "native_endpoint": 11,
+  "late_regression": false,
+  "gate_met": false,
+  "stage_status": "出现完整成功，低于门槛（B）",
+  "by_policy": {
+    "Random": {
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "median_final_mm": 39.27999547845792,
+      "first_native_median": null
+    },
+    "Oracle": {
+      "counts": [
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "median_final_mm": 1.0585327473126953,
+      "first_native_median": 38.5
+    },
+    "Initial": {
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "median_final_mm": 39.054246495483255,
+      "first_native_median": null
+    },
+    "5000": {
+      "counts": [
+        17,
+        1,
+        8,
+        5,
+        7,
+        0,
+        0
+      ],
+      "median_final_mm": 37.863815986923875,
+      "first_native_median": null
+    },
+    "10000": {
+      "counts": [
+        30,
+        8,
+        27,
+        21,
+        17,
+        2,
+        1
+      ],
+      "median_final_mm": 33.39945127993866,
+      "first_native_median": 22
+    },
+    "15000": {
+      "counts": [
+        27,
+        7,
+        21,
+        15,
+        17,
+        9,
+        8
+      ],
+      "median_final_mm": 31.478811787607135,
+      "first_native_median": 16.5
+    },
+    "20000": {
+      "counts": [
+        29,
+        10,
+        21,
+        18,
+        17,
+        11,
+        11
+      ],
+      "median_final_mm": 32.65885330782646,
+      "first_native_median": 13.5
+    }
+  },
+  "failure_breakdown": {
+    "完整成功": 11,
+    "接近后未形成闭爪双指接触": 9,
+    "闭爪双指接触后未形成约束": 3,
+    "抬升后未达目标": 3,
+    "曾达标但末步失去目标": 3,
+    "约束抓取后未抬升": 1
+  },
+  "training": {
+    "method": "ddpgbc",
+    "seed": 73501,
+    "initial_weights_sha256": "53762ec63760dec3afb398c1f8aac21fa303a8cbd68c1110852f62edb9b376c5",
+    "demo_episodes": 30,
+    "demo_steps": 1500,
+    "online_steps": 20000,
+    "actor_changed_parameters": 138376,
+    "critic_changed_parameters": 137608,
+    "cycles": 15200,
+    "counts": {
+      "critic": 30400,
+      "rl_actor": 30400,
+      "bc_actor": 15200,
+      "bc_effective": 15154
+    },
+    "training_seconds": 1436.3222167680578,
+    "wall_seconds": 1821.6884806320013,
+    "peak_rss_mib": 1183.16796875,
+    "first": {
+      "approach": 72,
+      "grasped": 3744,
+      "lifted": 4211,
+      "aligned": 6813,
+      "success": 6885
+    },
+    "native_success_steps": 1499,
+    "stages": {
+      "approach": 273,
+      "aligned": 74,
+      "close_contact": 218,
+      "grasped": 183,
+      "lifted": 201,
+      "success": 95,
+      "grasp_then_goal": 93,
+      "stable": 31
+    },
+    "unique_training_layouts": 400,
+    "native_endpoint_episodes": 51,
+    "rebuilds": 137,
+    "config_sha256": "5caca1b3a8ba82b1e72896d10a2eb70edb627e4c68913d2d3f0b83a9157582ac"
+  },
+  "demonstration": {
+    "attempted": 30,
+    "episodes": 30,
+    "full_success": 30,
+    "transitions": 1500,
+    "unique_layouts": 30,
+    "qualified_seeds": [
+      710001,
+      710002,
+      710003,
+      710004,
+      710005,
+      710006,
+      710007,
+      710008,
+      710009,
+      710010,
+      710011,
+      710012,
+      710013,
+      710014,
+      710015,
+      710016,
+      710017,
+      710018,
+      710019,
+      710020,
+      710021,
+      710022,
+      710023,
+      710024,
+      710025,
+      710026,
+      710027,
+      710028,
+      710029,
+      710030
+    ],
+    "stages": {
+      "approach": 30,
+      "aligned": 30,
+      "close_contact": 30,
+      "grasped": 30,
+      "lifted": 30,
+      "success": 30,
+      "grasp_then_goal": 30,
+      "stable": 30
+    },
+    "files": {
+      "demonstrations/oracle_repository_format.npz": "e2a49e652cfe805f4d9ed7d57c45e72ffda6053427fcaa1aa82e83cbede17a81",
+      "demonstrations/oracle_numeric_transitions.npz": "9c41673b723c6161530c36fcef4842d9ae2e4de4d2b884fd73c7d0e5ff3d8ecc",
+      "demonstrations/physical_trajectories.json": "087c58eb3c909634e8c46e954ce6fb137de09591303f762e7152e370b984cb87"
+    }
+  },
+  "positive_q_probes": 16,
+  "validated_q_probes": 16,
+  "samples": {
+    "online": 1616155,
+    "mixed_demo": 329445,
+    "dedicated_demo": 1945600,
+    "mixed_her": 1556182,
+    "demo_her": 1555921
+  }
+}

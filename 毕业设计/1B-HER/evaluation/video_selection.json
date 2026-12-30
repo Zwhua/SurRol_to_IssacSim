@@ -1,0 +1,14 @@
+{
+  "success": {
+    "step": 20000,
+    "seed": 520025,
+    "success": true,
+    "held": true
+  },
+  "failure": null,
+  "transient": null,
+  "pure_ddpg_same_layout": {
+    "step": 20000,
+    "seed": 520025
+  }
+}

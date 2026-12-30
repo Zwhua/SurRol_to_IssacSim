@@ -1,0 +1,1 @@
+07 and 09 reuse the frozen LP3 figures. Sources: runs/lp3/policy-comparison.json and critics. Historical training wall times: runs/local/rl-extended-01/integrity.json; runs/lp2/ddpgbc-t2-01/integrity.json; runs/lp5/phase1-training.json. Isaac LP6 batch timing and memory: runs/lp6/resource-summary.json.

@@ -1,0 +1,32 @@
+{
+  "ddpg_failure": {
+    "file": "evaluation/ddpg_020000.json",
+    "seed": 620001,
+    "label": "DDPG 20,000 evaluation"
+  },
+  "ddpg_training_grasp": {
+    "group": "ddpg",
+    "seed": 724010183,
+    "label": "DDPG noisy training replay"
+  },
+  "her_failure": {
+    "file": "evaluation/her_020000.json",
+    "seed": 620001,
+    "label": "HER 20,000 evaluation"
+  },
+  "her_training_grasp": {
+    "group": "her",
+    "seed": 724010040,
+    "label": "HER noisy training replay"
+  },
+  "her_unguided_lift": {
+    "file": "evaluation/her_015000.json",
+    "seed": 620001,
+    "label": "HER 15,000 lift without grasp"
+  },
+  "oracle_grasp": {
+    "file": "evaluation/baseline_oracle.json",
+    "seed": 620001,
+    "label": "Oracle baseline"
+  }
+}

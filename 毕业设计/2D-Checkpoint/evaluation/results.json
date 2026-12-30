@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "complete_verified": true,
+  "layout_count": 1,
+  "original_stage_status": "PARTIAL",
+  "unique_models": 4,
+  "actual_test_episodes": 400,
+  "reused_models": 2,
+  "A_passing": 3,
+  "B_passing": 3,
+  "pair_counts": {
+    "72421": {
+      "A": {
+        "checkpoint": 20000,
+        "native": 100,
+        "stable": 100,
+        "median_final_mm": 2.9229679618043667,
+        "grasped": 100,
+        "lifted": 100,
+        "source": "last_72421",
+        "failure_counts": {
+          "完整成功": 100
+        }
+      },
+      "B": {
+        "checkpoint": 20000,
+        "native": 100,
+        "stable": 100,
+        "median_final_mm": 2.9229679618043667,
+        "grasped": 100,
+        "lifted": 100,
+        "source": "last_72421",
+        "failure_counts": {
+          "完整成功": 100
+        }
+      }
+    },
+    "72422": {
+      "A": {
+        "checkpoint": 20000,
+        "native": 100,
+        "stable": 100,
+        "median_final_mm": 1.5124218596883092,
+        "grasped": 100,
+        "lifted": 100,
+        "source": "last_72422",
+        "failure_counts": {
+          "完整成功": 100
+        }
+      },
+      "B": {
+        "checkpoint": 15000,
+        "native": 100,
+        "stable": 100,
+        "median_final_mm": 0.877761164031651,
+        "grasped": 100,
+        "lifted": 100,
+        "source": "best_72422",
+        "failure_counts": {
+          "完整成功": 100
+        }
+      }
+    },
+    "72423": {
+      "A": {
+        "checkpoint": 20000,
+        "native": 100,
+        "stable": 100,
+        "median_final_mm": 1.613672724654527,
+        "grasped": 100,
+        "lifted": 100,
+        "source": "last_72423",
+        "failure_counts": {
+          "完整成功": 100
+        }
+      },
+      "B": {
+        "checkpoint": 20000,
+        "native": 100,
+        "stable": 100,
+        "median_final_mm": 1.613672724654527,
+        "grasped": 100,
+        "lifted": 100,
+        "source": "last_72423",
+        "failure_counts": {
+          "完整成功": 100
+        }
+      }
+    }
+  },
+  "verified_video_count": 6
+}

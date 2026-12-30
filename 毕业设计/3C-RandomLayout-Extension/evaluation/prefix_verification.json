@@ -1,0 +1,17 @@
+{
+  "exact": true,
+  "point": 20000,
+  "training_episodes": 400,
+  "original_transitions": 20000,
+  "updates": 15200,
+  "model_sha256": {
+    "0": "53762ec63760dec3afb398c1f8aac21fa303a8cbd68c1110852f62edb9b376c5",
+    "5000": "440bc8b01476d6d2c7ffd373b838001a89ba4bd410a7704b1031fd7a1531fe93",
+    "10000": "e0dd206615a8ddc9957cb6ddb1c5c7df07f8f642b2d81737261fdbd1e9b4cb94",
+    "15000": "b2e7bc95099eee0dec1a481a6bdd9a065cf652bd0429ed93000473aacba2baf6",
+    "20000": "c85916d8281b0df1714c3b35977846706287354d19a3b4807a0fd113a0223c3b"
+  },
+  "verified_development_rollouts": 30,
+  "historical_validation_sha256": "7de8ded8ca0dde982c4f25faa5cfdecfb4740238358aba7137bc779d4a3307b9",
+  "replicated_validation_sha256": "20c6643ea1ef36331c27fd5bb549b47a4b30e18001b06aa988fdf08b297d8dfb"
+}

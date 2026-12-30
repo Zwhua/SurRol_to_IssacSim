@@ -1,0 +1,12 @@
+{
+  "25000": {
+    "inference_sha256": "2566b1ff913edb581a3ee2ba3ceccd4f0257806858efbc0b83c2f0fd154a7a4c",
+    "training_sha256": "ec7b4d33dd6d6f64d60c80426467d6985e4dd51e75f344cae48d6309cf4dc1e3",
+    "optimizer_steps": 38400
+  },
+  "30000": {
+    "inference_sha256": "70e9f1d18555ea8dd96c6ebb8051f522ab2c6bb27eaef38d5a44cd44e895aa1a",
+    "training_sha256": "73a6f45a6434c1064831c8077c32357c1a8fda714acc190376840bca9e6b25db",
+    "optimizer_steps": 46400
+  }
+}

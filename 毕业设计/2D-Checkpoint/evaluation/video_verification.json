@@ -1,0 +1,80 @@
+{
+  "historical_72413_15000_success": {
+    "sha256": "7623f48ef060a1103492318e111f3c217b228891385e780d3250adda9c5f02e8",
+    "exact_state_sequence": true,
+    "origin": {
+      "case": "historical_15000",
+      "seed": 620001,
+      "label": "Historical 72413 15000 success"
+    },
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "nb_frames": "51"
+  },
+  "historical_72413_20000_failure": {
+    "sha256": "cf62821b01bcf7a3e92e17220d43caeb8b93e7575abc01900d4c906adad2851f",
+    "exact_state_sequence": true,
+    "origin": {
+      "case": "historical_20000",
+      "seed": 620001,
+      "label": "Historical 72413 20000 failure"
+    },
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "nb_frames": "51"
+  },
+  "last_72421_success": {
+    "sha256": "5d4c4569912925375282bf0129a7261c858fa5541e199645c34085d272bc4521",
+    "exact_state_sequence": true,
+    "origin": {
+      "case": "last_72421",
+      "seed": 650001,
+      "label": "2D last_72421 success"
+    },
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "nb_frames": "51"
+  },
+  "last_72422_success": {
+    "sha256": "8f9b2abe27f435ac10677ec0fb423c9e5b7a1fc5464332ed0cfd2cae7c4f9352",
+    "exact_state_sequence": true,
+    "origin": {
+      "case": "last_72422",
+      "seed": 650001,
+      "label": "2D last_72422 success"
+    },
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "nb_frames": "51"
+  },
+  "best_72422_success": {
+    "sha256": "45d9a0ef8edface13866d28add33904869a8402d15f7ce51f6b6e5991da17331",
+    "exact_state_sequence": true,
+    "origin": {
+      "case": "best_72422",
+      "seed": 650001,
+      "label": "2D best_72422 success"
+    },
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "nb_frames": "51"
+  },
+  "last_72423_success": {
+    "sha256": "c66a5caad7e3bbd09e7f852b8269bac788646eb22799703afead838c636d415c",
+    "exact_state_sequence": true,
+    "origin": {
+      "case": "last_72423",
+      "seed": 650001,
+      "label": "2D last_72423 success"
+    },
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "nb_frames": "51"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "random": {
+    "by_seed": {},
+    "outside": 0,
+    "episode_verification": {}
+  },
+  "oracle": {
+    "by_seed": {},
+    "outside": 0,
+    "episode_verification": {}
+  },
+  "initial": {
+    "by_seed": {},
+    "outside": 0,
+    "episode_verification": {}
+  },
+  "trained": {
+    "by_seed": {
+      "730024": 1,
+      "730042": 6,
+      "730051": 3,
+      "730069": 1
+    },
+    "outside": 0,
+    "episode_verification": {
+      "730024": {
+        "warnings": 1,
+        "mismatch_steps": [],
+        "removed": 2,
+        "complete": false
+      },
+      "730042": {
+        "warnings": 6,
+        "mismatch_steps": [],
+        "removed": 4,
+        "complete": false
+      },
+      "730051": {
+        "warnings": 3,
+        "mismatch_steps": [],
+        "removed": 3,
+        "complete": false
+      },
+      "730069": {
+        "warnings": 1,
+        "mismatch_steps": [],
+        "removed": 2,
+        "complete": false
+      }
+    }
+  }
+}

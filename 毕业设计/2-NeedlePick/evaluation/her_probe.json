@@ -1,0 +1,21 @@
+{
+  "batch_size": 4096,
+  "relabeled": 3302,
+  "relabeled_reward_zero": 2572,
+  "original_target_zero": 395,
+  "unrelabeled_reward_zero": 79,
+  "virtual_zero_with_constraint": 348,
+  "virtual_zero_with_lift": 348,
+  "virtual_zero_without_constraint": 2224,
+  "compatible": true,
+  "source_steps": 100,
+  "oracle_steps_audit_only": 50,
+  "random_steps_audit_only": 50,
+  "samples_asarray_columns": [
+    "episode",
+    "step",
+    "future_or_minus1",
+    "training_reward",
+    "native_reward"
+  ]
+}

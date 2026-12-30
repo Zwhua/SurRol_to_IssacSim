@@ -1,0 +1,16 @@
+{
+  "demonstrations/oracle_repository_format.npz": "e2a49e652cfe805f4d9ed7d57c45e72ffda6053427fcaa1aa82e83cbede17a81",
+  "demonstrations/oracle_numeric_transitions.npz": "9c41673b723c6161530c36fcef4842d9ae2e4de4d2b884fd73c7d0e5ff3d8ecc",
+  "demonstrations/physical_trajectories.json": "087c58eb3c909634e8c46e954ce6fb137de09591303f762e7152e370b984cb87",
+  "audit.py": "51f7e4f5fe90a2e2d2f5adc24ea8f35ac9bf93767bb8597034d3e1d91cd6aef5",
+  "state.py": "57cf337f50ebc8bec351254a0baae3c9eb016c86a67a0f35deef1a5d379daf31",
+  "train_org.py": "efcb9624e06ea2008cee4f6fa84bfc08939bfadc31264ffcbfd247109d256c3b",
+  "evaluate_org.py": "872d013c32130984b22cd0dc55bf791d3e9957edfe5069ccc89096d32cf00077",
+  "org_adapter.py": "41700a07a066cbc342c138562d8b31524cfb4df8a037ee5f7ab2596abdf06b39",
+  "env.sh": "3ab546988b6c8b85b2b0a9c9ec904776d8c9450abfa65dc223c74d26ec79a120",
+  "EXPERIMENT_PROTOCOL.md": "9505051fdb4c71b0b82f6ac1d024846b59944eb271d28bfe3301e7886c5ed401",
+  "configs/protocol.json": "6f2fb70ebcd86bd43d30346f0065a4e32743e52038538dd357cdcc3bf2214ac2",
+  "configs/development_layouts.json": "587a592d33495d16b7aa5a7acb64aa31acf0e144335ef824881f8b2c3f8f8fe3",
+  "configs/extension_layouts.json": "1769e13f93a65f86efa32794164e22da4788970bacc156eb6d4a3ec2f098d3ae",
+  "demonstrations/manifest.json": "7fc935fd1589cf515a5fc86125a83c66827ad295abab6ca1c4f36b0435a336db"
+}

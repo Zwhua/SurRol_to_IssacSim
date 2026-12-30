@@ -1,0 +1,23 @@
+{
+  "source_development": "3B-RandomLayout-DDPGBC/configs/development_layouts.json",
+  "oracle_full_min": 27,
+  "oracle_total": 30,
+  "repeat_seeds": [
+    720001,
+    720007,
+    720013,
+    720019,
+    720025
+  ],
+  "pilot_count": 5,
+  "initial_eef_error_m": 0.001,
+  "initial_needle_speed_m_s": 0.015,
+  "repeat_marker_m": 0.0005,
+  "repeat_angle_rad": 0.03,
+  "reward_distance_m": 0.005,
+  "source_oracle_development": "30/30",
+  "source_oracle_sealed": "100/100",
+  "random_full_max": 0,
+  "terminate_below_mib": 1024,
+  "source_horizon": 50
+}

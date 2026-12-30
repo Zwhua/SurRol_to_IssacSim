@@ -1,0 +1,122 @@
+[
+  {
+    "episode": 1,
+    "seed": 20261225,
+    "steps": 50,
+    "action_source": "random_warmup",
+    "return": -50.0,
+    "ever_native_success": false,
+    "final_native_success": false,
+    "updates": 0
+  },
+  {
+    "episode": 2,
+    "seed": 20261226,
+    "steps": 50,
+    "action_source": "random_warmup",
+    "return": -50.0,
+    "ever_native_success": false,
+    "final_native_success": false,
+    "updates": 0
+  },
+  {
+    "episode": 3,
+    "seed": 20261227,
+    "steps": 50,
+    "action_source": "actor_with_gaussian_noise",
+    "return": -50.0,
+    "ever_native_success": false,
+    "final_native_success": false,
+    "updates": 20
+  },
+  {
+    "episode": 4,
+    "seed": 20261228,
+    "steps": 50,
+    "action_source": "actor_with_gaussian_noise",
+    "return": -50.0,
+    "ever_native_success": false,
+    "final_native_success": false,
+    "updates": 20
+  },
+  {
+    "episode": 5,
+    "seed": 20261229,
+    "steps": 50,
+    "action_source": "actor_with_gaussian_noise",
+    "return": -50.0,
+    "ever_native_success": false,
+    "final_native_success": false,
+    "updates": 20
+  },
+  {
+    "episode": 6,
+    "seed": 20261230,
+    "steps": 50,
+    "action_source": "actor_with_gaussian_noise",
+    "return": -50.0,
+    "ever_native_success": false,
+    "final_native_success": false,
+    "updates": 20
+  },
+  {
+    "episode": 7,
+    "seed": 20261231,
+    "steps": 50,
+    "action_source": "actor_with_gaussian_noise",
+    "return": -50.0,
+    "ever_native_success": false,
+    "final_native_success": false,
+    "updates": 20
+  },
+  {
+    "episode": 8,
+    "seed": 20261232,
+    "steps": 50,
+    "action_source": "actor_with_gaussian_noise",
+    "return": -50.0,
+    "ever_native_success": false,
+    "final_native_success": false,
+    "updates": 20
+  },
+  {
+    "episode": 9,
+    "seed": 20261233,
+    "steps": 50,
+    "action_source": "actor_with_gaussian_noise",
+    "return": -50.0,
+    "ever_native_success": false,
+    "final_native_success": false,
+    "updates": 20
+  },
+  {
+    "episode": 10,
+    "seed": 20261234,
+    "steps": 50,
+    "action_source": "actor_with_gaussian_noise",
+    "return": -50.0,
+    "ever_native_success": false,
+    "final_native_success": false,
+    "updates": 20
+  },
+  {
+    "episode": 11,
+    "seed": 20261235,
+    "steps": 50,
+    "action_source": "actor_with_gaussian_noise",
+    "return": -50.0,
+    "ever_native_success": false,
+    "final_native_success": false,
+    "updates": 20
+  },
+  {
+    "episode": 12,
+    "seed": 20261236,
+    "steps": 50,
+    "action_source": "actor_with_gaussian_noise",
+    "return": -50.0,
+    "ever_native_success": false,
+    "final_native_success": false,
+    "updates": 20
+  }
+]

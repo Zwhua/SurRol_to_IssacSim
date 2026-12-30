@@ -1,0 +1,80 @@
+{
+  "ddpgbc_72411_success": {
+    "sha256": "39a2a2fde17d3ce6a187238d535188da8dd05410f81cfd81dc6e0d5df9433cc1",
+    "exact_state_sequence": true,
+    "origin": {
+      "case": "ddpgbc_72411",
+      "seed": 630001,
+      "label": "DDPGBC 72411 success"
+    },
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "nb_frames": "51"
+  },
+  "ddpgbc_72412_success": {
+    "sha256": "70faa8a75f438a1a3be06fb71a4ed32a79499ac823b71323c70117d9b69ee083",
+    "exact_state_sequence": true,
+    "origin": {
+      "case": "ddpgbc_72412",
+      "seed": 630001,
+      "label": "DDPGBC 72412 success"
+    },
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "nb_frames": "51"
+  },
+  "ddpgbc_72413_failure": {
+    "sha256": "ca5c9b59cd7ad3500287100bda531b4221c89d0aa39001ddbc35e4ca082e012c",
+    "exact_state_sequence": true,
+    "origin": {
+      "case": "ddpgbc_72413",
+      "seed": 630001,
+      "label": "DDPGBC 72413 failure"
+    },
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "nb_frames": "51"
+  },
+  "oracle": {
+    "sha256": "37152c5639316a50c258105f45bd8264ecde3e8f663cddd2ee94481874db7db2",
+    "exact_state_sequence": true,
+    "origin": {
+      "case": "oracle",
+      "seed": 630001,
+      "label": "Oracle test replay"
+    },
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "nb_frames": "51"
+  },
+  "random": {
+    "sha256": "b4c42a918e00ebd48bd926b2c5cf5b192f31d1c00a4e2f41b5b020d9f35a8612",
+    "exact_state_sequence": true,
+    "origin": {
+      "case": "random",
+      "seed": 630001,
+      "label": "Random test replay"
+    },
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "nb_frames": "51"
+  },
+  "bc": {
+    "sha256": "97ed9d734fba112755f1b97179f40d554b0a6c950c835d3afb807d6ba04f120d",
+    "exact_state_sequence": true,
+    "origin": {
+      "case": "bc",
+      "seed": 630001,
+      "label": "BC-only test replay"
+    },
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "nb_frames": "51"
+  }
+}

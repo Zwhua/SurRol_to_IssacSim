@@ -1,0 +1,12 @@
+{
+  "expected": {
+    "critic_loss": 0.9958183169364929,
+    "actor_loss": 0.14610719680786133
+  },
+  "observed": {
+    "critic_loss": 0.9958183169364929,
+    "actor_loss": 0.14610719680786133
+  },
+  "uses_sampled_native_rewards": true,
+  "batch_size": 64
+}

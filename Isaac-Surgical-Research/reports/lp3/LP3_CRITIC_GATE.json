@@ -1,0 +1,200 @@
+{
+  "status": "BLOCKED",
+  "actor_release": false,
+  "limits": {
+    "minimum_mae_relative_gain": 0.1,
+    "minimum_accuracy": 0.8,
+    "minimum_non_tie_pairs": 12,
+    "minimum_independent_anchors": 8,
+    "minimum_per_critical_stage": 3,
+    "q_bound_tolerance": 0.05
+  },
+  "scores": [
+    {
+      "group": "V1",
+      "updates": 2000,
+      "checks": {
+        "frozen": true,
+        "finite": true,
+        "bounds": true,
+        "mc_gain": true,
+        "coverage": false,
+        "ranking": true,
+        "critical": false
+      },
+      "observed": {
+        "mc_mae": 14.012716293334961,
+        "v0_mae": 21.835371017456055,
+        "accuracy": 1.0,
+        "reliable_non_tie_pairs": 3,
+        "independent_layouts": 1,
+        "approach": {
+          "n": 0,
+          "anchors": 0,
+          "layouts": 0,
+          "correct": 0,
+          "accuracy": null,
+          "pair_wilson95": null,
+          "false_activation": 0,
+          "false_suppression": 0
+        },
+        "closing": {
+          "n": 3,
+          "anchors": 1,
+          "layouts": 1,
+          "correct": 3,
+          "accuracy": 1.0,
+          "pair_wilson95": [
+            0.43849391955098227,
+            1.0
+          ],
+          "false_activation": 0,
+          "false_suppression": 0
+        },
+        "critic_bounds": {
+          "min": -12.476557731628418,
+          "max": -4.750771999359131,
+          "above_zero": 0.0,
+          "below_source_lower": 0.0,
+          "allowed": true
+        },
+        "target_bounds": {
+          "min": -12.43646240234375,
+          "max": -4.452071189880371,
+          "above_zero": 0.0,
+          "below_source_lower": 0.0,
+          "allowed": true
+        }
+      },
+      "pass_gate": false
+    },
+    {
+      "group": "V2",
+      "updates": 100,
+      "checks": {
+        "frozen": true,
+        "finite": true,
+        "bounds": true,
+        "mc_gain": true,
+        "coverage": false,
+        "ranking": false,
+        "critical": false
+      },
+      "observed": {
+        "mc_mae": 8.50865650177002,
+        "v0_mae": 21.835371017456055,
+        "accuracy": 0.6666666666666666,
+        "reliable_non_tie_pairs": 3,
+        "independent_layouts": 1,
+        "approach": {
+          "n": 0,
+          "anchors": 0,
+          "layouts": 0,
+          "correct": 0,
+          "accuracy": null,
+          "pair_wilson95": null,
+          "false_activation": 0,
+          "false_suppression": 0
+        },
+        "closing": {
+          "n": 3,
+          "anchors": 1,
+          "layouts": 1,
+          "correct": 2,
+          "accuracy": 0.6666666666666666,
+          "pair_wilson95": [
+            0.2076549551264879,
+            0.9385096847238394
+          ],
+          "false_activation": 0,
+          "false_suppression": 1
+        },
+        "critic_bounds": {
+          "min": -47.31514358520508,
+          "max": -12.373506546020508,
+          "above_zero": 0.0,
+          "below_source_lower": 0.0,
+          "allowed": true
+        },
+        "target_bounds": {
+          "min": -3.7832322120666504,
+          "max": -1.7077419757843018,
+          "above_zero": 0.0,
+          "below_source_lower": 0.0,
+          "allowed": true
+        }
+      },
+      "pass_gate": false
+    },
+    {
+      "group": "V3",
+      "updates": 2000,
+      "checks": {
+        "frozen": true,
+        "finite": true,
+        "bounds": false,
+        "mc_gain": true,
+        "coverage": false,
+        "ranking": false,
+        "critical": false
+      },
+      "observed": {
+        "mc_mae": 12.683204650878906,
+        "v0_mae": 21.835371017456055,
+        "accuracy": 0.6666666666666666,
+        "reliable_non_tie_pairs": 3,
+        "independent_layouts": 1,
+        "approach": {
+          "n": 0,
+          "anchors": 0,
+          "layouts": 0,
+          "correct": 0,
+          "accuracy": null,
+          "pair_wilson95": null,
+          "false_activation": 0,
+          "false_suppression": 0
+        },
+        "closing": {
+          "n": 3,
+          "anchors": 1,
+          "layouts": 1,
+          "correct": 2,
+          "accuracy": 0.6666666666666666,
+          "pair_wilson95": [
+            0.2076549551264879,
+            0.9385096847238394
+          ],
+          "false_activation": 0,
+          "false_suppression": 1
+        },
+        "critic_bounds": {
+          "min": -68.6077651977539,
+          "max": 1.94962739944458,
+          "above_zero": 0.1599999964237213,
+          "below_source_lower": 0.0,
+          "allowed": false
+        },
+        "target_bounds": {
+          "min": -67.21439361572266,
+          "max": 0.3165096938610077,
+          "above_zero": 0.14000000059604645,
+          "below_source_lower": 0.0,
+          "allowed": false
+        }
+      },
+      "pass_gate": false
+    }
+  ],
+  "actor_steps": 0,
+  "before": {
+    "actor": "d04feefa3f57818f0d8d6eb44ce1cdaf55f256edefddd1ae45767e9d538b7dda",
+    "actor_target": "d04feefa3f57818f0d8d6eb44ce1cdaf55f256edefddd1ae45767e9d538b7dda",
+    "normalizer": "d7a377e55d8fe7cf3e921a8cc0525cc104a4183c79c71a421201349fdcdb3840"
+  },
+  "after": {
+    "actor": "d04feefa3f57818f0d8d6eb44ce1cdaf55f256edefddd1ae45767e9d538b7dda",
+    "actor_target": "d04feefa3f57818f0d8d6eb44ce1cdaf55f256edefddd1ae45767e9d538b7dda",
+    "normalizer": "d7a377e55d8fe7cf3e921a8cc0525cc104a4183c79c71a421201349fdcdb3840"
+  },
+  "numeric_postprocessing": "Read existing CPU checkpoints, no new optimizer steps"
+}

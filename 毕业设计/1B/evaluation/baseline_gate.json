@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "protocol_sha256": "14c59953cc94bfae5640694ef3484465d76a11a3f1c59d3c0f99b91658081044",
+  "unique_paired_layouts": 30,
+  "oracle_required": 27,
+  "oracle_success": 30
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "source": "20000",
+    "seed": 720006,
+    "complete": true,
+    "final_mm": 2.6245287299259163,
+    "first": {
+      "approach": 5,
+      "aligned": null,
+      "close_contact": 6,
+      "grasped": 7,
+      "lifted": 9,
+      "success": 13,
+      "grasp_then_goal": 13
+    },
+    "record": "evaluation/video_20000_720006_successful.json",
+    "video": "videos/20000_720006_successful.mp4",
+    "sha256": "e48fb379cf2a0137ba51b5ca89f456b3c1144044d499686b926e4b510720b8bd",
+    "frames": 51,
+    "trace_exact": true
+  },
+  {
+    "source": "20000",
+    "seed": 720004,
+    "complete": false,
+    "final_mm": 36.699073963300755,
+    "first": {
+      "approach": 9,
+      "aligned": 23,
+      "close_contact": 23,
+      "grasped": null,
+      "lifted": null,
+      "success": null,
+      "grasp_then_goal": null
+    },
+    "record": "evaluation/video_20000_720004_incomplete.json",
+    "video": "videos/20000_720004_incomplete.mp4",
+    "sha256": "bbcad7a32224ba8d885232d701f8268b31955f82f48951a3ca3603be1ba6591a",
+    "frames": 51,
+    "trace_exact": true
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "oracle_demo": {
+    "file": "demonstrations/physical_trajectories.json",
+    "seed": 621001,
+    "label": "Oracle demonstration"
+  },
+  "bc_independent": {
+    "file": "evaluation/bc_006000.json",
+    "seed": 620001,
+    "label": "BC independent evaluation"
+  },
+  "ddpgbc_independent": {
+    "file": "evaluation/ddpgbc_020000.json",
+    "seed": 620001,
+    "label": "DDPGBC independent evaluation"
+  },
+  "ddpgbc_first_training_grasp": {
+    "group": "ddpgbc",
+    "seed": 724010082,
+    "label": "DDPGBC noisy training replay"
+  },
+  "ddpgbc_training_native_goal": {
+    "group": "ddpgbc",
+    "seed": 724010172,
+    "label": "DDPGBC noisy training goal replay"
+  }
+}

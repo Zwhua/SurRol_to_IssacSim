@@ -1,0 +1,639 @@
+[
+  {
+    "step": 0,
+    "physical_ids": [],
+    "tracked_id": null,
+    "fingers": [
+      0,
+      0
+    ],
+    "native": false,
+    "stable": false
+  },
+  {
+    "step": 1,
+    "physical_ids": [],
+    "tracked_id": null,
+    "fingers": [
+      0,
+      0
+    ],
+    "native": false,
+    "stable": false
+  },
+  {
+    "step": 2,
+    "physical_ids": [],
+    "tracked_id": null,
+    "fingers": [
+      0,
+      0
+    ],
+    "native": false,
+    "stable": false
+  },
+  {
+    "step": 3,
+    "physical_ids": [],
+    "tracked_id": null,
+    "fingers": [
+      0,
+      0
+    ],
+    "native": false,
+    "stable": false
+  },
+  {
+    "step": 4,
+    "physical_ids": [],
+    "tracked_id": null,
+    "fingers": [
+      0,
+      0
+    ],
+    "native": false,
+    "stable": false
+  },
+  {
+    "step": 5,
+    "physical_ids": [],
+    "tracked_id": null,
+    "fingers": [
+      0,
+      0
+    ],
+    "native": false,
+    "stable": false
+  },
+  {
+    "step": 6,
+    "physical_ids": [],
+    "tracked_id": null,
+    "fingers": [
+      0,
+      0
+    ],
+    "native": false,
+    "stable": false
+  },
+  {
+    "step": 7,
+    "physical_ids": [],
+    "tracked_id": null,
+    "fingers": [
+      0,
+      0
+    ],
+    "native": false,
+    "stable": false
+  },
+  {
+    "step": 8,
+    "physical_ids": [],
+    "tracked_id": null,
+    "fingers": [
+      0,
+      0
+    ],
+    "native": false,
+    "stable": false
+  },
+  {
+    "step": 9,
+    "physical_ids": [],
+    "tracked_id": null,
+    "fingers": [
+      0,
+      0
+    ],
+    "native": false,
+    "stable": false
+  },
+  {
+    "step": 10,
+    "physical_ids": [],
+    "tracked_id": null,
+    "fingers": [
+      0,
+      0
+    ],
+    "native": false,
+    "stable": false
+  },
+  {
+    "step": 11,
+    "physical_ids": [],
+    "tracked_id": null,
+    "fingers": [
+      0,
+      0
+    ],
+    "native": false,
+    "stable": false
+  },
+  {
+    "step": 12,
+    "physical_ids": [],
+    "tracked_id": null,
+    "fingers": [
+      1,
+      1
+    ],
+    "native": false,
+    "stable": false
+  },
+  {
+    "step": 13,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      1
+    ],
+    "native": false,
+    "stable": false
+  },
+  {
+    "step": 14,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      2
+    ],
+    "native": false,
+    "stable": false
+  },
+  {
+    "step": 15,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      2
+    ],
+    "native": false,
+    "stable": false
+  },
+  {
+    "step": 16,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      2,
+      2
+    ],
+    "native": false,
+    "stable": false
+  },
+  {
+    "step": 17,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      1,
+      2
+    ],
+    "native": false,
+    "stable": false
+  },
+  {
+    "step": 18,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      1,
+      2
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 19,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      1,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 20,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      1,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 21,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      1,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 22,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      2,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 23,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      2,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 24,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      2,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 25,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      2,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 26,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      2,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 27,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      2,
+      4
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 28,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      4
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 29,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      4
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 30,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      4
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 31,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      4
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 32,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 33,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 34,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 35,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 36,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 37,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 38,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 39,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 40,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 41,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 42,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      4
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 43,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      4
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 44,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      4
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 45,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      4
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 46,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 47,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 48,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 49,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      3
+    ],
+    "native": true,
+    "stable": true
+  },
+  {
+    "step": 50,
+    "physical_ids": [
+      1
+    ],
+    "tracked_id": 1,
+    "fingers": [
+      3,
+      3
+    ],
+    "native": true,
+    "stable": true
+  }
+]

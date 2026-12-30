@@ -1,0 +1,40 @@
+{
+  "videos": {
+    "ddpgbc_72411_success": {
+      "case": "ddpgbc_72411",
+      "seed": 630001,
+      "label": "DDPGBC 72411 success"
+    },
+    "ddpgbc_72412_success": {
+      "case": "ddpgbc_72412",
+      "seed": 630001,
+      "label": "DDPGBC 72412 success"
+    },
+    "ddpgbc_72413_failure": {
+      "case": "ddpgbc_72413",
+      "seed": 630001,
+      "label": "DDPGBC 72413 failure"
+    },
+    "oracle": {
+      "case": "oracle",
+      "seed": 630001,
+      "label": "Oracle test replay"
+    },
+    "random": {
+      "case": "random",
+      "seed": 630001,
+      "label": "Random test replay"
+    },
+    "bc": {
+      "case": "bc",
+      "seed": 630001,
+      "label": "BC-only test replay"
+    }
+  },
+  "trajectory_pair": {
+    "case": "ddpgbc_72411",
+    "seed": 630001,
+    "label": "DDPGBC 72411 success",
+    "success": true
+  }
+}

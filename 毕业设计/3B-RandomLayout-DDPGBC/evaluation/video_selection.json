@@ -1,0 +1,32 @@
+[
+  {
+    "source": "20000",
+    "seed": 720006,
+    "complete": true,
+    "final_mm": 2.6245287299259163,
+    "first": {
+      "approach": 5,
+      "aligned": null,
+      "close_contact": 6,
+      "grasped": 7,
+      "lifted": 9,
+      "success": 13,
+      "grasp_then_goal": 13
+    }
+  },
+  {
+    "source": "20000",
+    "seed": 720004,
+    "complete": false,
+    "final_mm": 36.699073963300755,
+    "first": {
+      "approach": 9,
+      "aligned": 23,
+      "close_contact": 23,
+      "grasped": null,
+      "lifted": null,
+      "success": null,
+      "grasp_then_goal": null
+    }
+  }
+]

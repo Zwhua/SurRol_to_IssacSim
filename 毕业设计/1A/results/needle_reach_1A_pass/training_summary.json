@@ -1,0 +1,36 @@
+{
+  "pid": 8,
+  "episodes": 12,
+  "environment_steps": 600,
+  "optimizer_update_pairs": 200,
+  "parameter_changes": {
+    "actor": {
+      "l2": 4.491223335266113,
+      "max": 0.12721291184425354,
+      "changed_parameters": 122025
+    },
+    "critic": {
+      "l2": 3.3225440979003906,
+      "max": 0.15524303913116455,
+      "changed_parameters": 123099
+    }
+  },
+  "action_counts": {
+    "random_warmup": 100,
+    "actor_with_gaussian_noise": 500
+  },
+  "rewritten_goals": 0,
+  "demonstration_transitions": 0,
+  "oracle_blocked": true,
+  "timing": {
+    "wall_seconds": 27.507903519000138,
+    "cpu_seconds": 38.55558869,
+    "step_call_seconds": 10.629711082996437,
+    "reset_seconds": 14.843801835000477,
+    "update_seconds": 1.2361980840007618,
+    "step_calls_per_second": 56.445560496914695,
+    "updates_per_second": 161.78636950538805,
+    "end_to_end_steps_per_second": 21.81191305929842,
+    "peak_rss_mib": 1029.10546875
+  }
+}

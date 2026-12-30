@@ -1,0 +1,3432 @@
+{
+  "policy": "trained",
+  "trials": 1,
+  "unique_layouts": 1,
+  "recreated_after_activation": 0,
+  "wall_seconds": 15.935873563000001,
+  "checkpoint_sha256": "70e9f1d18555ea8dd96c6ebb8051f522ab2c6bb27eaef38d5a44cd44e895aa1a",
+  "stage_counts": {
+    "approach": 1,
+    "aligned": 0,
+    "close_contact": 1,
+    "grasped": 1,
+    "lifted": 1,
+    "success": 1,
+    "grasp_then_goal": 1,
+    "stable": 1
+  },
+  "final_native": 1,
+  "native_without_grasp_steps": 0,
+  "stable_grasp_only": 1,
+  "median_final_mm": 2.5293181826175926,
+  "median_nearest_mm": 2.2802151064476894,
+  "rows": [
+    {
+      "seed": 730048,
+      "layout": {
+        "observation": [
+          2.5,
+          0.25000000000000017,
+          3.6010000705718994,
+          -1.5707963267948966,
+          -2.3841857915707593e-07,
+          1.5707963267948968,
+          -4.730556803877745e-06,
+          2.715361140673865,
+          0.02005135494031301,
+          3.4219265430225563,
+          0.21536114067386514,
+          -0.22994864505968715,
+          -0.17907352754934314,
+          2.6803195476531982,
+          0.009837042540311813,
+          3.421919107437134,
+          -3.8178349500684395e-06,
+          -1.7600858785037687e-06,
+          0.28363176798022427
+        ],
+        "achieved_goal": [
+          2.6803195476531982,
+          0.009837042540311813,
+          3.421919107437134
+        ],
+        "desired_goal": [
+          2.771318453824869,
+          -0.0697935119657383,
+          3.5759999999999996
+        ],
+        "needle_position": [
+          2.715361140673865,
+          0.02005135494031301,
+          3.4219265430225563
+        ],
+        "needle_quaternion": [
+          -1.7689702559507821e-06,
+          -1.1437644441794172e-06,
+          0.14134101398078272,
+          0.9899609677974414
+        ],
+        "signature": "9e48ed019c1578e025e488266218468840d3aec86d393dc23801e4064baa2eb0"
+      },
+      "trace": [
+        {
+          "step": 1,
+          "action": [
+            0.9934201836585999,
+            -0.2790505290031433,
+            -0.1001640111207962,
+            0.08155140280723572,
+            -0.4335207939147949
+          ],
+          "reward": -1.0,
+          "success": false,
+          "goal_mm": 39.15879225515896,
+          "grasp_mm": 58.09666212029453,
+          "yaw_error_deg": 75.36903249212915,
+          "eef_world": [
+            2.549316167831421,
+            0.2361450642347339,
+            3.596012592315674
+          ],
+          "tip_world": [
+            2.54931640625,
+            0.2361452877521515,
+            3.5450127124786377
+          ],
+          "needle_world": [
+            2.715361151155369,
+            0.02005134274688446,
+            3.4220084206563435
+          ],
+          "needle_quaternion": [
+            -1.060705226214302e-07,
+            -6.902493189601297e-08,
+            0.14134101315676723,
+            0.9899609679173228
+          ],
+          "waypoint_world": [
+            2.6803195476531982,
+            0.009837030433118343,
+            3.4220082759857178
+          ],
+          "lift_mm": 0.017833709716796875,
+          "jaw_rad": 3.5440136362664353e-06,
+          "close": true,
+          "activated": -1,
+          "finger_counts": [
+            0,
+            0
+          ],
+          "finger_force": [
+            0.0,
+            0.0
+          ],
+          "bilateral": false,
+          "constraint": null,
+          "created": false,
+          "removed": false,
+          "approach": false,
+          "aligned": false,
+          "close_contact": false,
+          "grasped": false,
+          "lifted": false,
+          "stable_step": false,
+          "physical_constraint_ids": [],
+          "constraint_matches": true
+        },
+        {
+          "step": 2,
+          "action": [
+            0.9942230582237244,
+            -0.24468646943569183,
+            -0.06447874754667282,
+            0.09338840842247009,
+            -0.43924832344055176
+          ],
+          "reward": -1.0,
+          "success": false,
+          "goal_mm": 39.15852980914566,
+          "grasp_mm": 52.050043521648945,
+          "yaw_error_deg": 77.22416358403582,
+          "eef_world": [
+            2.59867262840271,
+            0.2239964306354525,
+            3.592797040939331
+          ],
+          "tip_world": [
+            2.598672866821289,
+            0.22399675846099854,
+            3.541797161102295
+          ],
+          "needle_world": [
+            2.715361150618246,
+            0.02005134333244754,
+            3.4220099316642707
+          ],
+          "needle_quaternion": [
+            -1.713444233066773e-07,
+            -5.485439380326553e-08,
+            0.1413410102969395,
+            0.9899609683256244
+          ],
+          "waypoint_world": [
+            2.6803195476531982,
+            0.009837031364440918,
+            3.4220099449157715
+          ],
+          "lift_mm": 0.018167495727539062,
+          "jaw_rad": 1.8439756577634424e-06,
+          "close": true,
+          "activated": -1,
+          "finger_counts": [
+            0,
+            0
+          ],
+          "finger_force": [
+            0.0,
+            0.0
+          ],
+          "bilateral": false,
+          "constraint": null,
+          "created": false,
+          "removed": false,
+          "approach": false,
+          "aligned": false,
+          "close_contact": false,
+          "grasped": false,
+          "lifted": false,
+          "stable_step": false,
+          "physical_constraint_ids": [],
+          "constraint_matches": true
+        },
+        {
+          "step": 3,
+          "action": [
+            0.9816616773605347,
+            -0.6089672446250916,
+            -0.06385983526706696,
+            0.15361057221889496,
+            -0.27756983041763306
+          ],
+          "reward": -1.0,
+          "success": false,
+          "goal_mm": 39.15852980914566,
+          "grasp_mm": 44.42354529612066,
+          "yaw_error_deg": 80.27542245300693,
+          "eef_world": [
+            2.64740252494812,
+            0.19376362860202812,
+            3.589608907699585
+          ],
+          "tip_world": [
+            2.6474032402038574,
+            0.19376258552074432,
+            3.5386087894439697
+          ],
+          "needle_world": [
+            2.715361149909316,
+            0.020051343339235025,
+            3.422009957129897
+          ],
+          "needle_quaternion": [
+            -1.6656374467134628e-07,
+            -6.876402681825101e-08,
+            0.1413410073761569,
+            0.9899609687426372
+          ],
+          "waypoint_world": [
+            2.6803195476531982,
+            0.009837031364440918,
+            3.4220099449157715
+          ],
+          "lift_mm": 0.018167495727539062,
+          "jaw_rad": 2.6005751097935047e-05,
+          "close": true,
+          "activated": -1,
+          "finger_counts": [
+            0,
+            0
+          ],
+          "finger_force": [
+            0.0,
+            0.0
+          ],
+          "bilateral": false,
+          "constraint": null,
+          "created": false,
+          "removed": false,
+          "approach": false,
+          "aligned": false,
+          "close_contact": false,
+          "grasped": false,
+          "lifted": false,
+          "stable_step": false,
+          "physical_constraint_ids": [],
+          "constraint_matches": true
+        },
+        {
+          "step": 4,
+          "action": [
+            0.6736477017402649,
+            -0.7450035214424133,
+            -0.11260618269443512,
+            0.11748921126127243,
+            0.05370625853538513
+          ],
+          "reward": -1.0,
+          "success": false,
+          "goal_mm": 39.15852980914566,
+          "grasp_mm": 37.25659273026874,
+          "yaw_error_deg": 82.60880664184619,
+          "eef_world": [
+            2.6808409690856934,
+            0.1567785739898683,
+            3.58400559425354
+          ],
+          "tip_world": [
+            2.6808419227600098,
+            0.1567782312631607,
+            3.533005475997925
+          ],
+          "needle_world": [
+            2.715361149284987,
+            0.02005134341493706,
+            3.422009957412027
+          ],
+          "needle_quaternion": [
+            -1.6741604869710826e-07,
+            -6.993975927723246e-08,
+            0.1413410044519218,
+            0.9899609691601426
+          ],
+          "waypoint_world": [
+            2.6803195476531982,
+            0.009837031364440918,
+            3.4220099449157715
+          ],
+          "lift_mm": 0.018167495727539062,
+          "jaw_rad": 0.6931508077407595,
+          "close": false,
+          "activated": -1,
+          "finger_counts": [
+            0,
+            0
+          ],
+          "finger_force": [
+            0.0,
+            0.0
+          ],
+          "bilateral": false,
+          "constraint": null,
+          "created": false,
+          "removed": false,
+          "approach": false,
+          "aligned": false,
+          "close_contact": false,
+          "grasped": false,
+          "lifted": false,
+          "stable_step": false,
+          "physical_constraint_ids": [],
+          "constraint_matches": true
+        },
+        {
+          "step": 5,
+          "action": [
+            0.2736669182777405,
+            -0.707807183265686,
+            -0.64017254114151,
+            -0.04101346805691719,
+            0.14271694421768188
+          ],
+          "reward": -1.0,
+          "success": false,
+          "goal_mm": 39.158529884901036,
+          "grasp_mm": 27.957600115863407,
+          "yaw_error_deg": 81.79421674153461,
+          "eef_world": [
+            2.694425582885742,
+            0.12164583057165154,
+            3.5522172451019287
+          ],
+          "tip_world": [
+            2.694425344467163,
+            0.12164633721113205,
+            3.5012171268463135
+          ],
+          "needle_world": [
+            2.7153611486837956,
+            0.02005134347223381,
+            3.4220099574089993
+          ],
+          "needle_quaternion": [
+            -1.6743349202883162e-07,
+            -6.991341932932754e-08,
+            0.14134100153071102,
+            0.9899609695772166
+          ],
+          "waypoint_world": [
+            2.6803195476531982,
+            0.009837032295763493,
+            3.4220099449157715
+          ],
+          "lift_mm": 0.018167495727539062,
+          "jaw_rad": 0.6984831919342207,
+          "close": false,
+          "activated": -1,
+          "finger_counts": [
+            0,
+            0
+          ],
+          "finger_force": [
+            0.0,
+            0.0
+          ],
+          "bilateral": false,
+          "constraint": null,
+          "created": false,
+          "removed": false,
+          "approach": false,
+          "aligned": false,
+          "close_contact": false,
+          "grasped": false,
+          "lifted": false,
+          "stable_step": false,
+          "physical_constraint_ids": [],
+          "constraint_matches": true
+        },
+        {
+          "step": 6,
+          "action": [
+            0.11403916776180267,
+            -0.8180193305015564,
+            -0.43883243203163147,
+            -0.14134672284126282,
+            0.11944101750850677
+          ],
+          "reward": -1.0,
+          "success": false,
+          "goal_mm": 39.158529884901036,
+          "grasp_mm": 19.153249358142983,
+          "yaw_error_deg": 78.98707683521071,
+          "eef_world": [
+            2.700087070465088,
+            0.08104095607996004,
+            3.530423164367676
+          ],
+          "tip_world": [
+            2.7000863552093506,
+            0.0810411274433136,
+            3.4794232845306396
+          ],
+          "needle_world": [
+            2.71536114808227,
+            0.0200513435292399,
+            3.4220099574095824
+          ],
+          "needle_quaternion": [
+            -1.674242433649628e-07,
+            -6.994292808526624e-08,
+            0.14134099860993227,
+            0.9899609699942287
+          ],
+          "waypoint_world": [
+            2.6803195476531982,
+            0.009837032295763493,
+            3.4220099449157715
+          ],
+          "lift_mm": 0.018167495727539062,
+          "jaw_rad": 0.6984783331094866,
+          "close": false,
+          "activated": -1,
+          "finger_counts": [
+            0,
+            0
+          ],
+          "finger_force": [
+            0.0,
+            0.0
+          ],
+          "bilateral": false,
+          "constraint": null,
+          "created": false,
+          "removed": false,
+          "approach": false,
+          "aligned": false,
+          "close_contact": false,
+          "grasped": false,
+          "lifted": false,
+          "stable_step": false,
+          "physical_constraint_ids": [],
+          "constraint_matches": true
+        },
+        {
+          "step": 7,
+          "action": [
+            -0.08602543920278549,
+            -0.3508566915988922,
+            -0.1843746304512024,
+            0.22842180728912354,
+            0.5421753525733948
+          ],
+          "reward": -1.0,
+          "success": false,
+          "goal_mm": 39.158529884901036,
+          "grasp_mm": 15.247241221881938,
+          "yaw_error_deg": 83.52295834325419,
+          "eef_world": [
+            2.695817232131958,
+            0.06362222135067008,
+            3.521268367767334
+          ],
+          "tip_world": [
+            2.695817708969116,
+            0.0636238306760788,
+            3.4702682495117188
+          ],
+          "needle_world": [
+            2.715361147487599,
+            0.020051343581016453,
+            3.422009957296526
+          ],
+          "needle_quaternion": [
+            -1.6665036591431645e-07,
+            -6.917298856602798e-08,
+            0.1413409956865612,
+            0.9899609704116112
+          ],
+          "waypoint_world": [
+            2.6803195476531982,
+            0.009837032295763493,
+            3.4220099449157715
+          ],
+          "lift_mm": 0.018167495727539062,
+          "jaw_rad": 0.6981148313958503,
+          "close": false,
+          "activated": -1,
+          "finger_counts": [
+            0,
+            0
+          ],
+          "finger_force": [
+            0.0,
+            0.0
+          ],
+          "bilateral": false,
+          "constraint": null,
+          "created": false,
+          "removed": false,
+          "approach": false,
+          "aligned": false,
+          "close_contact": false,
+          "grasped": false,
+          "lifted": false,
+          "stable_step": false,
+          "physical_constraint_ids": [],
+          "constraint_matches": true
+        },
+        {
+          "step": 8,
+          "action": [
+            -0.13346458971500397,
+            -0.06391295045614243,
+            -0.19354864954948425,
+            0.4434792101383209,
+            0.7708631753921509
+          ],
+          "reward": -1.0,
+          "success": false,
+          "goal_mm": 39.15852980914566,
+          "grasp_mm": 13.291465335349997,
+          "yaw_error_deg": 87.67039422103606,
+          "eef_world": [
+            2.689192771911621,
+            0.06044559553265588,
+            3.511659860610962
+          ],
+          "tip_world": [
+            2.689192771911621,
+            0.060446202754974365,
+            3.4606597423553467
+          ],
+          "needle_world": [
+            2.7153611481946855,
+            0.020051342315541055,
+            3.4220099321565502
+          ],
+          "needle_quaternion": [
+            -2.440349338159512e-10,
+            3.654856766465667e-10,
+            0.14134099544305878,
+            0.9899609704463935
+          ],
+          "waypoint_world": [
+            2.6803195476531982,
+            0.009837031364440918,
+            3.4220099449157715
+          ],
+          "lift_mm": 0.018167495727539062,
+          "jaw_rad": 0.6981085436822565,
+          "close": false,
+          "activated": -1,
+          "finger_counts": [
+            0,
+            0
+          ],
+          "finger_force": [
+            0.0,
+            0.0
+          ],
+          "bilateral": false,
+          "constraint": null,
+          "created": false,
+          "removed": false,
+          "approach": false,
+          "aligned": false,
+          "close_contact": false,
+          "grasped": false,
+          "lifted": false,
+          "stable_step": false,
+          "physical_constraint_ids": [],
+          "constraint_matches": true
+        },
+        {
+          "step": 9,
+          "action": [
+            -0.14731037616729736,
+            -0.16273409128189087,
+            -0.3761178255081177,
+            0.5167151093482971,
+            0.8065003156661987
+          ],
+          "reward": -1.0,
+          "success": false,
+          "goal_mm": 39.15852980914566,
+          "grasp_mm": 9.720180632522146,
+          "yaw_error_deg": 77.40905157089614,
+          "eef_world": [
+            2.681883811950684,
+            0.052362438291311264,
+            3.4929873943328857
+          ],
+          "tip_world": [
+            2.6818838119506836,
+            0.05236178636550903,
+            3.4419875144958496
+          ],
+          "needle_world": [
+            2.7153611481920468,
+            0.020051342313177303,
+            3.4220099321886113
+          ],
+          "needle_quaternion": [
+            -4.446491398870763e-12,
+            6.539967890405535e-12,
+            0.14134099544305878,
+            0.9899609704463935
+          ],
+          "waypoint_world": [
+            2.6803195476531982,
+            0.009837031364440918,
+            3.4220099449157715
+          ],
+          "lift_mm": 0.018167495727539062,
+          "jaw_rad": 0.6981105126879725,
+          "close": false,
+          "activated": -1,
+          "finger_counts": [
+            0,
+            0
+          ],
+          "finger_force": [
+            0.0,
+            0.0
+          ],
+          "bilateral": false,
+          "constraint": null,
+          "created": false,
+          "removed": false,
+          "approach": false,
+          "aligned": false,
+          "close_contact": false,
+          "grasped": false,
+          "lifted": false,
+          "stable_step": false,
+          "physical_constraint_ids": [],
+          "constraint_matches": true
+        },
+        {
+          "step": 10,
+          "action": [
+            -0.08093859255313873,
+            -0.2563949525356293,
+            -0.48625996708869934,
+            0.5107715129852295,
+            0.8139576315879822
+          ],
+          "reward": -1.0,
+          "success": false,
+          "goal_mm": 39.15852980914566,
+          "grasp_mm": 5.980355126124034,
+          "yaw_error_deg": 67.2653957564206,
+          "eef_world": [
+            2.677870988845825,
+            0.039631001651287245,
+            3.468846559524536
+          ],
+          "tip_world": [
+            2.677870512008667,
+            0.039630431681871414,
+            3.417846441268921
+          ],
+          "needle_world": [
+            2.715361148192001,
+            0.020051342313134768,
+            3.422009932189196
+          ],
+          "needle_quaternion": [
+            -1.1961771858851312e-13,
+            1.1976415632305941e-13,
+            0.1413409954430606,
+            0.9899609704463933
+          ],
+          "waypoint_world": [
+            2.6803195476531982,
+            0.009837031364440918,
+            3.4220099449157715
+          ],
+          "lift_mm": 0.018167495727539062,
+          "jaw_rad": 0.6981089950279888,
+          "close": false,
+          "activated": -1,
+          "finger_counts": [
+            0,
+            0
+          ],
+          "finger_force": [
+            0.0,
+            0.0
+          ],
+          "bilateral": false,
+          "constraint": null,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": false,
+          "grasped": false,
+          "lifted": false,
+          "stable_step": false,
+          "physical_constraint_ids": [],
+          "constraint_matches": true
+        },
+        {
+          "step": 11,
+          "action": [
+            0.01633162423968315,
+            -0.20295213162899017,
+            -0.25626301765441895,
+            0.2625899910926819,
+            -0.788806676864624
+          ],
+          "reward": -1.0,
+          "success": false,
+          "goal_mm": 39.15817731542474,
+          "grasp_mm": 5.00729942216226,
+          "yaw_error_deg": 42.08768257183872,
+          "eef_world": [
+            2.6781389713287354,
+            0.03329521417617809,
+            3.461024761199951
+          ],
+          "tip_world": [
+            2.677225351333618,
+            0.029456187039613724,
+            3.41017746925354
+          ],
+          "needle_world": [
+            2.7153716747642913,
+            0.020048748313304325,
+            3.422009518783577
+          ],
+          "needle_quaternion": [
+            2.7353973933994386e-06,
+            9.381554654957177e-06,
+            0.14122815359867086,
+            0.9899770747525491
+          ],
+          "waypoint_world": [
+            2.6803276538848877,
+            0.009842421859502792,
+            3.4220101833343506
+          ],
+          "lift_mm": 0.018215179443359375,
+          "jaw_rad": 0.5876490543448621,
+          "close": true,
+          "activated": -1,
+          "finger_counts": [
+            0,
+            0
+          ],
+          "finger_force": [
+            0.0,
+            0.0
+          ],
+          "bilateral": false,
+          "constraint": null,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": false,
+          "grasped": false,
+          "lifted": false,
+          "stable_step": false,
+          "physical_constraint_ids": [],
+          "constraint_matches": true
+        },
+        {
+          "step": 12,
+          "action": [
+            0.10047390311956406,
+            -0.32994887232780457,
+            0.3118380904197693,
+            -0.08644884824752808,
+            -0.9990348219871521
+          ],
+          "reward": -1.0,
+          "success": false,
+          "goal_mm": 36.2641406204685,
+          "grasp_mm": 3.559544555217243,
+          "yaw_error_deg": 41.10158070889417,
+          "eef_world": [
+            2.6831233501434326,
+            0.016914384439587704,
+            3.4765021800994873
+          ],
+          "tip_world": [
+            2.683112621307373,
+            0.016881728544831276,
+            3.425502300262451
+          ],
+          "needle_world": [
+            2.722472140704398,
+            0.008221238110762476,
+            3.4273586301182912
+          ],
+          "needle_quaternion": [
+            0.0005546133030591275,
+            0.05339234881844167,
+            0.11747187265150072,
+            0.9916397070647602
+          ],
+          "waypoint_world": [
+            2.687180519104004,
+            -0.0002739064220804721,
+            3.4312069416046143
+          ],
+          "lift_mm": 1.8575668334960938,
+          "jaw_rad": 0.3045639839112636,
+          "close": true,
+          "activated": -1,
+          "finger_counts": [
+            1,
+            2
+          ],
+          "finger_force": [
+            38.22561463702858,
+            37.64827864181933
+          ],
+          "bilateral": true,
+          "constraint": null,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": false,
+          "lifted": false,
+          "stable_step": false,
+          "physical_constraint_ids": [],
+          "constraint_matches": true
+        },
+        {
+          "step": 13,
+          "action": [
+            0.12368674576282501,
+            -0.14709694683551788,
+            0.376557320356369,
+            -0.19361087679862976,
+            -0.584198534488678
+          ],
+          "reward": -1.0,
+          "success": false,
+          "goal_mm": 32.8768721427912,
+          "grasp_mm": 3.162451234609605,
+          "yaw_error_deg": 40.509799375498694,
+          "eef_world": [
+            2.689268827438355,
+            0.009599848650395926,
+            3.4951987266540527
+          ],
+          "tip_world": [
+            2.689270496368408,
+            0.00960689689964056,
+            3.4441988468170166
+          ],
+          "needle_world": [
+            2.723888793195213,
+            -0.0005640592566962009,
+            3.4407401577235035
+          ],
+          "needle_quaternion": [
+            0.028687852283600032,
+            0.11526002007441584,
+            0.0742186401980145,
+            0.9901432867777054
+          ],
+          "waypoint_world": [
+            2.6887459754943848,
+            -0.006158076226711273,
+            3.448899507522583
+          ],
+          "lift_mm": 5.396080017089844,
+          "jaw_rad": 0.2934277206943234,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            2
+          ],
+          "finger_force": [
+            34.061470981198845,
+            33.58675471069437
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": true,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": false,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 14,
+          "action": [
+            0.25000834465026855,
+            -0.054234668612480164,
+            0.6132031083106995,
+            -0.2064838856458664,
+            -0.6336166858673096
+          ],
+          "reward": -1.0,
+          "success": false,
+          "goal_mm": 26.788567558572314,
+          "grasp_mm": 3.253599526731657,
+          "yaw_error_deg": 40.33043588202043,
+          "eef_world": [
+            2.701693058013916,
+            0.006875508464873059,
+            3.525667905807495
+          ],
+          "tip_world": [
+            2.7026848793029785,
+            0.006214063614606857,
+            3.474681854248047
+          ],
+          "needle_world": [
+            2.7362925158128193,
+            -0.006419251050657269,
+            3.472043142371395
+          ],
+          "needle_quaternion": [
+            0.025676664272088097,
+            0.1054753978296778,
+            0.03704221279297247,
+            0.9933999817978305
+          ],
+          "waypoint_world": [
+            2.7006943225860596,
+            -0.009298677556216717,
+            3.4795982837677
+          ],
+          "lift_mm": 11.535835266113281,
+          "jaw_rad": 0.2864798420527618,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            2
+          ],
+          "finger_force": [
+            43.014369720079834,
+            21.300861713019785
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": false,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 15,
+          "action": [
+            0.2580060064792633,
+            -0.1666882485151291,
+            0.7149729132652283,
+            -0.13450710475444794,
+            -0.6329147815704346
+          ],
+          "reward": -1.0,
+          "success": false,
+          "goal_mm": 19.817944242842,
+          "grasp_mm": 3.2849547059156152,
+          "yaw_error_deg": 40.26544053535796,
+          "eef_world": [
+            2.714507818222046,
+            -0.0014466563006861888,
+            3.561199903488159
+          ],
+          "tip_world": [
+            2.715876579284668,
+            -0.0024594466667622328,
+            3.510228157043457
+          ],
+          "needle_world": [
+            2.748596801925793,
+            -0.016668820098394183,
+            3.5079514361188218
+          ],
+          "needle_quaternion": [
+            0.02487217690535149,
+            0.10155630473176117,
+            0.01192108257818697,
+            0.9944473739597197
+          ],
+          "waypoint_world": [
+            2.7128500938415527,
+            -0.017711609601974487,
+            3.5152735710144043
+          ],
+          "lift_mm": 18.6708927154541,
+          "jaw_rad": 0.2847683091608024,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            2
+          ],
+          "finger_force": [
+            41.22562475273064,
+            25.073823190150623
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": false,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 16,
+          "action": [
+            0.407697856426239,
+            -0.32510602474212646,
+            0.927937924861908,
+            -0.13906674087047577,
+            -0.7320268154144287
+          ],
+          "reward": -1.0,
+          "success": false,
+          "goal_mm": 10.987345038833732,
+          "grasp_mm": 3.3145253736340705,
+          "yaw_error_deg": 40.217833796026575,
+          "eef_world": [
+            2.734741687774658,
+            -0.017657922580837926,
+            3.6073086261749268
+          ],
+          "tip_world": [
+            2.736328601837158,
+            -0.01897457428276539,
+            3.5563504695892334
+          ],
+          "needle_world": [
+            2.768106116649702,
+            -0.03482850476972799,
+            3.5544783131740574
+          ],
+          "needle_quaternion": [
+            0.025092665187750073,
+            0.09651385348319266,
+            -0.014220123119855231,
+            0.9949136758222075
+          ],
+          "waypoint_world": [
+            2.732288122177124,
+            -0.033962398767471313,
+            3.561480760574341
+          ],
+          "lift_mm": 27.912330627441406,
+          "jaw_rad": 0.2828856931231608,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            2
+          ],
+          "finger_force": [
+            41.56593769882936,
+            30.849943598355214
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": false,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 17,
+          "action": [
+            0.5295720100402832,
+            -0.6514111757278442,
+            0.6739156246185303,
+            -0.24851344525814056,
+            -0.3035118877887726
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 4.496939087850874,
+          "grasp_mm": 3.1323522987678163,
+          "yaw_error_deg": 40.22152356922986,
+          "eef_world": [
+            2.7609946727752686,
+            -0.05009663105010975,
+            3.64081072807312
+          ],
+          "tip_world": [
+            2.762267589569092,
+            -0.051268260926008224,
+            3.5898399353027344
+          ],
+          "needle_world": [
+            2.793194735349943,
+            -0.06957738332902012,
+            3.5860800486161684
+          ],
+          "needle_quaternion": [
+            0.03084123449794038,
+            0.09801896956002808,
+            -0.06047939167234902,
+            0.9928662261573691
+          ],
+          "waypoint_world": [
+            2.7576472759246826,
+            -0.06539648771286011,
+            3.5933010578155518
+          ],
+          "lift_mm": 34.276390075683594,
+          "jaw_rad": 0.2780090249416506,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            3
+          ],
+          "finger_force": [
+            46.06248298989752,
+            30.347187159170566
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 18,
+          "action": [
+            0.2300996482372284,
+            -0.14056208729743958,
+            -0.07546374946832657,
+            -0.1849869042634964,
+            -0.24520915746688843
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.825240272279597,
+          "grasp_mm": 3.135251654764426,
+          "yaw_error_deg": 40.23156360946536,
+          "eef_world": [
+            2.7723796367645264,
+            -0.05713143944740279,
+            3.637094259262085
+          ],
+          "tip_world": [
+            2.7733843326568604,
+            -0.058224163949489594,
+            3.586115837097168
+          ],
+          "needle_world": [
+            2.803013080061669,
+            -0.07872875111177667,
+            3.582166009793632
+          ],
+          "needle_quaternion": [
+            0.03659945916008053,
+            0.09778779396790843,
+            -0.09466868737023561,
+            0.9900181142644189
+          ],
+          "waypoint_world": [
+            2.767853021621704,
+            -0.07213958352804184,
+            3.589492082595825
+          ],
+          "lift_mm": 33.51459503173828,
+          "jaw_rad": 0.27686943242984813,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            3
+          ],
+          "finger_force": [
+            46.603532318244056,
+            28.228235514624323
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 19,
+          "action": [
+            0.16727931797504425,
+            0.005696258973330259,
+            -0.060381725430488586,
+            -0.11617884039878845,
+            -0.2065306305885315
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.2802151064476894,
+          "grasp_mm": 3.1441301129607253,
+          "yaw_error_deg": 40.31411862047832,
+          "eef_world": [
+            2.7806520462036133,
+            -0.05688457190990431,
+            3.6341187953948975
+          ],
+          "tip_world": [
+            2.7814366817474365,
+            -0.057801503688097,
+            3.5831332206726074
+          ],
+          "needle_world": [
+            2.8103318633846976,
+            -0.07980964868165578,
+            3.5788842963562413
+          ],
+          "needle_quaternion": [
+            0.04092631875626049,
+            0.09957731914102243,
+            -0.11599906257800056,
+            0.9873973928600243
+          ],
+          "waypoint_world": [
+            2.7755327224731445,
+            -0.07174689322710037,
+            3.586411952972412
+          ],
+          "lift_mm": 32.898569107055664,
+          "jaw_rad": 0.2796020994084606,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            3
+          ],
+          "finger_force": [
+            39.80049703867056,
+            22.024120634111465
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 20,
+          "action": [
+            0.07781458646059036,
+            0.030432678759098053,
+            -0.013412391766905785,
+            -0.054726481437683105,
+            -0.1626286804676056
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.482945111112972,
+          "grasp_mm": 3.1449743310873446,
+          "yaw_error_deg": 40.33602103611375,
+          "eef_world": [
+            2.784487009048462,
+            -0.055401001125573945,
+            3.633470296859741
+          ],
+          "tip_world": [
+            2.785177707672119,
+            -0.05625543370842934,
+            3.582482099533081
+          ],
+          "needle_world": [
+            2.813632045406245,
+            -0.07895836500584263,
+            3.5781428995928217
+          ],
+          "needle_quaternion": [
+            0.042931645434722034,
+            0.09977785832073656,
+            -0.12678996262512532,
+            0.9859642783522705
+          ],
+          "waypoint_world": [
+            2.7790298461914062,
+            -0.07014650106430054,
+            3.5857229232788086
+          ],
+          "lift_mm": 32.76076316833496,
+          "jaw_rad": 0.2806678576855338,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            38.6609749453988,
+            20.348189810468288
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 21,
+          "action": [
+            0.01594102755188942,
+            -0.0008000883390195668,
+            -0.011195890605449677,
+            -0.038163527846336365,
+            -0.13229157030582428
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.4631303383943015,
+          "grasp_mm": 3.144988057930237,
+          "yaw_error_deg": 40.34592203300255,
+          "eef_world": [
+            2.785252571105957,
+            -0.055463500320911185,
+            3.6329290866851807
+          ],
+          "tip_world": [
+            2.785883665084839,
+            -0.056281402707099915,
+            3.581939697265625
+          ],
+          "needle_world": [
+            2.8139968333862386,
+            -0.07946728354281282,
+            3.5775462378366876
+          ],
+          "needle_quaternion": [
+            0.04427454204844888,
+            0.09982097194782347,
+            -0.13458395271569148,
+            0.9848668428560342
+          ],
+          "waypoint_world": [
+            2.779546022415161,
+            -0.07011395692825317,
+            3.585158586502075
+          ],
+          "lift_mm": 32.64789581298828,
+          "jaw_rad": 0.28103783896751694,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            38.586893039960465,
+            19.492917412277126
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 22,
+          "action": [
+            0.010900960303843021,
+            0.0037317518144845963,
+            -0.0017471924657002091,
+            -0.03539130464196205,
+            -0.12697350978851318
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.4890940312395813,
+          "grasp_mm": 3.1448350867088686,
+          "yaw_error_deg": 40.352439732059146,
+          "eef_world": [
+            2.78576922416687,
+            -0.05529833957552882,
+            3.632855176925659
+          ],
+          "tip_world": [
+            2.7863619327545166,
+            -0.05609768629074097,
+            3.581864833831787
+          ],
+          "needle_world": [
+            2.8141457885413654,
+            -0.07971006662204064,
+            3.5774412224761547
+          ],
+          "needle_quaternion": [
+            0.045314954773179886,
+            0.09971018348464715,
+            -0.1417697751425977,
+            0.9838220189848264
+          ],
+          "waypoint_world": [
+            2.7798385620117188,
+            -0.06985843926668167,
+            3.585071563720703
+          ],
+          "lift_mm": 32.63049125671387,
+          "jaw_rad": 0.28130153514889483,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            38.39904855455176,
+            18.796695928709717
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 23,
+          "action": [
+            0.002246030606329441,
+            -0.0006634671008214355,
+            -0.0022089385893195868,
+            -0.035936109721660614,
+            -0.1220167726278305
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.4549817983090825,
+          "grasp_mm": 3.1441034587692713,
+          "yaw_error_deg": 40.351763728820295,
+          "eef_world": [
+            2.7858574390411377,
+            -0.05534933879971482,
+            3.6327569484710693
+          ],
+          "tip_world": [
+            2.7864248752593994,
+            -0.05614553019404411,
+            3.581766366958618
+          ],
+          "needle_world": [
+            2.813857507991178,
+            -0.0801637328791103,
+            3.5773288130394763
+          ],
+          "needle_quaternion": [
+            0.0461940646545731,
+            0.09947478954353282,
+            -0.14898537533087544,
+            0.9827381302124576
+          ],
+          "waypoint_world": [
+            2.77970027923584,
+            -0.06981102377176285,
+            3.584967613220215
+          ],
+          "lift_mm": 32.60970115661621,
+          "jaw_rad": 0.28114045257147247,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            38.67956890435704,
+            18.61569837109962
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 24,
+          "action": [
+            0.004964476451277733,
+            -0.00033295201137661934,
+            0.0006170351407490671,
+            -0.03488438203930855,
+            -0.11990723013877869
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.461708278347665,
+          "grasp_mm": 3.143634904291068,
+          "yaw_error_deg": 40.34956810603863,
+          "eef_world": [
+            2.786081552505493,
+            -0.0553821176290511,
+            3.632797956466675
+          ],
+          "tip_world": [
+            2.786627769470215,
+            -0.05617949366569519,
+            3.5818071365356445
+          ],
+          "needle_world": [
+            2.8137157453946835,
+            -0.08058077467294618,
+            3.577361496807827
+          ],
+          "needle_quaternion": [
+            0.04698804268065906,
+            0.09920277637472841,
+            -0.15592279601642273,
+            0.9816511675167545
+          ],
+          "waypoint_world": [
+            2.7797091007232666,
+            -0.06974760442972183,
+            3.585005283355713
+          ],
+          "lift_mm": 32.61723518371582,
+          "jaw_rad": 0.2808907720205211,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            38.959283181540385,
+            18.540154869482183
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 25,
+          "action": [
+            0.0022252053022384644,
+            -0.0011109113693237305,
+            -0.0006606847746297717,
+            -0.034645263105630875,
+            -0.11775898188352585
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.440561279821136,
+          "grasp_mm": 3.143314288302916,
+          "yaw_error_deg": 40.34452181095628,
+          "eef_world": [
+            2.7861692905426025,
+            -0.05545251443982102,
+            3.632775068283081
+          ],
+          "tip_world": [
+            2.7866933345794678,
+            -0.05625525861978531,
+            3.581784248352051
+          ],
+          "needle_world": [
+            2.8134340903418655,
+            -0.08102194451851666,
+            3.5773343279211867
+          ],
+          "needle_quaternion": [
+            0.04776689417780583,
+            0.09887713550218655,
+            -0.16273015670048177,
+            0.9805409384598509
+          ],
+          "waypoint_world": [
+            2.779581069946289,
+            -0.06971850991249084,
+            3.58497953414917
+          ],
+          "lift_mm": 32.61208534240723,
+          "jaw_rad": 0.28076214758835444,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            39.50812001079374,
+            18.525810875657168
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 26,
+          "action": [
+            0.004330039024353027,
+            -0.0009780499385669827,
+            0.0006071891984902322,
+            -0.03373552858829498,
+            -0.11591816693544388
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.4449417775907842,
+          "grasp_mm": 3.1431004754968086,
+          "yaw_error_deg": 40.343227113333384,
+          "eef_world": [
+            2.7863626480102544,
+            -0.05551481992006291,
+            3.632814407348633
+          ],
+          "tip_world": [
+            2.786865234375,
+            -0.05631620064377785,
+            3.5818231105804443
+          ],
+          "needle_world": [
+            2.8132732444446504,
+            -0.08143688857383337,
+            3.577363974715248
+          ],
+          "needle_quaternion": [
+            0.048527221382549425,
+            0.09862566345278277,
+            -0.16924706996529643,
+            0.9794250949416957
+          ],
+          "waypoint_world": [
+            2.779574394226074,
+            -0.06968545913696289,
+            3.585015058517456
+          ],
+          "lift_mm": 32.61919021606445,
+          "jaw_rad": 0.2805464585692333,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            39.77323321884461,
+            18.39573222872578
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 27,
+          "action": [
+            0.0030655653681606054,
+            -0.0006504220655187964,
+            -0.00021852506324648857,
+            -0.03333742916584015,
+            -0.11476306617259979
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.4358953812952198,
+          "grasp_mm": 3.143329841139976,
+          "yaw_error_deg": 40.339762980380236,
+          "eef_world": [
+            2.7864935398101807,
+            -0.05555995553731902,
+            3.632812261581421
+          ],
+          "tip_world": [
+            2.786977529525757,
+            -0.05636624991893768,
+            3.5818209648132324
+          ],
+          "needle_world": [
+            2.8130542242353718,
+            -0.081825317534353,
+            3.5773581765286675
+          ],
+          "needle_quaternion": [
+            0.04923168865992028,
+            0.09831587003792921,
+            -0.17561279717079506,
+            0.9782997372994776
+          ],
+          "waypoint_world": [
+            2.7795112133026123,
+            -0.06963721662759781,
+            3.5850107669830322
+          ],
+          "lift_mm": 32.61833190917969,
+          "jaw_rad": 0.2803441073484335,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            39.80012327751933,
+            18.215665570372618
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 28,
+          "action": [
+            0.004276375286281109,
+            -0.00146423967089504,
+            0.0008136539836414158,
+            -0.03254886344075203,
+            -0.11338314414024353
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.442175381199832,
+          "grasp_mm": 3.142619498385519,
+          "yaw_error_deg": 40.3378087005148,
+          "eef_world": [
+            2.78668475151062,
+            -0.05564480647444725,
+            3.6328611373901367
+          ],
+          "tip_world": [
+            2.787142753601074,
+            -0.05644327029585838,
+            3.58186936378479
+          ],
+          "needle_world": [
+            2.8128958335637484,
+            -0.08222631284601714,
+            3.5773922099653683
+          ],
+          "needle_quaternion": [
+            0.050025748525575,
+            0.09810649057894075,
+            -0.18174216225304096,
+            0.9771603386601042
+          ],
+          "waypoint_world": [
+            2.7795097827911377,
+            -0.06962075084447861,
+            3.5850541591644287
+          ],
+          "lift_mm": 32.627010345458984,
+          "jaw_rad": 0.2801796154615803,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            41.08444941152384,
+            18.293108252131248
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 29,
+          "action": [
+            0.0038142858538776636,
+            -0.0009641313808970153,
+            0.0010951240547001362,
+            -0.03171054273843765,
+            -0.11231990903615952
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.4498684733274403,
+          "grasp_mm": 3.1430315331948426,
+          "yaw_error_deg": 40.3359519398776,
+          "eef_world": [
+            2.7868533134460445,
+            -0.055704206228256004,
+            3.6329236030578613
+          ],
+          "tip_world": [
+            2.7872917652130127,
+            -0.056502535939216614,
+            3.5819318294525146
+          ],
+          "needle_world": [
+            2.812732812849848,
+            -0.08259759339803584,
+            3.577448400027016
+          ],
+          "needle_quaternion": [
+            0.05070645967763429,
+            0.09782834053917201,
+            -0.18763320018524182,
+            0.9760390632154827
+          ],
+          "waypoint_world": [
+            2.77950119972229,
+            -0.06959003210067749,
+            3.585113048553467
+          ],
+          "lift_mm": 32.6387882232666,
+          "jaw_rad": 0.2800034608120692,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            41.5011463342547,
+            18.5072056062253
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 30,
+          "action": [
+            0.003110716352239251,
+            -0.001433494035154581,
+            0.0009962912881746888,
+            -0.031051108613610268,
+            -0.11150345206260681
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.4513601132762886,
+          "grasp_mm": 3.1417107774528676,
+          "yaw_error_deg": 40.33466705135572,
+          "eef_world": [
+            2.786986827850342,
+            -0.05578657984733559,
+            3.632981061935425
+          ],
+          "tip_world": [
+            2.787397861480713,
+            -0.05656908452510834,
+            3.58198881149292
+          ],
+          "needle_world": [
+            2.812529407345867,
+            -0.08295932829520887,
+            3.5774844591025756
+          ],
+          "needle_quaternion": [
+            0.05152816407333579,
+            0.0976847570356396,
+            -0.19333631649162564,
+            0.9748967151834954
+          ],
+          "waypoint_world": [
+            2.7794549465179443,
+            -0.06956804543733597,
+            3.5851638317108154
+          ],
+          "lift_mm": 32.64894485473633,
+          "jaw_rad": 0.279819986568019,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            43.31275074238563,
+            18.768297568840804
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 31,
+          "action": [
+            0.0029859612695872784,
+            -0.0006726788124069571,
+            0.001853414112702012,
+            -0.03035818412899971,
+            -0.11053013056516647
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.466024337266015,
+          "grasp_mm": 3.1475204490941695,
+          "yaw_error_deg": 40.34037015465793,
+          "eef_world": [
+            2.7871134281158447,
+            -0.05583008751273133,
+            3.6330814361572266
+          ],
+          "tip_world": [
+            2.7875330448150635,
+            -0.05664723366498947,
+            3.58208966255188
+          ],
+          "needle_world": [
+            2.8123703862595586,
+            -0.08333903577366376,
+            3.577596050023422
+          ],
+          "needle_quaternion": [
+            0.05183348495493978,
+            0.09734143800076697,
+            -0.19884610110450598,
+            0.9738060188563765
+          ],
+          "waypoint_world": [
+            2.7794477939605713,
+            -0.06957097351551056,
+            3.585268020629883
+          ],
+          "lift_mm": 32.669782638549805,
+          "jaw_rad": 0.27996771046170266,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            40.46993050633925,
+            18.85563051287485
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 32,
+          "action": [
+            0.0029460403602570295,
+            -0.0025303734000772238,
+            8.206348866224289e-06,
+            -0.029630586504936218,
+            -0.10993886739015579
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.463864626628069,
+          "grasp_mm": 3.146787616865941,
+          "yaw_error_deg": 40.34620507483506,
+          "eef_world": [
+            2.787238597869873,
+            -0.055965162813663316,
+            3.633089780807495
+          ],
+          "tip_world": [
+            2.7876477241516113,
+            -0.0567832887172699,
+            3.5820980072021484
+          ],
+          "needle_world": [
+            2.812189520471223,
+            -0.08374836305062688,
+            3.5776005616741866
+          ],
+          "needle_quaternion": [
+            0.052400026476446336,
+            0.09709719880538756,
+            -0.2042468719015127,
+            0.9726816470602608
+          ],
+          "waypoint_world": [
+            2.7794229984283447,
+            -0.06961708515882492,
+            3.5852763652801514
+          ],
+          "lift_mm": 32.671451568603516,
+          "jaw_rad": 0.2807926862628434,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            39.88813332362455,
+            17.9243872482557
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 33,
+          "action": [
+            0.004822399467229843,
+            -0.0013953843154013157,
+            0.001549566281028092,
+            -0.028445707634091377,
+            -0.10820140689611435
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.4861759106879653,
+          "grasp_mm": 3.145750950951169,
+          "yaw_error_deg": 40.347050438177924,
+          "eef_world": [
+            2.78745698928833,
+            -0.05604360625147797,
+            3.633174419403076
+          ],
+          "tip_world": [
+            2.7878577709198,
+            -0.0568690225481987,
+            3.5821826457977295
+          ],
+          "needle_world": [
+            2.8121051699793442,
+            -0.0840861922523069,
+            3.577689035757257
+          ],
+          "needle_quaternion": [
+            0.052881936885353836,
+            0.09680771353164566,
+            -0.20947177638942968,
+            0.9715726129570991
+          ],
+          "waypoint_world": [
+            2.7794923782348633,
+            -0.06960318237543106,
+            3.5853636264801025
+          ],
+          "lift_mm": 32.68890380859375,
+          "jaw_rad": 0.28118567824788687,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            39.672793712072234,
+            17.443267315195456
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 34,
+          "action": [
+            0.0030719521455466747,
+            -0.0016241436824202538,
+            9.834859520196915e-05,
+            -0.028055276721715927,
+            -0.10658299922943115
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.486688323528329,
+          "grasp_mm": 3.14525476342715,
+          "yaw_error_deg": 40.343168335428054,
+          "eef_world": [
+            2.7875883579254155,
+            -0.05613330751657475,
+            3.6331870555877686
+          ],
+          "tip_world": [
+            2.787984609603882,
+            -0.056974682956933975,
+            3.582195520401001
+          ],
+          "needle_world": [
+            2.811933125865541,
+            -0.08443289022216625,
+            3.577714109022278
+          ],
+          "needle_quaternion": [
+            0.05327196750324422,
+            0.0964525253502447,
+            -0.21464289558613847,
+            0.970457333016909
+          ],
+          "waypoint_world": [
+            2.779475450515747,
+            -0.06960190832614899,
+            3.5853817462921143
+          ],
+          "lift_mm": 32.692527770996094,
+          "jaw_rad": 0.2811758583032689,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            39.63644664342041,
+            17.268791390358388
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 35,
+          "action": [
+            0.0034078850876539946,
+            -0.0018832936184480786,
+            0.0004922248772345483,
+            -0.027311069890856743,
+            -0.10534362494945526
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.492565226837685,
+          "grasp_mm": 3.1447387746863926,
+          "yaw_error_deg": 40.33938634339629,
+          "eef_world": [
+            2.787736415863037,
+            -0.05623576790094359,
+            3.6332192420959473
+          ],
+          "tip_world": [
+            2.78812575340271,
+            -0.05708984285593033,
+            3.582227945327759
+          ],
+          "needle_world": [
+            2.811781874776237,
+            -0.08478024186668708,
+            3.5777552163179096
+          ],
+          "needle_quaternion": [
+            0.05368822154170182,
+            0.09612372779764243,
+            -0.21966308732246415,
+            0.9693430413893408
+          ],
+          "waypoint_world": [
+            2.7794787883758545,
+            -0.06961318850517273,
+            3.5854179859161377
+          ],
+          "lift_mm": 32.69977569580078,
+          "jaw_rad": 0.2811327966959407,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            39.84449012190679,
+            17.20785427698864
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 36,
+          "action": [
+            0.002791360253468156,
+            -0.0018090478843078017,
+            0.00030251359567046165,
+            -0.026720130816102028,
+            -0.1043257936835289
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.4933130502402414,
+          "grasp_mm": 3.1441818801144445,
+          "yaw_error_deg": 40.33618324863168,
+          "eef_world": [
+            2.787853717803955,
+            -0.056334417313337104,
+            3.633241891860962
+          ],
+          "tip_world": [
+            2.7882344722747803,
+            -0.05719737336039543,
+            3.5822508335113525
+          ],
+          "needle_world": [
+            2.811604333668349,
+            -0.08511353265970571,
+            3.5777834856060324
+          ],
+          "needle_quaternion": [
+            0.05412956934167872,
+            0.09581763270518662,
+            -0.22455053157913601,
+            0.9682282942329179
+          ],
+          "waypoint_world": [
+            2.7794554233551025,
+            -0.06962074339389801,
+            3.5854432582855225
+          ],
+          "lift_mm": 32.704830169677734,
+          "jaw_rad": 0.28109371284904333,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            40.24454828688804,
+            17.525259786645975
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 37,
+          "action": [
+            0.002444732701405883,
+            -0.001923675648868084,
+            0.0005521103157661855,
+            -0.026347806677222252,
+            -0.10335388034582138
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.4938383613878923,
+          "grasp_mm": 3.1435761436855203,
+          "yaw_error_deg": 40.33372739989846,
+          "eef_world": [
+            2.787954092025757,
+            -0.05643862485885609,
+            3.63327693939209
+          ],
+          "tip_world": [
+            2.7883238792419434,
+            -0.05730636417865753,
+            3.5822858810424805
+          ],
+          "needle_world": [
+            2.8114120345725273,
+            -0.08544305361100162,
+            3.577820299444184
+          ],
+          "needle_quaternion": [
+            0.05459744870093354,
+            0.09554091422290763,
+            -0.22933464012434088,
+            0.9671073751884218
+          ],
+          "waypoint_world": [
+            2.7794177532196045,
+            -0.06963309645652771,
+            3.585479259490967
+          ],
+          "lift_mm": 32.7120304107666,
+          "jaw_rad": 0.2810535843497332,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            40.69634745601437,
+            17.750956540959542
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 38,
+          "action": [
+            0.002059042453765869,
+            -0.0019262991845607758,
+            0.0008314836886711419,
+            -0.026118122041225433,
+            -0.10240504890680313
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.4947745292500003,
+          "grasp_mm": 3.143362456887605,
+          "yaw_error_deg": 40.33101187017802,
+          "eef_world": [
+            2.7880353927612305,
+            -0.05654289200901974,
+            3.6333260536193848
+          ],
+          "tip_world": [
+            2.788395404815674,
+            -0.057417768985033035,
+            3.5823347568511963
+          ],
+          "needle_world": [
+            2.8112047458255778,
+            -0.085770110061366,
+            3.577872798713297
+          ],
+          "needle_quaternion": [
+            0.05503636644926868,
+            0.09524907445559433,
+            -0.2340417683172756,
+            0.9659829516437323
+          ],
+          "waypoint_world": [
+            2.7793657779693604,
+            -0.06964892894029617,
+            3.5855298042297363
+          ],
+          "lift_mm": 32.72213935852051,
+          "jaw_rad": 0.2809994049943308,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            41.027625907775,
+            17.75318904447349
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 39,
+          "action": [
+            0.0018224873347207904,
+            -0.002110684523358941,
+            0.0010397258447483182,
+            -0.025874322280287743,
+            -0.10139849036931992
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.49618157014964,
+          "grasp_mm": 3.1432726079588087,
+          "yaw_error_deg": 40.328338440717786,
+          "eef_world": [
+            2.7881052494049072,
+            -0.05665624886751158,
+            3.63338565826416
+          ],
+          "tip_world": [
+            2.7884552478790283,
+            -0.05753787234425545,
+            3.5823943614959717
+          ],
+          "needle_world": [
+            2.810988489565041,
+            -0.0861006512597699,
+            3.5779355770342955
+          ],
+          "needle_quaternion": [
+            0.055473258023310344,
+            0.09495591852105431,
+            -0.23867052187882537,
+            0.9648536019356466
+          ],
+          "waypoint_world": [
+            2.7793052196502686,
+            -0.069674551486969,
+            3.585590124130249
+          ],
+          "lift_mm": 32.73420333862305,
+          "jaw_rad": 0.28094987150444917,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            41.53975563131993,
+            18.134538834457192
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 40,
+          "action": [
+            0.001623328309506178,
+            -0.0021266136318445206,
+            0.0011251810938119888,
+            -0.025639507919549942,
+            -0.10043821483850479
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.497243052433658,
+          "grasp_mm": 3.1428228872966155,
+          "yaw_error_deg": 40.326356809484125,
+          "eef_world": [
+            2.788165330886841,
+            -0.05677032470703092,
+            3.6334495544433594
+          ],
+          "tip_world": [
+            2.788503885269165,
+            -0.05765408277511597,
+            3.582458257675171
+          ],
+          "needle_world": [
+            2.8107636430842473,
+            -0.08642190721125996,
+            3.5779990502487307
+          ],
+          "needle_quaternion": [
+            0.055941106687678405,
+            0.09469347736202499,
+            -0.2432179946265552,
+            0.96371611225375
+          ],
+          "waypoint_world": [
+            2.7792365550994873,
+            -0.06969793140888214,
+            3.5856540203094482
+          ],
+          "lift_mm": 32.74698257446289,
+          "jaw_rad": 0.2808972959455168,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            42.046386824995515,
+            18.35310958269617
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 41,
+          "action": [
+            0.0015517628053203225,
+            -0.002006205264478922,
+            0.0013462138595059514,
+            -0.02540951780974865,
+            -0.0994533970952034
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.5027029065464372,
+          "grasp_mm": 3.1468109643009634,
+          "yaw_error_deg": 40.32886667513754,
+          "eef_world": [
+            2.7882211208343506,
+            -0.056877676397561805,
+            3.6335248947143555
+          ],
+          "tip_world": [
+            2.7885608673095703,
+            -0.05778815969824791,
+            3.582534074783325
+          ],
+          "needle_world": [
+            2.810556210974345,
+            -0.08677165717420801,
+            3.5780823406487827
+          ],
+          "needle_quaternion": [
+            0.056209071315307745,
+            0.09439575918439026,
+            -0.24767835243549097,
+            0.9625930680639218
+          ],
+          "waypoint_world": [
+            2.7791848182678223,
+            -0.06975477933883667,
+            3.5857317447662354
+          ],
+          "lift_mm": 32.76252746582031,
+          "jaw_rad": 0.2809813178633771,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            40.29359491523354,
+            17.352412930128935
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 42,
+          "action": [
+            0.0011472548358142376,
+            -0.0026010714937001467,
+            0.0003388756886124611,
+            -0.025233956053853035,
+            -0.0987791121006012
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.49508837918241,
+          "grasp_mm": 3.1457758176523027,
+          "yaw_error_deg": 40.33076867894875,
+          "eef_world": [
+            2.7882573604583745,
+            -0.05701438710093498,
+            3.6335501670837402
+          ],
+          "tip_world": [
+            2.788581609725952,
+            -0.05791500210762024,
+            3.582559108734131
+          ],
+          "needle_world": [
+            2.8103095472998993,
+            -0.0871003105586857,
+            3.578096667958091
+          ],
+          "needle_quaternion": [
+            0.056768776285945226,
+            0.09421035315645665,
+            -0.25210166243416793,
+            0.9614293875241493
+          ],
+          "waypoint_world": [
+            2.779097080230713,
+            -0.06979714334011078,
+            3.5857534408569336
+          ],
+          "lift_mm": 32.76686668395996,
+          "jaw_rad": 0.28115298647745257,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            40.66139878810234,
+            17.445551324772254
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 43,
+          "action": [
+            0.002174270572140813,
+            -0.0015412087086588144,
+            0.0021489355713129044,
+            -0.02485322207212448,
+            -0.0974879041314125
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.508687224436674,
+          "grasp_mm": 3.14479711547473,
+          "yaw_error_deg": 40.330783833594225,
+          "eef_world": [
+            2.7883450984954834,
+            -0.057098373770713695,
+            3.6336653232574463
+          ],
+          "tip_world": [
+            2.7886557579040527,
+            -0.05799330025911331,
+            3.582674026489258
+          ],
+          "needle_world": [
+            2.8101177876936676,
+            -0.08737020425030863,
+            3.5782056466096464
+          ],
+          "needle_quaternion": [
+            0.0572762202839957,
+            0.0939956168078381,
+            -0.25643720245992896,
+            0.9602729923336482
+          ],
+          "waypoint_world": [
+            2.7790632247924805,
+            -0.06978701055049896,
+            3.585866928100586
+          ],
+          "lift_mm": 32.78956413269043,
+          "jaw_rad": 0.2811879221442591,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            41.28978491539151,
+            17.918540237154883
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 44,
+          "action": [
+            0.0012042386224493384,
+            -0.0018518485594540834,
+            0.001213683164678514,
+            -0.024786237627267838,
+            -0.09632781147956848
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.5095087593831886,
+          "grasp_mm": 3.1438771934395655,
+          "yaw_error_deg": 40.330487067146954,
+          "eef_world": [
+            2.7883851528167725,
+            -0.05719772726297356,
+            3.6337339878082275
+          ],
+          "tip_world": [
+            2.788682699203491,
+            -0.05808737501502037,
+            3.582742691040039
+          ],
+          "needle_world": [
+            2.8098793006583564,
+            -0.08765147201492292,
+            3.578268431249558
+          ],
+          "needle_quaternion": [
+            0.05777413464193394,
+            0.09378026809092255,
+            -0.2607256784631729,
+            0.9591087171291316
+          ],
+          "waypoint_world": [
+            2.7789838314056396,
+            -0.06979233771562576,
+            3.5859339237213135
+          ],
+          "lift_mm": 32.80296325683594,
+          "jaw_rad": 0.28118471058395067,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            41.79867047066059,
+            18.181489363144735
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 45,
+          "action": [
+            0.0014811771688982844,
+            -0.001913352869451046,
+            0.001599523238837719,
+            -0.024591386318206787,
+            -0.09523748606443405
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.5159029006564175,
+          "grasp_mm": 3.1433503212372753,
+          "yaw_error_deg": 40.329722291206856,
+          "eef_world": [
+            2.7884392738342285,
+            -0.05730019509792306,
+            3.633821964263916
+          ],
+          "tip_world": [
+            2.7887251377105713,
+            -0.058187976479530334,
+            3.5828304290771484
+          ],
+          "needle_world": [
+            2.8096589195535517,
+            -0.08793407012468735,
+            3.578353121567734
+          ],
+          "needle_quaternion": [
+            0.058228458131945465,
+            0.09355158922043125,
+            -0.26494499818655304,
+            0.9579466032894711
+          ],
+          "waypoint_world": [
+            2.7789220809936523,
+            -0.06980415433645248,
+            3.5860214233398438
+          ],
+          "lift_mm": 32.82046318054199,
+          "jaw_rad": 0.2811440895627675,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            41.66813822761094,
+            17.747370525290776
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 46,
+          "action": [
+            0.001185299246571958,
+            -0.0019773475360125303,
+            0.0012958694715052843,
+            -0.024451708421111107,
+            -0.09427934139966965
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.5185653967572987,
+          "grasp_mm": 3.1426165827090973,
+          "yaw_error_deg": 40.32909781839209,
+          "eef_world": [
+            2.788479089736939,
+            -0.05740590393543232,
+            3.633894920349121
+          ],
+          "tip_world": [
+            2.788753032684326,
+            -0.05829044058918953,
+            3.5829033851623535
+          ],
+          "needle_world": [
+            2.8094256274773457,
+            -0.08821356288279973,
+            3.5784221444443056
+          ],
+          "needle_quaternion": [
+            0.05868690111267513,
+            0.09332949143445803,
+            -0.2691056822661643,
+            0.9567797998695617
+          ],
+          "waypoint_world": [
+            2.778848171234131,
+            -0.06981781870126724,
+            3.5860936641693115
+          ],
+          "lift_mm": 32.83491134643555,
+          "jaw_rad": 0.281097144415936,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            41.920313601103395,
+            17.68320380728502
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 47,
+          "action": [
+            0.001152822282165289,
+            -0.0018048411002382636,
+            0.0013110453728586435,
+            -0.024269333109259605,
+            -0.0933971107006073
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.521822411484356,
+          "grasp_mm": 3.142229136938638,
+          "yaw_error_deg": 40.32791804036556,
+          "eef_world": [
+            2.788517713546753,
+            -0.05750312283635117,
+            3.6339688301086426
+          ],
+          "tip_world": [
+            2.788780927658081,
+            -0.05838745832443237,
+            3.582977056503296
+          ],
+          "needle_world": [
+            2.8091944849434007,
+            -0.08848278766193461,
+            3.5784945485349158
+          ],
+          "needle_quaternion": [
+            0.05911355155426949,
+            0.09308729458192982,
+            -0.2732057797494591,
+            0.9556144335041973
+          ],
+          "waypoint_world": [
+            2.778775930404663,
+            -0.06982573866844177,
+            3.586167335510254
+          ],
+          "lift_mm": 32.84964561462402,
+          "jaw_rad": 0.28104395047837266,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            41.702584410251134,
+            17.17437184242954
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 48,
+          "action": [
+            0.0009819200495257974,
+            -0.0017899773083627224,
+            0.001014814362861216,
+            -0.0241051334887743,
+            -0.09261496365070343
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.5239975886219845,
+          "grasp_mm": 3.1456379434378032,
+          "yaw_error_deg": 40.3265404155558,
+          "eef_world": [
+            2.788547277450562,
+            -0.057599294930696376,
+            3.634028673171997
+          ],
+          "tip_world": [
+            2.7888097763061523,
+            -0.05851081758737564,
+            3.5830373764038086
+          ],
+          "needle_world": [
+            2.8089687032838664,
+            -0.08878257470533756,
+            3.578567747709326
+          ],
+          "needle_quaternion": [
+            0.059327159978454745,
+            0.09273509608143485,
+            -0.27725402897495965,
+            0.9544688017220941
+          ],
+          "waypoint_world": [
+            2.778707981109619,
+            -0.0698661208152771,
+            3.5862300395965576
+          ],
+          "lift_mm": 32.862186431884766,
+          "jaw_rad": 0.28112637691459696,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            41.03911362708366,
+            16.82870336114403
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 49,
+          "action": [
+            0.0008637371938675642,
+            -0.0023779708426445723,
+            -5.823420360684395e-05,
+            -0.023925665766000748,
+            -0.09215047955513
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.514776196829927,
+          "grasp_mm": 3.1444476051281622,
+          "yaw_error_deg": 40.329201572946396,
+          "eef_world": [
+            2.78857159614563,
+            -0.057724639773368724,
+            3.634035110473633
+          ],
+          "tip_world": [
+            2.7888195514678955,
+            -0.05862173065543175,
+            3.5830435752868652
+          ],
+          "needle_world": [
+            2.8087257479300627,
+            -0.08906333536619171,
+            3.5785607049005086
+          ],
+          "needle_quaternion": [
+            0.05986893011219161,
+            0.09257776119710578,
+            -0.2812324051037336,
+            0.9532855834735584
+          ],
+          "waypoint_world": [
+            2.778625249862671,
+            -0.06989704072475433,
+            3.5862324237823486
+          ],
+          "lift_mm": 32.86266326904297,
+          "jaw_rad": 0.28127068904401087,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            41.25205992735922,
+            16.619124604445904
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        },
+        {
+          "step": 50,
+          "action": [
+            0.0020429063588380814,
+            -0.0012313973857089877,
+            0.0019637926016002893,
+            -0.023544229567050934,
+            -0.09099473059177399
+          ],
+          "reward": 0.0,
+          "success": true,
+          "goal_mm": 2.5293181826175926,
+          "grasp_mm": 3.143330233818567,
+          "yaw_error_deg": 40.33007261709169,
+          "eef_world": [
+            2.7886550426483154,
+            -0.05779308825731261,
+            3.6341419219970703
+          ],
+          "tip_world": [
+            2.7888906002044678,
+            -0.058680180460214615,
+            3.5831503868103027
+          ],
+          "needle_world": [
+            2.808545967315443,
+            -0.08928241631599405,
+            3.578658851676465
+          ],
+          "needle_quaternion": [
+            0.060356479447733306,
+            0.09239264623063734,
+            -0.2851285047394647,
+            0.9521147147776956
+          ],
+          "waypoint_world": [
+            2.778604030609131,
+            -0.06987188011407852,
+            3.586336851119995
+          ],
+          "lift_mm": 32.883548736572266,
+          "jaw_rad": 0.2812899283097646,
+          "close": true,
+          "activated": 0,
+          "finger_counts": [
+            1,
+            4
+          ],
+          "finger_force": [
+            41.667161189096724,
+            16.730757479610418
+          ],
+          "bilateral": true,
+          "constraint": 1,
+          "created": false,
+          "removed": false,
+          "approach": true,
+          "aligned": false,
+          "close_contact": true,
+          "grasped": true,
+          "lifted": true,
+          "stable_step": true,
+          "physical_constraint_ids": [
+            1
+          ],
+          "constraint_matches": true
+        }
+      ],
+      "stages": {
+        "approach": true,
+        "aligned": false,
+        "close_contact": true,
+        "grasped": true,
+        "lifted": true,
+        "success": true,
+        "grasp_then_goal": true,
+        "stable": true
+      },
+      "first": {
+        "approach": 10,
+        "aligned": null,
+        "close_contact": 12,
+        "grasped": 13,
+        "lifted": 13,
+        "success": 17,
+        "grasp_then_goal": 17
+      },
+      "final_native": true,
+      "native_without_grasp": 0,
+      "stable_grasp_only": true,
+      "final_mm": 2.5293181826175926,
+      "nearest_mm": 2.2802151064476894,
+      "closest_grasp_mm": 3.1323522987678163,
+      "max_lift_mm": 34.276390075683594,
+      "closed_steps": 43,
+      "constraints_created": 1,
+      "constraints_removed": 0,
+      "episode_return": -16.0,
+      "last_five_hold": true
+    }
+  ]
+}

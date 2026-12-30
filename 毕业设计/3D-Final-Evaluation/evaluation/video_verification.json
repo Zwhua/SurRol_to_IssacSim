@@ -1,0 +1,42 @@
+[
+  {
+    "policy": "trained",
+    "seed": 730048,
+    "complete": true,
+    "final_mm": 2.5293181826175926,
+    "first": {
+      "approach": 10,
+      "aligned": null,
+      "close_contact": 12,
+      "grasped": 13,
+      "lifted": 13,
+      "success": 17,
+      "grasp_then_goal": 17
+    },
+    "reason": "完整成功",
+    "path": "videos/trained_730048.mp4",
+    "sha256": "543a59a4ab8b3187a6e406a9b82133fa25a2b6792140416862af008239d30779",
+    "trace_exact": true,
+    "frames": 51
+  },
+  {
+    "policy": "trained",
+    "seed": 730018,
+    "complete": false,
+    "final_mm": 35.348392855329735,
+    "first": {
+      "approach": 9,
+      "aligned": 10,
+      "close_contact": 11,
+      "grasped": null,
+      "lifted": null,
+      "success": null,
+      "grasp_then_goal": null
+    },
+    "reason": "闭爪双指接触后未形成约束",
+    "path": "videos/trained_730018.mp4",
+    "sha256": "c71c8205e92fdb0badc7e0be26b02b37d3a9745939d24ba974adf42ba8da035a",
+    "trace_exact": true,
+    "frames": 51
+  }
+]

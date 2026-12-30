@@ -1,0 +1,7 @@
+{
+  "source": "runs/lp4/development/steps.jsonl",
+  "key": "oracle:org3b-720001",
+  "pose_source": "Isaac PhysX needle pose and measured EEF/jaw; arm joints reconstructed by IK",
+  "render": "Offline original URDF visual assets; no Bullet physics stepping",
+  "max_eef_error_m": 8.401314953781477e-12
+}

@@ -1,0 +1,65 @@
+{
+  "selection_sha256": "0be1f057cdcfeaf860a72028b5a7352fb74955c050c6d0484f0d062b3b6a9b26",
+  "videos": {
+    "success_71254": {
+      "path": "videos/success_71254.mp4",
+      "seed": 530002,
+      "group": "trained_71254",
+      "sha256": "71bed0f770675d46ffd635bef5a063b83bdcaedafb781c2e4e557ea8663e8614",
+      "codec_name": "h264",
+      "width": 640,
+      "height": 480,
+      "nb_frames": "51"
+    },
+    "success_71255": {
+      "path": "videos/success_71255.mp4",
+      "seed": 530083,
+      "group": "trained_71255",
+      "sha256": "05e31800b1e97c5391439c4ea2c4973bc9adaed2ba0c5d69d6691fd6ab4e74e7",
+      "codec_name": "h264",
+      "width": 640,
+      "height": 480,
+      "nb_frames": "51"
+    },
+    "success_71256": {
+      "path": "videos/success_71256.mp4",
+      "seed": 530051,
+      "group": "trained_71256",
+      "sha256": "02ba39817170a3b4fdd64a522b5bda9285d1aec5f177f649aa64be6a20f5fbe6",
+      "codec_name": "h264",
+      "width": 640,
+      "height": 480,
+      "nb_frames": "51"
+    },
+    "random": {
+      "path": "videos/random.mp4",
+      "seed": 530002,
+      "group": "random",
+      "sha256": "7daa539708d9fc274ccdc00a17d5305a3bb1d3b7a08be0837be9f2343b70d91e",
+      "codec_name": "h264",
+      "width": 640,
+      "height": 480,
+      "nb_frames": "51"
+    },
+    "oracle": {
+      "path": "videos/oracle.mp4",
+      "seed": 530002,
+      "group": "oracle",
+      "sha256": "dbee9c04f82478b9804d4a08199a54ebf23ca470e94a9548a807b68dd215bf6c",
+      "codec_name": "h264",
+      "width": 640,
+      "height": 480,
+      "nb_frames": "51"
+    },
+    "untrained_71254": {
+      "path": "videos/untrained_71254.mp4",
+      "seed": 530002,
+      "group": "untrained_71254",
+      "sha256": "23771d305a84bb46b9e0dd783f71fb4d4e6093b09f062992afc05e775a000e81",
+      "codec_name": "h264",
+      "width": 640,
+      "height": 480,
+      "nb_frames": "51"
+    }
+  }
+}

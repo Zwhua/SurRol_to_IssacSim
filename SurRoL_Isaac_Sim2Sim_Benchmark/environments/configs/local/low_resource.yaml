@@ -1,0 +1,36 @@
+{
+  "simulation": {
+    "physics_dt": 0.004166666666666667,
+    "decimation": 48,
+    "episode_length": 50,
+    "num_envs": 1,
+    "device": "cpu",
+    "backend": "physx"
+  },
+  "rendering": {
+    "headless": true,
+    "training_cameras": false,
+    "width": 480,
+    "height": 360,
+    "video_fps": 10
+  },
+  "training": {
+    "algorithm": "ddpg_her",
+    "seed": 42,
+    "device": "cpu",
+    "budgets": [
+      1000,
+      5000,
+      20000
+    ]
+  },
+  "oracle_gate": {
+    "development_seeds": [
+      520001,
+      520010
+    ],
+    "min_final_success": 9,
+    "episodes": 10,
+    "source": "1B-Final/configs/protocol.json: 27/30"
+  }
+}

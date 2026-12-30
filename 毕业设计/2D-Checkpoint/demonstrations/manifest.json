@@ -1,0 +1,32 @@
+{
+  "episodes": 30,
+  "unique_layouts": 1,
+  "unique_actions": 1,
+  "unique_trajectories": 1,
+  "transitions": 1500,
+  "full_success": 30,
+  "stages": {
+    "approach": 30,
+    "aligned": 30,
+    "close_contact": 30,
+    "grasped": 30,
+    "lifted": 30,
+    "success": 30,
+    "grasp_then_goal": 30,
+    "stable": 30
+  },
+  "recreated_after_activation": 29,
+  "python": "3.7.16 (default, Jan 17 2023, 22:20:44) \n[GCC 11.2.0]",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-debian-trixie-sid",
+  "config_sha256": "f65c26406bc7749f4881aab4b34647e62a0077c646e4759f0462c459b605613e",
+  "standard_entry_probe": {
+    "runnable": false,
+    "entry_point": "surrol.tasks.needle_pick:NeedlePick",
+    "error": "ModuleNotFoundError: No module named 'dvrk'"
+  },
+  "files": {
+    "demonstrations/oracle_repository_format.npz": "793056235f7f2004274bd0d10aedb8c2b8974008f31587bbc9cdfca090d5be6d",
+    "demonstrations/oracle_numeric_transitions.npz": "f13cdf5967aeac3ffc09acdf61ad3b6fca2a01f8299fe24d0a3edb0d808d74c4",
+    "demonstrations/physical_trajectories.json": "f1d17b2e1daab8169c3509ad80122bedd7ed2c745b439c92a170b154943c45e0"
+  }
+}

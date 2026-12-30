@@ -1,0 +1,54 @@
+{
+  "train": {
+    "t0_fixed": "All complete LP1 72411 runs, one fixed-layout group",
+    "t0_lp2_perturb": [
+      622401,
+      622402,
+      622403
+    ],
+    "t0_new_perturb": [
+      728401,
+      728402,
+      728403,
+      728404,
+      728405
+    ]
+  },
+  "validation": {
+    "t0_lp2_perturb": [
+      622404,
+      622405
+    ],
+    "t0_new_perturb": [
+      728406,
+      728407,
+      728408
+    ]
+  },
+  "ranking": {
+    "t0_perturb_anchors": [
+      728500,
+      728511
+    ],
+    "fixed_supplement": [
+      728600,
+      728604
+    ],
+    "grouping": "Distinct physical preludes; the no-perturbation supplemental states share one layout"
+  },
+  "policy_evaluation": {
+    "fixed_t0": [
+      621101,
+      621120
+    ],
+    "fixed_selected_checkpoints": [
+      621101,
+      621103
+    ],
+    "oracle_reference": [
+      621001,
+      621030
+    ],
+    "new_final_perturbation": "Conditional on successful RL candidate, never used for selection"
+  }
+}

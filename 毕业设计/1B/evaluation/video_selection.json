@@ -1,0 +1,9 @@
+{
+  "trained_failure": {
+    "checkpoint": "checkpoints/seed_71251/step_020000.pt",
+    "step": 20000,
+    "seed": 520022
+  },
+  "trained_success": null,
+  "oracle_comparison_seed": 520022
+}

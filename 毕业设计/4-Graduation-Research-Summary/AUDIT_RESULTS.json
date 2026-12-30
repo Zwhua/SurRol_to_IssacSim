@@ -1,0 +1,94 @@
+{
+  "script_rows": 360,
+  "script_tasks": 18,
+  "master_rows": 128,
+  "steps_executed": 333500,
+  "steps_after_exact_prefix_dedup": 311700,
+  "sealed_trials": 400,
+  "sealed_control_steps": 20000,
+  "sealed_complete": {
+    "random": 0,
+    "oracle": 100,
+    "initial": 0,
+    "trained": 50
+  },
+  "trained_wilson": [
+    0.40383153036599817,
+    0.5961684696340018
+  ],
+  "verified_stage_freeze_manifests": [
+    {
+      "stage": "1B",
+      "manifest": "configs/locked_sha256.json",
+      "entries": 242,
+      "differences": []
+    },
+    {
+      "stage": "1B-HER",
+      "manifest": "locked_sha256.json",
+      "entries": 251,
+      "differences": []
+    },
+    {
+      "stage": "1B-Final",
+      "manifest": "configs/locked_sha256.json",
+      "entries": 260,
+      "differences": []
+    },
+    {
+      "stage": "2-NeedlePick",
+      "manifest": "configs/locked_sha256.json",
+      "entries": 222,
+      "differences": []
+    },
+    {
+      "stage": "2C-NeedlePick-Demo",
+      "manifest": "configs/locked_sha256.json",
+      "entries": 231,
+      "differences": []
+    },
+    {
+      "stage": "2-Final",
+      "manifest": "configs/locked_sha256.json",
+      "entries": 245,
+      "differences": []
+    },
+    {
+      "stage": "2D-Checkpoint",
+      "manifest": "configs/locked_sha256.json",
+      "entries": 258,
+      "differences": []
+    },
+    {
+      "stage": "3B-RandomLayout-DDPGBC",
+      "manifest": "configs/locked_sha256.json",
+      "entries": 252,
+      "differences": []
+    },
+    {
+      "stage": "3C-RandomLayout-Extension",
+      "manifest": "configs/locked_sha256.json",
+      "entries": 14,
+      "differences": []
+    }
+  ],
+  "original_artifact_count": 1374,
+  "original_artifact_counts": {
+    "1A": 61,
+    "1B": 54,
+    "1B-HER": 56,
+    "1B-Final": 114,
+    "2-NeedlePick": 90,
+    "2C-NeedlePick-Demo": 79,
+    "2-Final": 118,
+    "2D-Checkpoint": 113,
+    "3A-RandomLayout": 79,
+    "3B-RandomLayout-DDPGBC": 75,
+    "3C-RandomLayout-Extension": 78,
+    "3D-Final-Evaluation": 34,
+    "SurRoL_output_video": 11,
+    "非复现工作归档/实验与视频/多随机种子稳定性实验": 26,
+    "非复现工作归档/Direction_A/第一阶段_失败基线审计": 382,
+    "paper": 4
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "first_run": "needle_reach_smoke_s20261125",
+  "second_run": "needle_reach_smoke_verified",
+  "identical_replay_arrays": 15,
+  "identical_sample_indices": true,
+  "identical_episode_summaries_update_metrics_and_first_loss_audit": true,
+  "note": "Same seed/config on same machine. First run halted at checkpoint reload; second run used JSON metadata inside the checkpoint."
+}

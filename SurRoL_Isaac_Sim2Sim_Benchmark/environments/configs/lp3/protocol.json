@@ -1,0 +1,95 @@
+{
+    "discount":  0.99,
+    "critic_seed":  728301,
+    "batch_seed":  728302,
+    "checkpoints":  [
+                        0,
+                        100,
+                        200,
+                        500,
+                        1000,
+                        2000
+                    ],
+    "mc_warm_updates":  1000,
+    "validation_perturb_seeds":  [
+                                     622404,
+                                     622405
+                                 ],
+    "new_data_seeds":  [
+                           728401,
+                           728402,
+                           728403,
+                           728404,
+                           728405,
+                           728406,
+                           728407,
+                           728408
+                       ],
+    "anchor_prefixes":  {
+                            "approach":  [
+                                             1,
+                                             2,
+                                             4
+                                         ],
+                            "close":  [
+                                          5,
+                                          6,
+                                          7
+                                      ],
+                            "transport":  [
+                                              8,
+                                              9,
+                                              10
+                                          ],
+                            "hold":  [
+                                         35,
+                                         41,
+                                         46
+                                     ]
+                        },
+    "anchor_seed_base":  728500,
+    "tie_floor":  0.05,
+    "replay_tolerance":  {
+                             "q":  0.002,
+                             "qd":  0.005,
+                             "eef_position":  0.0001,
+                             "eef_rotation":  0.002,
+                             "needle_position":  0.0001,
+                             "needle_rotation":  0.002,
+                             "needle_velocity":  0.005,
+                             "link_velocity":  0.005
+                         },
+    "gate":  {
+                 "minimum_mae_relative_gain":  0.1,
+                 "minimum_accuracy":  0.8,
+                 "minimum_non_tie_pairs":  12,
+                 "minimum_independent_anchors":  8,
+                 "minimum_per_critical_stage":  3,
+                 "q_bound_tolerance":  0.05
+             },
+    "anchor_prelude_scale":  [
+                                 0.02,
+                                 0.02,
+                                 0.012,
+                                 0.01
+                             ],
+    "clean_prefixes":  {
+                           "transport":  [
+                                             8,
+                                             10
+                                         ],
+                           "hold":  [
+                                        35,
+                                        41,
+                                        46
+                                    ]
+                       },
+    "fresh_prefixes":  {
+                           "transport":  [
+                                             8
+                                         ],
+                           "hold":  [
+                                        35
+                                    ]
+                       }
+}

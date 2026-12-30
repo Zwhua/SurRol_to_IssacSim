@@ -1,0 +1,1 @@
+{"task": "random", "agent": "ddpgbc", "quick": false, "held_out": 0.46, "steps": 20000, "episodes": 400, "demos": 30, "buffer": 430, "score": 0.3333333333333333}

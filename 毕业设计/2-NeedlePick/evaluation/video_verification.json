@@ -1,0 +1,80 @@
+{
+  "ddpg_failure": {
+    "sha256": "61c73b5d95f730033a08de103b93d60afaefb224cc835c68f900bbdbb2fa7a54",
+    "exact_state_sequence": true,
+    "origin": {
+      "file": "evaluation/ddpg_020000.json",
+      "seed": 620001,
+      "label": "DDPG 20,000 evaluation"
+    },
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "nb_frames": "51"
+  },
+  "ddpg_training_grasp": {
+    "sha256": "5fc660a87e4beebcaa4723f42d4fe972227a7f4a9cff244d9d2d7a2b6b1271bc",
+    "exact_state_sequence": true,
+    "origin": {
+      "group": "ddpg",
+      "seed": 724010183,
+      "label": "DDPG noisy training replay"
+    },
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "nb_frames": "51"
+  },
+  "her_failure": {
+    "sha256": "d0c1fb0742dbcd103327471794422a4e2cdb8a32c1aa3a1588c6338af3b91bb3",
+    "exact_state_sequence": true,
+    "origin": {
+      "file": "evaluation/her_020000.json",
+      "seed": 620001,
+      "label": "HER 20,000 evaluation"
+    },
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "nb_frames": "51"
+  },
+  "her_training_grasp": {
+    "sha256": "84cee066b52c5a21ea19dee78304ec296bdd926e73c40d92978c03e5109b41f5",
+    "exact_state_sequence": true,
+    "origin": {
+      "group": "her",
+      "seed": 724010040,
+      "label": "HER noisy training replay"
+    },
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "nb_frames": "51"
+  },
+  "her_unguided_lift": {
+    "sha256": "0641b04a8a04188c4a02452b3423ac0ce0fd6490f624df2a179e97911bb93feb",
+    "exact_state_sequence": true,
+    "origin": {
+      "file": "evaluation/her_015000.json",
+      "seed": 620001,
+      "label": "HER 15,000 lift without grasp"
+    },
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "nb_frames": "51"
+  },
+  "oracle_grasp": {
+    "sha256": "0bab1edaddcf911a6f99a47f61cc540ebd4efc29e5b575344f72cba256257e4e",
+    "exact_state_sequence": true,
+    "origin": {
+      "file": "evaluation/baseline_oracle.json",
+      "seed": 620001,
+      "label": "Oracle baseline"
+    },
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "nb_frames": "51"
+  }
+}

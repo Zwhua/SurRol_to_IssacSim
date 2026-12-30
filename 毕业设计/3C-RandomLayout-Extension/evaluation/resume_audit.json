@@ -1,0 +1,33 @@
+{
+  "archive_keys": [
+    "algorithm",
+    "config_json",
+    "dimensions_json",
+    "environment_steps",
+    "model",
+    "normalizers",
+    "optimizer_updates",
+    "probe",
+    "probe_action"
+  ],
+  "model_groups": [
+    "actor",
+    "actor_target",
+    "critic",
+    "critic_target"
+  ],
+  "normalizer_fields": {
+    "observation": [
+      "mean",
+      "std"
+    ],
+    "goal": [
+      "mean",
+      "std"
+    ]
+  },
+  "checkpoint_sha256": "d911b339a7be7fd9df41b9787ee5452644afe0eb4d3cd4951d77581a297d12c9",
+  "actual_steps": 20000,
+  "update_cycles": 15200,
+  "exact_resume": false
+}

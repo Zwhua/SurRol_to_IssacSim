@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "protocol_sha256": "9fb54699f9a8a765d5388ffaac8d4b2dc7b51885a7f72361175032c03f28b067",
+  "layouts": 1,
+  "oracle_grasp": 30,
+  "oracle_lift": 30,
+  "oracle_stable": 30,
+  "her_compatible": true
+}

@@ -1,0 +1,504 @@
+[
+ {
+  "id": "NeedleReach-v0",
+  "entry_point": "surrol.tasks.needle_reach:NeedleReach",
+  "max_episode_steps": 50,
+  "source_exists": true,
+  "classes": [
+   "NeedleReachFullDof"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_full",
+   "surrol.utils.pybullet_utils",
+   "surrol.const",
+   "surrol.tasks.ecm_env",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.robots.ecm"
+  ],
+  "urdf": [
+   "tray/tray_pad.urdf"
+  ]
+ },
+ {
+  "id": "GauzeRetrieve-v0",
+  "entry_point": "surrol.tasks.gauze_retrieve:GauzeRetrieve",
+  "max_episode_steps": 50,
+  "source_exists": true,
+  "classes": [
+   "GauzeRetrieveFullDof"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_full",
+   "surrol.utils.pybullet_utils",
+   "surrol.const",
+   "surrol.tasks.ecm_env",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.robots.ecm"
+  ],
+  "urdf": [
+   "tray/tray.urdf",
+   "gauze/gauze.urdf"
+  ]
+ },
+ {
+  "id": "NeedlePick-v0",
+  "entry_point": "surrol.tasks.needle_pick:NeedlePick",
+  "max_episode_steps": 50,
+  "source_exists": true,
+  "classes": [
+   "NeedlePickFullDof"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_full",
+   "surrol.utils.pybullet_utils",
+   "surrol.tasks.ecm_env",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.robots.ecm",
+   "surrol.utils.robotics"
+  ],
+  "urdf": [
+   "tray/tray_pad.urdf",
+   "needle/needle_40mm.urdf"
+  ]
+ },
+ {
+  "id": "PegTransfer-v0",
+  "entry_point": "surrol.tasks.peg_transfer:PegTransfer",
+  "max_episode_steps": 50,
+  "source_exists": true,
+  "classes": [
+   "PegTransferFullDof"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_full",
+   "surrol.utils.pybullet_utils",
+   "surrol.tasks.ecm_env",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.robots.ecm"
+  ],
+  "urdf": [
+   "peg_board/peg_board.urdf",
+   "block/block_haptic.urdf"
+  ]
+ },
+ {
+  "id": "NeedleRegrasp-v0",
+  "entry_point": "surrol.tasks.needle_regrasp_bimanual:NeedleRegrasp",
+  "max_episode_steps": 50,
+  "source_exists": false
+ },
+ {
+  "id": "BiPegTransfer-v0",
+  "entry_point": "surrol.tasks.peg_transfer_bimanual:BiPegTransfer",
+  "max_episode_steps": 50,
+  "source_exists": true,
+  "classes": [
+   "BiPegTransferFullDof"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_full",
+   "surrol.utils.pybullet_utils",
+   "surrol.tasks.ecm_env",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.robots.ecm"
+  ],
+  "urdf": [
+   "peg_board/peg_board.urdf",
+   "block/block.urdf"
+  ]
+ },
+ {
+  "id": "ECMReach-v0",
+  "entry_point": "surrol.tasks.ecm_reach:ECMReach",
+  "max_episode_steps": 50,
+  "source_exists": true,
+  "classes": [
+   "ECMReach"
+  ],
+  "imports": [
+   "surrol.const",
+   "surrol.utils.pybullet_utils",
+   "surrol.tasks.ecm_env",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.robots.ecm"
+  ],
+  "urdf": [
+   "sphere/sphere.urdf"
+  ]
+ },
+ {
+  "id": "MisOrient-v0",
+  "entry_point": "surrol.tasks.ecm_misorient:MisOrient",
+  "max_episode_steps": 50,
+  "source_exists": true,
+  "classes": [
+   "MisOrient"
+  ],
+  "imports": [
+   "surrol.tasks.ecm_env",
+   "surrol.utils.pybullet_utils",
+   "surrol.utils.robotics",
+   "surrol.utils.utils",
+   "surrol.const",
+   "surrol.utils.pybullet_utils",
+   "surrol.tasks.ecm_env",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.robots.ecm"
+  ],
+  "urdf": [
+   "cube/cube_vis.urdf"
+  ]
+ },
+ {
+  "id": "StaticTrack-v0",
+  "entry_point": "surrol.tasks.ecm_static_track:StaticTrack",
+  "max_episode_steps": 50,
+  "source_exists": true,
+  "classes": [
+   "StaticTrack"
+  ],
+  "imports": [
+   "re",
+   "surrol.tasks.ecm_env",
+   "surrol.utils.pybullet_utils",
+   "surrol.utils.utils",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.utils.pybullet_utils",
+   "surrol.tasks.ecm_env",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.robots.ecm"
+  ],
+  "urdf": [
+   "cube/cube.urdf",
+   "cube/cube.urdf"
+  ]
+ },
+ {
+  "id": "ActiveTrack-v0",
+  "entry_point": "surrol.tasks.ecm_active_track:ActiveTrack",
+  "max_episode_steps": 500,
+  "source_exists": true,
+  "classes": [
+   "ActiveTrack"
+  ],
+  "imports": [
+   "surrol.tasks.ecm_env",
+   "surrol.utils.pybullet_utils",
+   "surrol.utils.utils",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.utils.pybullet_utils",
+   "surrol.tasks.ecm_env",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.robots.ecm"
+  ],
+  "urdf": [
+   "cube/cube.urdf",
+   "cube/cube.urdf"
+  ]
+ },
+ {
+  "id": "NeedleReachRL-v0",
+  "entry_point": "surrol.tasks.needle_reach_RL:NeedleReach",
+  "max_episode_steps": 50,
+  "source_exists": true,
+  "classes": [
+   "NeedleReach"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_RL",
+   "surrol.utils.pybullet_utils",
+   "surrol.const",
+   "surrol.tasks.ecm_env",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.robots.ecm"
+  ],
+  "urdf": [
+   "tray/tray_pad.urdf",
+   "needle/needle_40mm.urdf"
+  ]
+ },
+ {
+  "id": "GauzeRetrieveRL-v0",
+  "entry_point": "surrol.tasks.gauze_retrieve_RL_2:GauzeRetrieve",
+  "max_episode_steps": 50,
+  "source_exists": true,
+  "classes": [
+   "GauzeRetrieve"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_RL",
+   "surrol.utils.pybullet_utils",
+   "surrol.const"
+  ],
+  "urdf": [
+   "tray/tray.urdf",
+   "gauze/gauze.urdf"
+  ]
+ },
+ {
+  "id": "NeedleRegraspRL-v0",
+  "entry_point": "surrol.tasks.needle_regrasp_bimanual_RL_2:NeedleRegrasp",
+  "max_episode_steps": 50,
+  "source_exists": true,
+  "classes": [
+   "NeedleRegrasp"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_RL",
+   "surrol.utils.pybullet_utils",
+   "surrol.utils.robotics",
+   "surrol.const"
+  ],
+  "urdf": [
+   "needle/needle_40mm_RL_regrasp.urdf"
+  ]
+ },
+ {
+  "id": "BiPegTransferRL-v0",
+  "entry_point": "surrol.tasks.peg_transfer_bimanual_RL:BiPegTransfer",
+  "max_episode_steps": 100,
+  "source_exists": true,
+  "classes": [
+   "BiPegTransfer"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_RL_2",
+   "surrol.utils.pybullet_utils",
+   "surrol.tasks.ecm_env",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.robots.ecm"
+  ],
+  "urdf": [
+   "peg_board/peg_board.urdf",
+   "block/block_RL.urdf"
+  ]
+ },
+ {
+  "id": "NeedlePickRL-v0",
+  "entry_point": "surrol.tasks.needle_pick_RL_2:NeedlePickRL",
+  "max_episode_steps": 50,
+  "source_exists": true,
+  "classes": [
+   "NeedlePickRL"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_RL",
+   "surrol.utils.pybullet_utils",
+   "surrol.const"
+  ],
+  "urdf": [
+   "tray/tray_pad.urdf",
+   "needle/needle_40mm.urdf"
+  ]
+ },
+ {
+  "id": "PegTransferRL-v0",
+  "entry_point": "surrol.tasks.peg_transfer_RL:PegTransferRL",
+  "max_episode_steps": 50,
+  "source_exists": true,
+  "classes": [
+   "PegTransferRL"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_RL_2",
+   "surrol.utils.pybullet_utils",
+   "surrol.tasks.ecm_env",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.robots.ecm"
+  ],
+  "urdf": [
+   "peg_board/peg_board_org.urdf",
+   "block/block_RL.urdf"
+  ]
+ },
+ {
+  "id": "BiPegBoardRL-v0",
+  "entry_point": "surrol.tasks.peg_board_bimanual_RL:BiPegBoard",
+  "max_episode_steps": 100,
+  "source_exists": true,
+  "classes": [
+   "BiPegBoard"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_RL_2",
+   "surrol.utils.pybullet_utils",
+   "surrol.utils.robotics",
+   "surrol.const"
+  ],
+  "urdf": [
+   "peg_board_bimanual/ring_board.urdf",
+   "peg_board_bimanual/ring_peg.urdf",
+   "ring_peg_board_bimanual/ring.urdf"
+  ]
+ },
+ {
+  "id": "MatchBoardPanelRL-v0",
+  "entry_point": "surrol.tasks.match_board_panel_RL:MatchBoardPanel",
+  "max_episode_steps": 100,
+  "source_exists": true,
+  "classes": [
+   "MatchBoardPanel"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_RL",
+   "surrol.utils.pybullet_utils",
+   "surrol.const"
+  ],
+  "urdf": [
+   "match_board_panel_rl/match_board.urdf",
+   ".urdf",
+   ".urdf"
+  ]
+ },
+ {
+  "id": "PickAndPlaceRL-v0",
+  "entry_point": "surrol.tasks.pick_and_place_RL:PickAndPlace",
+  "max_episode_steps": 100,
+  "source_exists": true,
+  "classes": [
+   "PickAndPlace"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_RL_2",
+   "surrol.utils.pybullet_utils",
+   "surrol.utils.robotics",
+   "surrol.tasks.ecm_env",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.robots.ecm"
+  ],
+  "urdf": [
+   "tray/tray.urdf",
+   "pot/pot.urdf",
+   "pot/pot.urdf",
+   "CH4/CH4_waypoints_rl.urdf",
+   "CH4/CH4_waypoints_rl.urdf"
+  ]
+ },
+ {
+  "id": "MatchBoardRL-v0",
+  "entry_point": "surrol.tasks.match_board_RL:MatchBoard",
+  "max_episode_steps": 100,
+  "source_exists": true,
+  "classes": [
+   "MatchBoard"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_RL",
+   "surrol.utils.pybullet_utils",
+   "surrol.tasks.ecm_env",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.robots.ecm"
+  ],
+  "urdf": [
+   "tray/tray.urdf",
+   "match_board_rl/match_board.urdf",
+   ".urdf",
+   ".urdf"
+  ]
+ },
+ {
+  "id": "PegTransferDataRL-v0",
+  "entry_point": "surrol.tasks.peg_transfer_RL_data_collect:PegTransferRL",
+  "max_episode_steps": 50,
+  "source_exists": true,
+  "classes": [
+   "PegTransferRL"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_RL_2",
+   "surrol.utils.pybullet_utils",
+   "surrol.tasks.ecm_env",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.robots.ecm"
+  ],
+  "urdf": [
+   "peg_board/peg_board_org.urdf",
+   "block/block_RL.urdf"
+  ]
+ },
+ {
+  "id": "PickAndPlaceNewDataRL-v0",
+  "entry_point": "surrol.tasks.pick_and_place_RL_new_data_collect:PickAndPlace",
+  "max_episode_steps": 100,
+  "source_exists": true,
+  "classes": [
+   "PickAndPlace"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_RL_2",
+   "surrol.utils.pybullet_utils",
+   "surrol.utils.robotics",
+   "surrol.tasks.ecm_env",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.robots.ecm"
+  ],
+  "urdf": [
+   "tray/tray.urdf",
+   "pot/pot.urdf",
+   "pot/pot.urdf",
+   "CH4/CH4_waypoints_rl.urdf",
+   "CH4/CH4_waypoints_rl.urdf"
+  ]
+ },
+ {
+  "id": "NeedlePickDataRL-v0",
+  "entry_point": "surrol.tasks.needle_pick_RL_data_collect:NeedlePickRL",
+  "max_episode_steps": 50,
+  "source_exists": true,
+  "classes": [
+   "NeedlePickRL"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_RL",
+   "surrol.utils.pybullet_utils",
+   "surrol.const"
+  ],
+  "urdf": [
+   "tray/tray_pad.urdf",
+   "needle/needle_40mm.urdf"
+  ]
+ },
+ {
+  "id": "PickAndPlaceNewRL-v0",
+  "entry_point": "surrol.tasks.pick_and_place_RL_new:PickAndPlace",
+  "max_episode_steps": 100,
+  "source_exists": true,
+  "classes": [
+   "PickAndPlace"
+  ],
+  "imports": [
+   "surrol.tasks.psm_env_RL_2",
+   "surrol.utils.pybullet_utils",
+   "surrol.utils.robotics",
+   "surrol.tasks.ecm_env",
+   "surrol.robots.ecm",
+   "surrol.const",
+   "surrol.robots.ecm"
+  ],
+  "urdf": [
+   "tray/tray.urdf",
+   "pot/pot.urdf",
+   "pot/pot.urdf",
+   "CH4/CH4_waypoints_rl.urdf",
+   "CH4/CH4_waypoints_rl.urdf"
+  ]
+ }
+]

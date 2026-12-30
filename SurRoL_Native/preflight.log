@@ -1,0 +1,13 @@
+fixed B {'critic': 160, 'rl_actor': 160, 'bc_actor': 80, 'bc_effective': 80}
+fixed I {'critic': 160, 'rl_actor': 160, 'bc_actor': 80, 'bc_effective': 80}
+target delta mm [0. 0. 0.]
+target delta mm [0. 0. 0.]
+random B {'critic': 160, 'rl_actor': 160, 'bc_actor': 80, 'bc_effective': 80}
+random I {'critic': 160, 'rl_actor': 160, 'bc_actor': 80, 'bc_effective': 80}
+target delta mm [-8.8817842e-14  0.0000000e+00  0.0000000e+00]
+target delta mm [-8.8817842e-14  0.0000000e+00  0.0000000e+00]
+reach B {}
+reach I {}
+target delta mm [2.87129453e-04 1.84363756e-04 1.76758391e+00]
+target delta mm [ 3.53070191e-04 -3.64119681e-05  1.76764440e+00]
+PASS

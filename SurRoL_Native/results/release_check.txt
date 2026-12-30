@@ -1,0 +1,8 @@
+Verified packaged files 239
+Windows test fixed 100 30 32
+Windows test gauze 100 30 32
+Windows test peg 100 30 32
+Windows test random 100 30 32
+Windows test reach 100 0 2
+replay 26 27
+PASS

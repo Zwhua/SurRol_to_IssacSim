@@ -1,0 +1,20 @@
+[
+  {
+    "point": 30000,
+    "seed": 720028,
+    "complete": true,
+    "final_mm": 2.0453094481218606
+  },
+  {
+    "point": 30000,
+    "seed": 720018,
+    "complete": false,
+    "final_mm": 34.5237271496715
+  },
+  {
+    "point": 30000,
+    "seed": 720002,
+    "complete": true,
+    "final_mm": 1.712769991178071
+  }
+]

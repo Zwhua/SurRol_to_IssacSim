@@ -1,0 +1,44 @@
+﻿{
+    "candidate_seed":  72501,
+    "updates":  2000,
+    "batch_size":  128,
+    "development_seeds":  [
+                              621101,
+                              621120
+                          ],
+    "closure_gate":  18,
+    "grasp_gate":  16,
+    "full_gate":  16,
+    "variants":  {
+                     "c0":  "source BC and HER",
+                     "c1_no_her":  "unrelabeled training, same normalizers",
+                     "c2_switch":  "25 percent uniformly sampled within 3 steps around each episode first closure, original goal",
+                     "c3_jaw5":  "fivefold jaw MSE weight with original HER"
+                 },
+    "hybrid":  {
+                   "episodes":  3,
+                   "close_once_below_mm":  1,
+                   "yaw_deg":  15,
+                   "diagnostic_only":  true
+               },
+    "resource":  {
+                     "minimum_start_mib":  2048,
+                     "warning_mib":  1536,
+                     "stop_mib":  1024
+                 },
+    "diagnostic_robustness":  {
+                                  "cases":  5,
+                                  "legal_prelude_steps":  2,
+                                  "seeds":  [
+                                                622401,
+                                                622405
+                                            ],
+                                  "same_fixed_scene":  true,
+                                  "action_scale":  [
+                                                       0.4,
+                                                       0.4,
+                                                       0.22,
+                                                       0.15
+                                                   ]
+                              }
+}

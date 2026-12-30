@@ -1,0 +1,360 @@
+{
+  "ready_for_formal": false,
+  "baseline": {
+    "random": {
+      "policy": "random",
+      "trials": 30,
+      "unique_layouts": 1,
+      "recreated_after_activation": 0,
+      "wall_seconds": 72.92214867900009,
+      "checkpoint_sha256": null,
+      "stage_counts": {
+        "approach": 2,
+        "aligned": 1,
+        "close_contact": 0,
+        "grasped": 0,
+        "lifted": 0,
+        "success": 0,
+        "grasp_then_goal": 0,
+        "stable": 0
+      },
+      "final_native": 0,
+      "native_without_grasp_steps": 0,
+      "stable_grasp_only": 0,
+      "median_final_mm": 36.722165435802296,
+      "median_nearest_mm": 36.722165435802296
+    },
+    "oracle": {
+      "policy": "oracle",
+      "trials": 30,
+      "unique_layouts": 1,
+      "recreated_after_activation": 29,
+      "wall_seconds": 109.18254149300003,
+      "checkpoint_sha256": null,
+      "stage_counts": {
+        "approach": 30,
+        "aligned": 30,
+        "close_contact": 30,
+        "grasped": 30,
+        "lifted": 30,
+        "success": 30,
+        "grasp_then_goal": 30,
+        "stable": 30
+      },
+      "final_native": 30,
+      "native_without_grasp_steps": 0,
+      "stable_grasp_only": 30,
+      "median_final_mm": 1.074075227551987,
+      "median_nearest_mm": 1.074075227551987
+    },
+    "initial": {
+      "policy": "initial",
+      "trials": 30,
+      "unique_layouts": 1,
+      "recreated_after_activation": 0,
+      "wall_seconds": 65.80441578299997,
+      "checkpoint_sha256": null,
+      "stage_counts": {
+        "approach": 0,
+        "aligned": 0,
+        "close_contact": 0,
+        "grasped": 0,
+        "lifted": 0,
+        "success": 0,
+        "grasp_then_goal": 0,
+        "stable": 0
+      },
+      "final_native": 0,
+      "native_without_grasp_steps": 0,
+      "stable_grasp_only": 0,
+      "median_final_mm": 36.722165435802296,
+      "median_nearest_mm": 36.722165435802296
+    }
+  },
+  "training": {
+    "ddpg": {
+      "group": "ddpg",
+      "seed": 72401,
+      "initial_weights_sha256": "18af3ade4dba716d435bcb11171f48a8932bc8d6a040506a6ae6f647710d0712",
+      "environment_steps": 20000,
+      "actor_updates": 15200,
+      "critic_updates": 15200,
+      "first": {
+        "grasped": 9195,
+        "lifted": 9195,
+        "success": null,
+        "grasp_then_goal": null
+      },
+      "native_success_steps": 0,
+      "training_stages": {
+        "approach": 38,
+        "aligned": 1,
+        "close_contact": 42,
+        "grasped": 13,
+        "lifted": 41,
+        "success": 0,
+        "grasp_then_goal": 0,
+        "stable": 0
+      },
+      "training_seconds": 1140.8109435760014,
+      "wall_seconds": 1657.8950928299998,
+      "steps_per_second": 17.53138862545246,
+      "peak_rss_mib": 1064.23046875,
+      "parameter_changes": {
+        "actor": 137733,
+        "critic": 136178
+      },
+      "env_recreated_after_activation": 12,
+      "config_sha256": "9fb54699f9a8a765d5388ffaac8d4b2dc7b51885a7f72361175032c03f28b067",
+      "dims": {
+        "obs": 19,
+        "goal": 3,
+        "act": 5,
+        "max_action": 1.0
+      },
+      "native_without_grasp": 0,
+      "constraints_created": 13,
+      "constraints_removed": 8
+    },
+    "her": {
+      "group": "her",
+      "seed": 72401,
+      "initial_weights_sha256": "18af3ade4dba716d435bcb11171f48a8932bc8d6a040506a6ae6f647710d0712",
+      "environment_steps": 20000,
+      "actor_updates": 15200,
+      "critic_updates": 15200,
+      "first": {
+        "grasped": 2042,
+        "lifted": 2042,
+        "success": null,
+        "grasp_then_goal": null
+      },
+      "native_success_steps": 0,
+      "training_stages": {
+        "approach": 45,
+        "aligned": 4,
+        "close_contact": 47,
+        "grasped": 7,
+        "lifted": 22,
+        "success": 0,
+        "grasp_then_goal": 0,
+        "stable": 0
+      },
+      "training_seconds": 1230.9659084070008,
+      "wall_seconds": 1601.0103192330002,
+      "steps_per_second": 16.24740365546118,
+      "peak_rss_mib": 1122.01171875,
+      "parameter_changes": {
+        "actor": 138200,
+        "critic": 137774
+      },
+      "env_recreated_after_activation": 3,
+      "config_sha256": "9fb54699f9a8a765d5388ffaac8d4b2dc7b51885a7f72361175032c03f28b067",
+      "dims": {
+        "obs": 19,
+        "goal": 3,
+        "act": 5,
+        "max_action": 1.0
+      },
+      "sample_count": 1945600,
+      "relabeled": 1556307,
+      "virtual_zero": 1428046,
+      "virtual_zero_with_grasp": 75,
+      "virtual_zero_with_lift": 1042,
+      "native_without_grasp": 0,
+      "constraints_created": 7,
+      "constraints_removed": 7
+    }
+  },
+  "validation": {
+    "ddpg": {
+      "5000": {
+        "policy": "trained",
+        "trials": 30,
+        "unique_layouts": 1,
+        "recreated_after_activation": 0,
+        "wall_seconds": 93.37890453700015,
+        "checkpoint_sha256": "8fd787d2b1c4b2b0d2c7cf446c332db7845b50ea3553894c75ff3ef030a9078a",
+        "stage_counts": {
+          "approach": 0,
+          "aligned": 0,
+          "close_contact": 0,
+          "grasped": 0,
+          "lifted": 0,
+          "success": 0,
+          "grasp_then_goal": 0,
+          "stable": 0
+        },
+        "final_native": 0,
+        "native_without_grasp_steps": 0,
+        "stable_grasp_only": 0,
+        "median_final_mm": 36.733298811872785,
+        "median_nearest_mm": 36.72157092963035
+      },
+      "10000": {
+        "policy": "trained",
+        "trials": 30,
+        "unique_layouts": 1,
+        "recreated_after_activation": 0,
+        "wall_seconds": 57.55950694300009,
+        "checkpoint_sha256": "94263830bb3836a54ba6dae2463b99366456dfb4502be6357eec04c7a0cb233e",
+        "stage_counts": {
+          "approach": 0,
+          "aligned": 0,
+          "close_contact": 0,
+          "grasped": 0,
+          "lifted": 0,
+          "success": 0,
+          "grasp_then_goal": 0,
+          "stable": 0
+        },
+        "final_native": 0,
+        "native_without_grasp_steps": 0,
+        "stable_grasp_only": 0,
+        "median_final_mm": 36.722165435802296,
+        "median_nearest_mm": 36.722165435802296
+      },
+      "15000": {
+        "policy": "trained",
+        "trials": 30,
+        "unique_layouts": 1,
+        "recreated_after_activation": 0,
+        "wall_seconds": 91.44292421499995,
+        "checkpoint_sha256": "25d50f8d10359d0c39e84659c20f022287156918ac9dfc8b89414daff983f07e",
+        "stage_counts": {
+          "approach": 0,
+          "aligned": 0,
+          "close_contact": 0,
+          "grasped": 0,
+          "lifted": 0,
+          "success": 0,
+          "grasp_then_goal": 0,
+          "stable": 0
+        },
+        "final_native": 0,
+        "native_without_grasp_steps": 0,
+        "stable_grasp_only": 0,
+        "median_final_mm": 39.720233493530756,
+        "median_nearest_mm": 34.92279649909966
+      },
+      "20000": {
+        "policy": "trained",
+        "trials": 30,
+        "unique_layouts": 1,
+        "recreated_after_activation": 0,
+        "wall_seconds": 57.17047408500002,
+        "checkpoint_sha256": "c5c446312ed548a1f697949b337527075c90a16e40c2b21d218968a84cdf3e87",
+        "stage_counts": {
+          "approach": 0,
+          "aligned": 0,
+          "close_contact": 0,
+          "grasped": 0,
+          "lifted": 0,
+          "success": 0,
+          "grasp_then_goal": 0,
+          "stable": 0
+        },
+        "final_native": 0,
+        "native_without_grasp_steps": 0,
+        "stable_grasp_only": 0,
+        "median_final_mm": 36.722165435802296,
+        "median_nearest_mm": 36.722165435802296
+      }
+    },
+    "her": {
+      "5000": {
+        "policy": "trained",
+        "trials": 30,
+        "unique_layouts": 1,
+        "recreated_after_activation": 0,
+        "wall_seconds": 88.32289972699982,
+        "checkpoint_sha256": "e28b69831cf275fd3bcb948ddc52879a4d181d8f39e4c8cbbb9e8a8c28d2e5b1",
+        "stage_counts": {
+          "approach": 0,
+          "aligned": 0,
+          "close_contact": 0,
+          "grasped": 0,
+          "lifted": 0,
+          "success": 0,
+          "grasp_then_goal": 0,
+          "stable": 0
+        },
+        "final_native": 0,
+        "native_without_grasp_steps": 0,
+        "stable_grasp_only": 0,
+        "median_final_mm": 36.97759391531725,
+        "median_nearest_mm": 36.72174380677704
+      },
+      "10000": {
+        "policy": "trained",
+        "trials": 30,
+        "unique_layouts": 1,
+        "recreated_after_activation": 0,
+        "wall_seconds": 92.81233441900008,
+        "checkpoint_sha256": "124dc5f5f44bd95dbbe234c1b51a4b93ddd27d0744af9d303bd42fa039fb9fbf",
+        "stage_counts": {
+          "approach": 0,
+          "aligned": 0,
+          "close_contact": 0,
+          "grasped": 0,
+          "lifted": 0,
+          "success": 0,
+          "grasp_then_goal": 0,
+          "stable": 0
+        },
+        "final_native": 0,
+        "native_without_grasp_steps": 0,
+        "stable_grasp_only": 0,
+        "median_final_mm": 33.12834186389939,
+        "median_nearest_mm": 33.126229773002805
+      },
+      "15000": {
+        "policy": "trained",
+        "trials": 30,
+        "unique_layouts": 1,
+        "recreated_after_activation": 0,
+        "wall_seconds": 67.34378822400004,
+        "checkpoint_sha256": "19fc1be0a2dd8f21c6bf57b538cd1ae4000fc0bfa17e1312a2ba9bc5d13a2e93",
+        "stage_counts": {
+          "approach": 0,
+          "aligned": 0,
+          "close_contact": 0,
+          "grasped": 0,
+          "lifted": 30,
+          "success": 0,
+          "grasp_then_goal": 0,
+          "stable": 0
+        },
+        "final_native": 0,
+        "native_without_grasp_steps": 0,
+        "stable_grasp_only": 0,
+        "median_final_mm": 85.09975561051108,
+        "median_nearest_mm": 36.72216562389215
+      },
+      "20000": {
+        "policy": "trained",
+        "trials": 30,
+        "unique_layouts": 1,
+        "recreated_after_activation": 29,
+        "wall_seconds": 109.66767294700003,
+        "checkpoint_sha256": "377653e9f78c131d544b7bee9cc9faa3b7888abb11fb7ec8d8831482a994ccd4",
+        "stage_counts": {
+          "approach": 0,
+          "aligned": 0,
+          "close_contact": 0,
+          "grasped": 0,
+          "lifted": 0,
+          "success": 0,
+          "grasp_then_goal": 0,
+          "stable": 0
+        },
+        "final_native": 0,
+        "native_without_grasp_steps": 0,
+        "stable_grasp_only": 0,
+        "median_final_mm": 49.19195142706446,
+        "median_nearest_mm": 33.522404042383585
+      }
+    }
+  },
+  "videos_verified": true
+}

@@ -1,0 +1,29 @@
+from pathlib import Path
+import os,sys,json
+D=Path(__file__).resolve().parent
+H=D.parent/'毕业设计'
+sys.path[:0]=[str(H/p) for p in ('1A/.deps','1A','1B','1B-HER','2-NeedlePick','2C-NeedlePick-Demo','3B-RandomLayout-DDPGBC')]
+from common import gym,DDPG,initialize,reset,forbid_oracle,np,torch,save_checkpoint,dimensions,bullet,digest
+from her_replay import AuditedSampler,repository_buffer,weights_digest
+from utils.general_utils import AttrDict
+from method import InspectedDDPGBC,prefill
+from agents.ddpgbc import DDPGBC
+import instrument
+seed=int(sys.argv[1])
+smoke=seed in (88001,88002)
+org=seed in (73501,73502,73503,88002)
+assert smoke or org or seed in (72411,72412,72413)
+if org:import org_adapter
+stage=H/('3B-RandomLayout-DDPGBC' if org else '2-Final')
+os.chdir(stage)
+cfg=json.loads((stage/'configs/protocol.json').read_text())
+manifest=json.loads((stage/'demonstrations/manifest.json').read_text())
+assert manifest['episodes']==manifest['full_success']==30
+for name,h in manifest['files'].items():assert digest(Path(name))==h,name
+assert cfg['env']==instrument.ENV
+if org:
+ cfg.update(demo_seeds=manifest['qualified_seeds'],train_seeds=[73501,73502,73503],test_seeds=list(range(730001,730101)))
+assert len(cfg['demo_seeds'])==30
+cfg.update(validation_seeds=cfg['validation_seeds'][:30 if org else 3],test_seeds=cfg['test_seeds'][:100 if org else 10])
+out=D/('pick_preflight' if '--prefill-check' in sys.argv else 'pick_runs')/str(seed);out.mkdir(exist_ok=True,parents=True)
+

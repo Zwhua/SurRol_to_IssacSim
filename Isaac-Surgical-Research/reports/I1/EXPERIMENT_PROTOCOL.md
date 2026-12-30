@@ -1,0 +1,12 @@
+# I1 实验协议与运行入口
+
+本次实际执行了主机探针、网络探针、固定资产解析、材质依赖读取、纯 Python 测试和被阻塞主机的启动门回放。以下 C、D 脚本已进行语法与配置核对，首次真实 GPU 执行仍可能暴露 API、渲染或初始化问题。[入口](../../scripts/i1/run_i1.sh) · [测试](../../tests/i1/test_offline.py) · [本机回放](../../runs/I1/20261130T111128-iCV9gz/gate-replay.log)
+
+1. 在获授权主机上用 `scripts/i1/00_host_probe.sh <新目录>` 和 `scripts/i1/network_probe.sh <同一目录>` 复核配置。确认显存和可用内存、同卡 RTX/Vulkan、驱动、SSD 与网络后，从本项目运行 `I1_HOST_REVIEWED=yes bash scripts/i1/run_i1.sh`。每次建立新的时间戳及随机后缀目录，自动重查主机条件。单进程顺序执行，各子进程设超时。需要系统组件时由管理员在项目外解决。遵循目标主机对 NVIDIA 软件条款的既有授权。
+2. B 检查独立 checkout 的固定提交并使用上游锁。导出环境、实际 Torch CUDA 和依赖。C1 运行包内 `isaacsim.exp.compatibility_check`，保存退出码、完整日志，并检查官方成功标志。验收时还须复阅显存、驱动、渲染、Kit 及未解决错误。[官方 Checker 结果说明](https://docs.isaacsim.omniverse.nvidia.com/6.2.0/installation/install_container.html)
+3. C2 创建 Z-up、米制舞台，在 0.6 m 高度放置边长 0.1 m、质量 1 kg 的方块，重力为 9.81 m/s²。地面顶面为零。物理频率为 120 Hz，预热在计数窗口外。每步检查引擎计数器恰加一并读取位姿、六维速度和地面接触力。要求跌落超过 0.4 m、出现明显负竖直速度及接触力，末 30 步质心高度距 0.05 m 小于 5 mm，各速度分量幅值小于 0.05。保存 300 行、实拍 PNG、后端和检查结果。[C2](../../scripts/i1/02_isaac_empty_scene.py) · [Sim 6.2 物理 API](https://docs.isaacsim.omniverse.nvidia.com/6.2.0/py/source/extensions/isaacsim.core.simulation_manager/docs/api.html)
+4. C3 以固定版 PhysxCfg 构造 SimulationCfg 和 launch_simulation，读取 manager 的模块、原生 tensor view、活动引擎、GPU dynamics、broadphase、solver 和 device。用 PhysX step 回调计时计数、核对 300 步和总时长。CPU 用于 Python 调度、文件序列化与读回；求解位置需要活动场景及运行日志共同证实。CPU 回退不满足本协议。[C3](../../scripts/i1/03_isaaclab_physx_smoke.py) · [固定 Lab 启动器](https://github.com/isaac-sim/IsaacLab/blob/e3f7d9ff1f5d7f8280de3ece9000b7117f66bcf4/source/isaaclab/isaaclab/app/sim_launcher.py)
+5. D1 在 Kit 中重新检查指纹和依赖，挂载原 USD 引用，按 ORBIT 普通重力 PSM_CFG 应用基座、初值与两组驱动，保留原资产。基座 z=0.15 m；插入 0.07 m，双爪 −0.09/+0.09 rad，其余五个旋转轴 0.01 rad。按 USD 的角度单位转换角驱动增益、角速度和目标。动态数量取物理 view 的元数据。逐项核对材质加载、舞台、灯光、相机、名称、限位、质量、惯性和关节读回。[固定 ORBIT 配置](https://github.com/orbit-surgical/orbit-surgical/blob/6e47534f7d412e4be523116f250c992a63146883/source/extensions/orbit.surgical.assets/orbit/surgical/assets/psm.py) · [本地配置](../../configs/i1/psm_smoke.yaml)
+6. D2/D3/D4 连续记录 300 个物理步的 q、qd、基座和各刚体变换，逐值检查有限。预设漂移报警为移动轴 5 mm、旋转轴 0.1 rad，作为静止保持的工程上界。每次 reset 在同一进程恢复固定基座、零速度、关节初值和静态目标，读回前后状态，再走一个真实物理步，连续三次。即时写回容差 1e−5（相应 m、rad、速度或无量纲姿态分量），用于浮点往返误差；不适用于步进后的动态偏差。头部无窗口相机生成 800×600 PNG，并人工检查机器人入镜和材质。录像可选，GUI 需要独立测试。[PSM 实验](../../scripts/i1/05_psm_smoke.py)
+
+C、D 在本机均没有运行记录。合规主机需保留原始日志及首个失败，核对物理求解错误、资产告警及时间序列后逐项更新验收表。仅有进程零退出码不足以给阶段判 PASS。

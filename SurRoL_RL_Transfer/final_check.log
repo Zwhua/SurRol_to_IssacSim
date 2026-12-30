@@ -1,0 +1,37 @@
+72411 verified 844 of 844 cycles 15200
+72412 verified 844 of 844 cycles 15200
+72413 verified 844 of 844 cycles 15200
+73501 verified 1240 of 1240 cycles 15200
+73502 verified 1240 of 1240 cycles 15200
+73503 verified 1240 of 1240 cycles 15200
+88001 checkpoints 4 episodes 2 max error 1.1920928955078125e-07
+88002 checkpoints 4 episodes 2 max error 1.1920928955078125e-07
+72411 checkpoints 10 episodes 44 max error 4.989560693502426e-07
+72412 checkpoints 10 episodes 44 max error 4.3213367462158203e-07
+72413 checkpoints 10 episodes 44 max error 5.066394805908203e-07
+73501 checkpoints 10 episodes 440 max error 1.7546117305755615e-06
+73502 checkpoints 10 episodes 440 max error 4.798173904418945e-06
+73503 checkpoints 10 episodes 440 max error 2.0265579223632812e-06
+88001 2 marker then eef delta xyz mm [-2.6000e-04  9.0000e-05 -1.7676e+00  5.0000e-05 -0.0000e+00  5.0000e-05] sd [3.e-05 0.e+00 0.e+00 0.e+00 0.e+00 0.e+00]
+88002 2 marker then eef delta xyz mm [-2.00000e-04  7.00000e-05 -1.76754e+00  5.00000e-05 -0.00000e+00
+  5.00000e-05] sd [4.0e-05 1.4e-04 3.0e-05 0.0e+00 0.0e+00 0.0e+00]
+72411 20 marker then eef delta xyz mm [-2.8000e-04  9.0000e-05 -1.7676e+00  5.0000e-05 -0.0000e+00  5.0000e-05] sd [1.e-05 0.e+00 0.e+00 0.e+00 0.e+00 0.e+00]
+72412 20 marker then eef delta xyz mm [-2.8000e-04  9.0000e-05 -1.7676e+00  5.0000e-05 -0.0000e+00  5.0000e-05] sd [1.e-05 0.e+00 0.e+00 0.e+00 0.e+00 0.e+00]
+72413 20 marker then eef delta xyz mm [-2.8000e-04  9.0000e-05 -1.7676e+00  5.0000e-05 -0.0000e+00  5.0000e-05] sd [2.e-05 0.e+00 0.e+00 0.e+00 0.e+00 0.e+00]
+73501 20 marker then eef delta xyz mm [-1.00000e-04  1.10000e-04 -1.76761e+00  5.00000e-05 -0.00000e+00
+  5.00000e-05] sd [1.8e-04 2.0e-04 8.0e-05 0.0e+00 0.0e+00 0.0e+00]
+73502 20 marker then eef delta xyz mm [-1.60000e-04  1.00000e-05 -1.76757e+00  5.00000e-05 -0.00000e+00
+  5.00000e-05] sd [1.5e-04 1.9e-04 7.0e-05 0.0e+00 0.0e+00 0.0e+00]
+73503 20 marker then eef delta xyz mm [-1.40000e-04  7.00000e-05 -1.76759e+00  5.00000e-05 -0.00000e+00
+  5.00000e-05] sd [1.8e-04 2.1e-04 6.0e-05 0.0e+00 0.0e+00 0.0e+00]
+{'seed': 72411, 'engine': 'B', 'phase': 'val', 'step': '5000', 'layout': '620001', 'xy_min_mm': 2.327414902169348, 'z_min_mm': 9.188079833984375, 'close_step': 1, 'xy_close_mm': 55.22088028309156, 'z_close_mm': 33.42466354370117, 'contact_frames': 1, 'both_frames': 0, 'joint_frames': 0, 'max_lift_mm': 0.8582115173339844, 'goal_frames': 0, 'full': '0'}
+{'seed': 72411, 'engine': 'I', 'phase': 'val', 'step': '5000', 'layout': '620001', 'xy_min_mm': 35.865794791624026, 'z_min_mm': 33.84300173836448, 'close_step': 34, 'xy_close_mm': 49.4581255043597, 'z_close_mm': 34.52564181404807, 'contact_frames': 0, 'both_frames': 0, 'joint_frames': 0, 'max_lift_mm': -2.38237873873004e-07, 'goal_frames': 0, 'full': '0'}
+{'seed': 72411, 'engine': 'B', 'phase': 'val', 'step': '10000', 'layout': '620001', 'xy_min_mm': 6.537956364873748, 'z_min_mm': 8.017683029174805, 'close_step': 1, 'xy_close_mm': 53.15241950093383, 'z_close_mm': 32.108116149902344, 'contact_frames': 43, 'both_frames': 4, 'joint_frames': 41, 'max_lift_mm': 30.855131149291992, 'goal_frames': 4, 'full': '0'}
+{'seed': 72411, 'engine': 'I', 'phase': 'val', 'step': '10000', 'layout': '620001', 'xy_min_mm': 35.72900687749734, 'z_min_mm': 43.67118777352073, 'close_step': 6, 'xy_close_mm': 50.87050327010773, 'z_close_mm': 59.231480971152564, 'contact_frames': 0, 'both_frames': 0, 'joint_frames': 0, 'max_lift_mm': -2.38237873873004e-07, 'goal_frames': 0, 'full': '0'}
+{'seed': 72411, 'engine': 'B', 'phase': 'val', 'step': '15000', 'layout': '620001', 'xy_min_mm': 2.4460052622406416, 'z_min_mm': 9.351205825805664, 'close_step': 1, 'xy_close_mm': 51.04896904441774, 'z_close_mm': 31.682538986206055, 'contact_frames': 44, 'both_frames': 44, 'joint_frames': 43, 'max_lift_mm': 32.576751708984375, 'goal_frames': 40, 'full': '1'}
+{'seed': 72411, 'engine': 'I', 'phase': 'val', 'step': '15000', 'layout': '620001', 'xy_min_mm': 23.800397385590248, 'z_min_mm': 2.177152052695533, 'close_step': 29, 'xy_close_mm': 49.28193832059256, 'z_close_mm': 3.237065687949439, 'contact_frames': 0, 'both_frames': 0, 'joint_frames': 0, 'max_lift_mm': -2.38237873873004e-07, 'goal_frames': 0, 'full': '0'}
+{'seed': 72411, 'engine': 'B', 'phase': 'val', 'step': '20000', 'layout': '620001', 'xy_min_mm': 5.087147369237308, 'z_min_mm': 8.316659927368164, 'close_step': 1, 'xy_close_mm': 54.02936250013311, 'z_close_mm': 31.840038299560547, 'contact_frames': 42, 'both_frames': 41, 'joint_frames': 40, 'max_lift_mm': 28.75080108642578, 'goal_frames': 37, 'full': '1'}
+{'seed': 72411, 'engine': 'I', 'phase': 'val', 'step': '20000', 'layout': '620001', 'xy_min_mm': 17.204042331502507, 'z_min_mm': 9.030589518323723, 'close_step': 1, 'xy_close_mm': 55.602058083822996, 'z_close_mm': 31.447371897474113, 'contact_frames': 0, 'both_frames': 0, 'joint_frames': 0, 'max_lift_mm': 1.329030219210381e-07, 'goal_frames': 0, 'full': '0'}
+
+2026年12月29日 7:37:49
+

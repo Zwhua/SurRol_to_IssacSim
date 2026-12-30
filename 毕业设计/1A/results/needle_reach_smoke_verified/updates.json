@@ -1,0 +1,2002 @@
+[
+  {
+    "critic_q": -0.014624007977545261,
+    "critic_target_q": -1.0124924182891846,
+    "critic_loss": 0.9958183169364929,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.14610719680786133,
+    "update": 1,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -0.1548358052968979,
+    "critic_target_q": -1.012304425239563,
+    "critic_loss": 0.735912024974823,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.28267988562583923,
+    "update": 2,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -0.3042082190513611,
+    "critic_target_q": -1.0143429040908813,
+    "critic_loss": 0.5071197748184204,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.45323747396469116,
+    "update": 3,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -0.47394025325775146,
+    "critic_target_q": -1.0153114795684814,
+    "critic_loss": 0.29873061180114746,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.6430987119674683,
+    "update": 4,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -0.7531960010528564,
+    "critic_target_q": -1.0190383195877075,
+    "critic_loss": 0.09061366319656372,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.9661028385162354,
+    "update": 5,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -1.0156385898590088,
+    "critic_target_q": -1.0218596458435059,
+    "critic_loss": 0.042830940335989,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.183280348777771,
+    "update": 6,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -1.2366673946380615,
+    "critic_target_q": -1.0232356786727905,
+    "critic_loss": 0.08552740514278412,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.2386873960494995,
+    "update": 7,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -1.395443081855774,
+    "critic_target_q": -1.0288128852844238,
+    "critic_loss": 0.17037484049797058,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.279226303100586,
+    "update": 8,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -1.3731906414031982,
+    "critic_target_q": -1.0323846340179443,
+    "critic_loss": 0.14275729656219482,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1870040893554688,
+    "update": 9,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -1.227439284324646,
+    "critic_target_q": -1.0317450761795044,
+    "critic_loss": 0.05234815925359726,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.0325798988342285,
+    "update": 10,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -1.1513609886169434,
+    "critic_target_q": -1.0427865982055664,
+    "critic_loss": 0.026154281571507454,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.9677449464797974,
+    "update": 11,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -1.0227875709533691,
+    "critic_target_q": -1.0425996780395508,
+    "critic_loss": 0.01066855899989605,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.8702557682991028,
+    "update": 12,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -0.9396606087684631,
+    "critic_target_q": -1.0459195375442505,
+    "critic_loss": 0.02130156010389328,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.8123807311058044,
+    "update": 13,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -0.8811593651771545,
+    "critic_target_q": -1.049410104751587,
+    "critic_loss": 0.0373484343290329,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.7799339294433594,
+    "update": 14,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -0.8510382771492004,
+    "critic_target_q": -1.0539166927337646,
+    "critic_loss": 0.04889335483312607,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.7889456152915955,
+    "update": 15,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -0.8206754922866821,
+    "critic_target_q": -1.0542995929718018,
+    "critic_loss": 0.06409041583538055,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.7724295258522034,
+    "update": 16,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -0.8523338437080383,
+    "critic_target_q": -1.0636121034622192,
+    "critic_loss": 0.05547250062227249,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.8283659815788269,
+    "update": 17,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -0.8755720257759094,
+    "critic_target_q": -1.0657669305801392,
+    "critic_loss": 0.045535895973443985,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.859747588634491,
+    "update": 18,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -0.9204386472702026,
+    "critic_target_q": -1.0653356313705444,
+    "critic_loss": 0.029915079474449158,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.9106172919273376,
+    "update": 19,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -0.9872466325759888,
+    "critic_target_q": -1.0737875699996948,
+    "critic_loss": 0.014473776333034039,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.979893684387207,
+    "update": 20,
+    "buffer_size": 150,
+    "episode": 3
+  },
+  {
+    "critic_q": -0.9979555606842041,
+    "critic_target_q": -1.0707839727401733,
+    "critic_loss": 0.029004491865634918,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.0030959844589233,
+    "update": 21,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.0672307014465332,
+    "critic_target_q": -1.0756375789642334,
+    "critic_loss": 0.03012276627123356,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.0739009380340576,
+    "update": 22,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.1343594789505005,
+    "critic_target_q": -1.082038402557373,
+    "critic_loss": 0.030256452038884163,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1008570194244385,
+    "update": 23,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.1860883235931396,
+    "critic_target_q": -1.0899194478988647,
+    "critic_loss": 0.03517504781484604,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1490806341171265,
+    "update": 24,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.1947425603866577,
+    "critic_target_q": -1.090089201927185,
+    "critic_loss": 0.03215587139129639,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1212513446807861,
+    "update": 25,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.2030287981033325,
+    "critic_target_q": -1.095546007156372,
+    "critic_loss": 0.02976848930120468,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1319763660430908,
+    "update": 26,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.23111093044281,
+    "critic_target_q": -1.104675054550171,
+    "critic_loss": 0.03622707724571228,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1332871913909912,
+    "update": 27,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.1570501327514648,
+    "critic_target_q": -1.1069270372390747,
+    "critic_loss": 0.012686182744801044,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.056423306465149,
+    "update": 28,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.126917839050293,
+    "critic_target_q": -1.1097536087036133,
+    "critic_loss": 0.013109046034514904,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.0323783159255981,
+    "update": 29,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.0608066320419312,
+    "critic_target_q": -1.1174947023391724,
+    "critic_loss": 0.010660981759428978,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.9841514229774475,
+    "update": 30,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.0645990371704102,
+    "critic_target_q": -1.118795394897461,
+    "critic_loss": 0.011064626276493073,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.9947447776794434,
+    "update": 31,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.0162208080291748,
+    "critic_target_q": -1.1257058382034302,
+    "critic_loss": 0.021350080147385597,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.9592888355255127,
+    "update": 32,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.0328285694122314,
+    "critic_target_q": -1.124945878982544,
+    "critic_loss": 0.019451146945357323,
+    "bacth_reward": -1.0,
+    "actor_loss": 0.999927282333374,
+    "update": 33,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.0648086071014404,
+    "critic_target_q": -1.1327316761016846,
+    "critic_loss": 0.015569397248327732,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.0364218950271606,
+    "update": 34,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.0591522455215454,
+    "critic_target_q": -1.1348543167114258,
+    "critic_loss": 0.017280301079154015,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.0347963571548462,
+    "update": 35,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.0955357551574707,
+    "critic_target_q": -1.1441068649291992,
+    "critic_loss": 0.015414498746395111,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.0799226760864258,
+    "update": 36,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.146937608718872,
+    "critic_target_q": -1.1397274732589722,
+    "critic_loss": 0.009271363727748394,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1098711490631104,
+    "update": 37,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.1419111490249634,
+    "critic_target_q": -1.1496015787124634,
+    "critic_loss": 0.008863295428454876,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.108911395072937,
+    "update": 38,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.1408201456069946,
+    "critic_target_q": -1.1503857374191284,
+    "critic_loss": 0.009454173035919666,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.088410496711731,
+    "update": 39,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.144803762435913,
+    "critic_target_q": -1.1519736051559448,
+    "critic_loss": 0.009135053493082523,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.10104238986969,
+    "update": 40,
+    "buffer_size": 200,
+    "episode": 4
+  },
+  {
+    "critic_q": -1.2012972831726074,
+    "critic_target_q": -1.154207706451416,
+    "critic_loss": 0.022932015359401703,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1600953340530396,
+    "update": 41,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.1394717693328857,
+    "critic_target_q": -1.1626983880996704,
+    "critic_loss": 0.022699927911162376,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.085505485534668,
+    "update": 42,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.1816521883010864,
+    "critic_target_q": -1.1662101745605469,
+    "critic_loss": 0.01449236087501049,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1082044839859009,
+    "update": 43,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.172308325767517,
+    "critic_target_q": -1.1695377826690674,
+    "critic_loss": 0.017406145110726357,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1145018339157104,
+    "update": 44,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.173398494720459,
+    "critic_target_q": -1.1731948852539062,
+    "critic_loss": 0.005406011827290058,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1245094537734985,
+    "update": 45,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.156684160232544,
+    "critic_target_q": -1.1777408123016357,
+    "critic_loss": 0.010117455385625362,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1055611371994019,
+    "update": 46,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.1580321788787842,
+    "critic_target_q": -1.1759823560714722,
+    "critic_loss": 0.010197341442108154,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1254395246505737,
+    "update": 47,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.1541619300842285,
+    "critic_target_q": -1.187785267829895,
+    "critic_loss": 0.009513607248663902,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1187541484832764,
+    "update": 48,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.1922208070755005,
+    "critic_target_q": -1.1958352327346802,
+    "critic_loss": 0.007721267640590668,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1671593189239502,
+    "update": 49,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.1727561950683594,
+    "critic_target_q": -1.1952283382415771,
+    "critic_loss": 0.012810640968382359,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1440500020980835,
+    "update": 50,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.1817718744277954,
+    "critic_target_q": -1.2057201862335205,
+    "critic_loss": 0.011270974762737751,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1471530199050903,
+    "update": 51,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.1804429292678833,
+    "critic_target_q": -1.1993807554244995,
+    "critic_loss": 0.012809251435101032,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1543056964874268,
+    "update": 52,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.208587408065796,
+    "critic_target_q": -1.2092503309249878,
+    "critic_loss": 0.010222298093140125,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1916097402572632,
+    "update": 53,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.2110321521759033,
+    "critic_target_q": -1.2193374633789062,
+    "critic_loss": 0.00788490567356348,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.171868920326233,
+    "update": 54,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.1778110265731812,
+    "critic_target_q": -1.2104837894439697,
+    "critic_loss": 0.008358480408787727,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1451196670532227,
+    "update": 55,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.2167890071868896,
+    "critic_target_q": -1.2226334810256958,
+    "critic_loss": 0.004817022010684013,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1810669898986816,
+    "update": 56,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.2229734659194946,
+    "critic_target_q": -1.2255829572677612,
+    "critic_loss": 0.00780800636857748,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1964932680130005,
+    "update": 57,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.2204071283340454,
+    "critic_target_q": -1.230617880821228,
+    "critic_loss": 0.006105476524680853,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1796510219573975,
+    "update": 58,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.2276045083999634,
+    "critic_target_q": -1.2311090230941772,
+    "critic_loss": 0.005540182814002037,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.180031180381775,
+    "update": 59,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.2612208127975464,
+    "critic_target_q": -1.2442715167999268,
+    "critic_loss": 0.007695510517805815,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.217522144317627,
+    "update": 60,
+    "buffer_size": 250,
+    "episode": 5
+  },
+  {
+    "critic_q": -1.2392253875732422,
+    "critic_target_q": -1.2351230382919312,
+    "critic_loss": 0.010696427896618843,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1985249519348145,
+    "update": 61,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.2464810609817505,
+    "critic_target_q": -1.2452919483184814,
+    "critic_loss": 0.009124909527599812,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.2019522190093994,
+    "update": 62,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.2349939346313477,
+    "critic_target_q": -1.2511440515518188,
+    "critic_loss": 0.008488385006785393,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.2030116319656372,
+    "update": 63,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.2266675233840942,
+    "critic_target_q": -1.248363971710205,
+    "critic_loss": 0.011498741805553436,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1941977739334106,
+    "update": 64,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.220636010169983,
+    "critic_target_q": -1.2525897026062012,
+    "critic_loss": 0.006386515684425831,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.2073566913604736,
+    "update": 65,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.221308708190918,
+    "critic_target_q": -1.2554876804351807,
+    "critic_loss": 0.007282990030944347,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.1920068264007568,
+    "update": 66,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.2546350955963135,
+    "critic_target_q": -1.2622466087341309,
+    "critic_loss": 0.005043633747845888,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.24397873878479,
+    "update": 67,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.2430875301361084,
+    "critic_target_q": -1.261993646621704,
+    "critic_loss": 0.006009153556078672,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.2278387546539307,
+    "update": 68,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.273935317993164,
+    "critic_target_q": -1.2728233337402344,
+    "critic_loss": 0.005265798419713974,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.258908987045288,
+    "update": 69,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.2852776050567627,
+    "critic_target_q": -1.2794039249420166,
+    "critic_loss": 0.007183734327554703,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.2578744888305664,
+    "update": 70,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.3051425218582153,
+    "critic_target_q": -1.2807925939559937,
+    "critic_loss": 0.009282782673835754,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.2737998962402344,
+    "update": 71,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.280901551246643,
+    "critic_target_q": -1.2772923707962036,
+    "critic_loss": 0.008792315609753132,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.2453781366348267,
+    "update": 72,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.2973177433013916,
+    "critic_target_q": -1.2866263389587402,
+    "critic_loss": 0.009018599055707455,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.253525972366333,
+    "update": 73,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.2812987565994263,
+    "critic_target_q": -1.2917883396148682,
+    "critic_loss": 0.004775578621774912,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.2384544610977173,
+    "update": 74,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.2763499021530151,
+    "critic_target_q": -1.294670820236206,
+    "critic_loss": 0.00384576921351254,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.2481951713562012,
+    "update": 75,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.2755593061447144,
+    "critic_target_q": -1.2983644008636475,
+    "critic_loss": 0.005104336887598038,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.2481801509857178,
+    "update": 76,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.2638870477676392,
+    "critic_target_q": -1.3000524044036865,
+    "critic_loss": 0.005505578592419624,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.2504013776779175,
+    "update": 77,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.2893056869506836,
+    "critic_target_q": -1.3097989559173584,
+    "critic_loss": 0.003483360167592764,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.2497515678405762,
+    "update": 78,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.3016492128372192,
+    "critic_target_q": -1.308016061782837,
+    "critic_loss": 0.0032051228918135166,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.2863370180130005,
+    "update": 79,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.3340983390808105,
+    "critic_target_q": -1.320943832397461,
+    "critic_loss": 0.0038476199842989445,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.2883139848709106,
+    "update": 80,
+    "buffer_size": 300,
+    "episode": 6
+  },
+  {
+    "critic_q": -1.3067067861557007,
+    "critic_target_q": -1.3180880546569824,
+    "critic_loss": 0.015847308561205864,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3028419017791748,
+    "update": 81,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.3275271654129028,
+    "critic_target_q": -1.3209055662155151,
+    "critic_loss": 0.009402202442288399,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3115673065185547,
+    "update": 82,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.31353759765625,
+    "critic_target_q": -1.322134017944336,
+    "critic_loss": 0.0064638834446668625,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.2898988723754883,
+    "update": 83,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.3285609483718872,
+    "critic_target_q": -1.325883150100708,
+    "critic_loss": 0.0036777618806809187,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.301239013671875,
+    "update": 84,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.3326276540756226,
+    "critic_target_q": -1.3406213521957397,
+    "critic_loss": 0.005236838478595018,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.297635555267334,
+    "update": 85,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.331165075302124,
+    "critic_target_q": -1.3449074029922485,
+    "critic_loss": 0.004427501931786537,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3040943145751953,
+    "update": 86,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.3236727714538574,
+    "critic_target_q": -1.340872049331665,
+    "critic_loss": 0.0036257230676710606,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.2864431142807007,
+    "update": 87,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.3128759860992432,
+    "critic_target_q": -1.3321858644485474,
+    "critic_loss": 0.006674154661595821,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.302817940711975,
+    "update": 88,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.3552063703536987,
+    "critic_target_q": -1.3429625034332275,
+    "critic_loss": 0.007074217777699232,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.326401710510254,
+    "update": 89,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.3373956680297852,
+    "critic_target_q": -1.3464505672454834,
+    "critic_loss": 0.006391467060893774,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3200379610061646,
+    "update": 90,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.3413355350494385,
+    "critic_target_q": -1.347785234451294,
+    "critic_loss": 0.00741899199783802,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3181835412979126,
+    "update": 91,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.3435331583023071,
+    "critic_target_q": -1.357391357421875,
+    "critic_loss": 0.0061326175928115845,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3249461650848389,
+    "update": 92,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.3765082359313965,
+    "critic_target_q": -1.360021948814392,
+    "critic_loss": 0.004191917832940817,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.352209448814392,
+    "update": 93,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.3632488250732422,
+    "critic_target_q": -1.36402428150177,
+    "critic_loss": 0.0038843699730932713,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3307723999023438,
+    "update": 94,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.3473055362701416,
+    "critic_target_q": -1.363755226135254,
+    "critic_loss": 0.0037806881591677666,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3302109241485596,
+    "update": 95,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.3740439414978027,
+    "critic_target_q": -1.3761436939239502,
+    "critic_loss": 0.004003768786787987,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.351230263710022,
+    "update": 96,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.3524307012557983,
+    "critic_target_q": -1.3745434284210205,
+    "critic_loss": 0.0045182593166828156,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3274149894714355,
+    "update": 97,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.3480799198150635,
+    "critic_target_q": -1.3727729320526123,
+    "critic_loss": 0.00461423909291625,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3379987478256226,
+    "update": 98,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.361602544784546,
+    "critic_target_q": -1.3709168434143066,
+    "critic_loss": 0.004893404897302389,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.349175214767456,
+    "update": 99,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.4152158498764038,
+    "critic_target_q": -1.3971503973007202,
+    "critic_loss": 0.004141280893236399,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3840570449829102,
+    "update": 100,
+    "buffer_size": 350,
+    "episode": 7
+  },
+  {
+    "critic_q": -1.3691898584365845,
+    "critic_target_q": -1.3742704391479492,
+    "critic_loss": 0.01062149927020073,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3443886041641235,
+    "update": 101,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.3775570392608643,
+    "critic_target_q": -1.3855535984039307,
+    "critic_loss": 0.01437344215810299,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3514220714569092,
+    "update": 102,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.3896777629852295,
+    "critic_target_q": -1.3979566097259521,
+    "critic_loss": 0.011661509051918983,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.356045126914978,
+    "update": 103,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.3816221952438354,
+    "critic_target_q": -1.3889892101287842,
+    "critic_loss": 0.009797567501664162,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3596115112304688,
+    "update": 104,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.369693636894226,
+    "critic_target_q": -1.395280122756958,
+    "critic_loss": 0.008808477781713009,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3501973152160645,
+    "update": 105,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.3965712785720825,
+    "critic_target_q": -1.4011887311935425,
+    "critic_loss": 0.0073213824070990086,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3718314170837402,
+    "update": 106,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.4238678216934204,
+    "critic_target_q": -1.4075405597686768,
+    "critic_loss": 0.008055121637880802,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3906382322311401,
+    "update": 107,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.396865725517273,
+    "critic_target_q": -1.4294188022613525,
+    "critic_loss": 0.007142706774175167,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3768645524978638,
+    "update": 108,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.393477439880371,
+    "critic_target_q": -1.4088261127471924,
+    "critic_loss": 0.005797889083623886,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3728421926498413,
+    "update": 109,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.402480959892273,
+    "critic_target_q": -1.4184470176696777,
+    "critic_loss": 0.005543449427932501,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3895832300186157,
+    "update": 110,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.4113826751708984,
+    "critic_target_q": -1.4182664155960083,
+    "critic_loss": 0.007192391436547041,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3911733627319336,
+    "update": 111,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.4240785837173462,
+    "critic_target_q": -1.429415225982666,
+    "critic_loss": 0.005981835070997477,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3958227634429932,
+    "update": 112,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.43753182888031,
+    "critic_target_q": -1.426905870437622,
+    "critic_loss": 0.0063398452475667,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4132031202316284,
+    "update": 113,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.4206385612487793,
+    "critic_target_q": -1.4297139644622803,
+    "critic_loss": 0.004793575033545494,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.3995881080627441,
+    "update": 114,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.4246691465377808,
+    "critic_target_q": -1.4346697330474854,
+    "critic_loss": 0.0038855383172631264,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4068619012832642,
+    "update": 115,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.4463770389556885,
+    "critic_target_q": -1.4432358741760254,
+    "critic_loss": 0.0044548725709319115,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.415091872215271,
+    "update": 116,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.452026128768921,
+    "critic_target_q": -1.454331636428833,
+    "critic_loss": 0.003920597489923239,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4170094728469849,
+    "update": 117,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.4231033325195312,
+    "critic_target_q": -1.442446231842041,
+    "critic_loss": 0.003929372411221266,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4023504257202148,
+    "update": 118,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.4653770923614502,
+    "critic_target_q": -1.4620821475982666,
+    "critic_loss": 0.0021397690288722515,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4437648057937622,
+    "update": 119,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.4347575902938843,
+    "critic_target_q": -1.445085048675537,
+    "critic_loss": 0.0036456570960581303,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4185314178466797,
+    "update": 120,
+    "buffer_size": 400,
+    "episode": 8
+  },
+  {
+    "critic_q": -1.4455026388168335,
+    "critic_target_q": -1.4575679302215576,
+    "critic_loss": 0.005441592074930668,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4367986917495728,
+    "update": 121,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.43442702293396,
+    "critic_target_q": -1.4558430910110474,
+    "critic_loss": 0.006098402198404074,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4283616542816162,
+    "update": 122,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.432244062423706,
+    "critic_target_q": -1.4440569877624512,
+    "critic_loss": 0.006266991142183542,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4183056354522705,
+    "update": 123,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.4572137594223022,
+    "critic_target_q": -1.452985167503357,
+    "critic_loss": 0.00735701946541667,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.447290301322937,
+    "update": 124,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.4697835445404053,
+    "critic_target_q": -1.4684172868728638,
+    "critic_loss": 0.005979024339467287,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4568787813186646,
+    "update": 125,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.4839389324188232,
+    "critic_target_q": -1.4715498685836792,
+    "critic_loss": 0.004607647191733122,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4481264352798462,
+    "update": 126,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.4460923671722412,
+    "critic_target_q": -1.4662537574768066,
+    "critic_loss": 0.00429667579010129,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4279407262802124,
+    "update": 127,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.4580979347229004,
+    "critic_target_q": -1.4735556840896606,
+    "critic_loss": 0.005206120200455189,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4411059617996216,
+    "update": 128,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.459969401359558,
+    "critic_target_q": -1.4764318466186523,
+    "critic_loss": 0.0037718734238296747,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4553704261779785,
+    "update": 129,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.4473143815994263,
+    "critic_target_q": -1.456193208694458,
+    "critic_loss": 0.004480474628508091,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4411238431930542,
+    "update": 130,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.5108097791671753,
+    "critic_target_q": -1.4860600233078003,
+    "critic_loss": 0.0031504810322076082,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4758200645446777,
+    "update": 131,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.4992166757583618,
+    "critic_target_q": -1.484157681465149,
+    "critic_loss": 0.004196906927973032,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4578367471694946,
+    "update": 132,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.4766796827316284,
+    "critic_target_q": -1.4877933263778687,
+    "critic_loss": 0.003994170110672712,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4455828666687012,
+    "update": 133,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.4689172506332397,
+    "critic_target_q": -1.5037236213684082,
+    "critic_loss": 0.003117314772680402,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.449134111404419,
+    "update": 134,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.489893913269043,
+    "critic_target_q": -1.5068786144256592,
+    "critic_loss": 0.0029015447944402695,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.481582522392273,
+    "update": 135,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.4999346733093262,
+    "critic_target_q": -1.506457805633545,
+    "critic_loss": 0.0021478706039488316,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4825729131698608,
+    "update": 136,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.5056978464126587,
+    "critic_target_q": -1.4970098733901978,
+    "critic_loss": 0.002035363344475627,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4924403429031372,
+    "update": 137,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.5189491510391235,
+    "critic_target_q": -1.5101871490478516,
+    "critic_loss": 0.0016175503842532635,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5062912702560425,
+    "update": 138,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.5261839628219604,
+    "critic_target_q": -1.5100696086883545,
+    "critic_loss": 0.0013115579495206475,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.488852858543396,
+    "update": 139,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.5235264301300049,
+    "critic_target_q": -1.5196195840835571,
+    "critic_loss": 0.001311917440034449,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4955443143844604,
+    "update": 140,
+    "buffer_size": 450,
+    "episode": 9
+  },
+  {
+    "critic_q": -1.4955190420150757,
+    "critic_target_q": -1.5161018371582031,
+    "critic_loss": 0.0024043763987720013,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.480149507522583,
+    "update": 141,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.509283185005188,
+    "critic_target_q": -1.5281318426132202,
+    "critic_loss": 0.002354641444981098,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4933369159698486,
+    "update": 142,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.5221692323684692,
+    "critic_target_q": -1.5341072082519531,
+    "critic_loss": 0.0021337149664759636,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5103957653045654,
+    "update": 143,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.5278395414352417,
+    "critic_target_q": -1.5312457084655762,
+    "critic_loss": 0.001296251779422164,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.529938817024231,
+    "update": 144,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.5487297773361206,
+    "critic_target_q": -1.5350664854049683,
+    "critic_loss": 0.0014061409747228026,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5269460678100586,
+    "update": 145,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.5512208938598633,
+    "critic_target_q": -1.5365663766860962,
+    "critic_loss": 0.0008789069252088666,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5324821472167969,
+    "update": 146,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.5512394905090332,
+    "critic_target_q": -1.5376147031784058,
+    "critic_loss": 0.0020385258831083775,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5167452096939087,
+    "update": 147,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.5265076160430908,
+    "critic_target_q": -1.5352582931518555,
+    "critic_loss": 0.001312141539528966,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.4917041063308716,
+    "update": 148,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.5232608318328857,
+    "critic_target_q": -1.5423662662506104,
+    "critic_loss": 0.0015730478335171938,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5135334730148315,
+    "update": 149,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.5334522724151611,
+    "critic_target_q": -1.5590531826019287,
+    "critic_loss": 0.0021846573799848557,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5213671922683716,
+    "update": 150,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.5780028104782104,
+    "critic_target_q": -1.5790671110153198,
+    "critic_loss": 0.001673912163823843,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5597084760665894,
+    "update": 151,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.5749133825302124,
+    "critic_target_q": -1.5670133829116821,
+    "critic_loss": 0.0012995295692235231,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.568604588508606,
+    "update": 152,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.5541880130767822,
+    "critic_target_q": -1.5492000579833984,
+    "critic_loss": 0.0015017036348581314,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5401179790496826,
+    "update": 153,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.5754622220993042,
+    "critic_target_q": -1.5612058639526367,
+    "critic_loss": 0.0014156122924759984,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5544761419296265,
+    "update": 154,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.5766645669937134,
+    "critic_target_q": -1.5728881359100342,
+    "critic_loss": 0.0013519892236217856,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.549516201019287,
+    "update": 155,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.5386780500411987,
+    "critic_target_q": -1.5562405586242676,
+    "critic_loss": 0.0015224949456751347,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5154736042022705,
+    "update": 156,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.5719146728515625,
+    "critic_target_q": -1.5780446529388428,
+    "critic_loss": 0.0006225645774975419,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5495620965957642,
+    "update": 157,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.5802273750305176,
+    "critic_target_q": -1.5871503353118896,
+    "critic_loss": 0.0005866166902706027,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5725165605545044,
+    "update": 158,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.5625983476638794,
+    "critic_target_q": -1.5690717697143555,
+    "critic_loss": 0.001046847435645759,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5628314018249512,
+    "update": 159,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.5878472328186035,
+    "critic_target_q": -1.5818861722946167,
+    "critic_loss": 0.0008311744895763695,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5781410932540894,
+    "update": 160,
+    "buffer_size": 500,
+    "episode": 10
+  },
+  {
+    "critic_q": -1.575120210647583,
+    "critic_target_q": -1.5774893760681152,
+    "critic_loss": 0.0008892414043657482,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5699043273925781,
+    "update": 161,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.5868170261383057,
+    "critic_target_q": -1.58999764919281,
+    "critic_loss": 0.0008239823509939015,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5796427726745605,
+    "update": 162,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.5991735458374023,
+    "critic_target_q": -1.5850656032562256,
+    "critic_loss": 0.0010586448479443789,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5762454271316528,
+    "update": 163,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.6081879138946533,
+    "critic_target_q": -1.6057692766189575,
+    "critic_loss": 0.0011841675732284784,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5836061239242554,
+    "update": 164,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.592055320739746,
+    "critic_target_q": -1.5979509353637695,
+    "critic_loss": 0.0010105179389938712,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5825726985931396,
+    "update": 165,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.5824166536331177,
+    "critic_target_q": -1.5918728113174438,
+    "critic_loss": 0.0007724203169345856,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5692366361618042,
+    "update": 166,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.5885313749313354,
+    "critic_target_q": -1.6049385070800781,
+    "critic_loss": 0.0009450545767322183,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5854207277297974,
+    "update": 167,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.6119576692581177,
+    "critic_target_q": -1.6117451190948486,
+    "critic_loss": 0.0005583571037277579,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6088656187057495,
+    "update": 168,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.6369521617889404,
+    "critic_target_q": -1.623011827468872,
+    "critic_loss": 0.001105215516872704,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6048637628555298,
+    "update": 169,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.604905128479004,
+    "critic_target_q": -1.6031354665756226,
+    "critic_loss": 0.0009201477514579892,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5927659273147583,
+    "update": 170,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.6286907196044922,
+    "critic_target_q": -1.624450445175171,
+    "critic_loss": 0.0004799526941496879,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.605507254600525,
+    "update": 171,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.6122194528579712,
+    "critic_target_q": -1.61527419090271,
+    "critic_loss": 0.0008364295936189592,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.5862350463867188,
+    "update": 172,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.633360505104065,
+    "critic_target_q": -1.6394317150115967,
+    "critic_loss": 0.0005839622463099658,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6104285717010498,
+    "update": 173,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.6265515089035034,
+    "critic_target_q": -1.6311461925506592,
+    "critic_loss": 0.0006631955038756132,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6074126958847046,
+    "update": 174,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.6154581308364868,
+    "critic_target_q": -1.6257925033569336,
+    "critic_loss": 0.0006936602294445038,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6052216291427612,
+    "update": 175,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.6486868858337402,
+    "critic_target_q": -1.6413496732711792,
+    "critic_loss": 0.0009553785785101354,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6300020217895508,
+    "update": 176,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.6405283212661743,
+    "critic_target_q": -1.639716386795044,
+    "critic_loss": 0.0007885918603278697,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.620725154876709,
+    "update": 177,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.6453248262405396,
+    "critic_target_q": -1.6442673206329346,
+    "critic_loss": 0.0005955402739346027,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6326146125793457,
+    "update": 178,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.6404489278793335,
+    "critic_target_q": -1.6405445337295532,
+    "critic_loss": 0.0003645778342615813,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.622399926185608,
+    "update": 179,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.6436902284622192,
+    "critic_target_q": -1.6511859893798828,
+    "critic_loss": 0.0006625833921134472,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6356306076049805,
+    "update": 180,
+    "buffer_size": 550,
+    "episode": 11
+  },
+  {
+    "critic_q": -1.6461504697799683,
+    "critic_target_q": -1.6445506811141968,
+    "critic_loss": 0.0019738241098821163,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6323060989379883,
+    "update": 181,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.6380444765090942,
+    "critic_target_q": -1.6504848003387451,
+    "critic_loss": 0.0032163080759346485,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6296662092208862,
+    "update": 182,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.640774130821228,
+    "critic_target_q": -1.6544283628463745,
+    "critic_loss": 0.0037178858183324337,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6397703886032104,
+    "update": 183,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.6469444036483765,
+    "critic_target_q": -1.6536039113998413,
+    "critic_loss": 0.003963785246014595,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6407068967819214,
+    "update": 184,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.6953903436660767,
+    "critic_target_q": -1.6672886610031128,
+    "critic_loss": 0.0024628706742078066,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.661706805229187,
+    "update": 185,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.6673693656921387,
+    "critic_target_q": -1.6646617650985718,
+    "critic_loss": 0.0017738818423822522,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6324886083602905,
+    "update": 186,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.6577404737472534,
+    "critic_target_q": -1.6671018600463867,
+    "critic_loss": 0.002033025259152055,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.628880500793457,
+    "update": 187,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.670114517211914,
+    "critic_target_q": -1.6898956298828125,
+    "critic_loss": 0.002155752619728446,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6455150842666626,
+    "update": 188,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.6493754386901855,
+    "critic_target_q": -1.680341362953186,
+    "critic_loss": 0.0025445413775742054,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6536586284637451,
+    "update": 189,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.6663225889205933,
+    "critic_target_q": -1.6749039888381958,
+    "critic_loss": 0.00191065005492419,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6796526908874512,
+    "update": 190,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.7217472791671753,
+    "critic_target_q": -1.6892640590667725,
+    "critic_loss": 0.0020811189897358418,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.699207067489624,
+    "update": 191,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.7188961505889893,
+    "critic_target_q": -1.6956679821014404,
+    "critic_loss": 0.0015827579190954566,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6770516633987427,
+    "update": 192,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.6944910287857056,
+    "critic_target_q": -1.6936461925506592,
+    "critic_loss": 0.0014993119984865189,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6636189222335815,
+    "update": 193,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.6725432872772217,
+    "critic_target_q": -1.6934397220611572,
+    "critic_loss": 0.0013706327881664038,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6465027332305908,
+    "update": 194,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.6736334562301636,
+    "critic_target_q": -1.6975220441818237,
+    "critic_loss": 0.0018341573886573315,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.67095947265625,
+    "update": 195,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.6849390268325806,
+    "critic_target_q": -1.699054479598999,
+    "critic_loss": 0.0011579071870073676,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.685545802116394,
+    "update": 196,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.736816167831421,
+    "critic_target_q": -1.730682611465454,
+    "critic_loss": 0.0009777108207345009,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.7262824773788452,
+    "update": 197,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.7542190551757812,
+    "critic_target_q": -1.7299211025238037,
+    "critic_loss": 0.0014137527905404568,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.7057931423187256,
+    "update": 198,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.7283251285552979,
+    "critic_target_q": -1.718475341796875,
+    "critic_loss": 0.0009085287456400692,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6881529092788696,
+    "update": 199,
+    "buffer_size": 600,
+    "episode": 12
+  },
+  {
+    "critic_q": -1.7087372541427612,
+    "critic_target_q": -1.7155122756958008,
+    "critic_loss": 0.001166085945442319,
+    "bacth_reward": -1.0,
+    "actor_loss": 1.6682403087615967,
+    "update": 200,
+    "buffer_size": 600,
+    "episode": 12
+  }
+]

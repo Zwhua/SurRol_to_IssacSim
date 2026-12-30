@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "task": "NeedlePickOrg3B-v0",
+  "layout_source": "3D-Final-Evaluation/TEST_LAYOUT_MANIFEST.json",
+  "layout_selection": "first 30 of original ordered 100, no outcome filtering",
+  "design": "exploratory independent subset",
+  "policies": [
+    "M0",
+    "M1"
+  ],
+  "actor_paths": [
+    "runs/lp4/portable/trained.npz",
+    "runs/lp5/models/M1.npz"
+  ],
+  "selected_updates": 100,
+  "primary_endpoint": "LP4 episode full",
+  "development_assessment": "LP5 combined gate FAIL",
+  "resource_rationale": "LP5 terminated at consecutive 959/693 MiB boundaries. LP6 initial Windows free physical memory 2009508 KiB.",
+  "matched_only": true,
+  "interval": "95% Wilson per marginal (independent geometry assumption)",
+  "test": "two-sided exact conditional McNemar; matched absolute risk difference",
+  "sample_changes_after_unsealing": false,
+  "update": false,
+  "exploration_noise": false,
+  "teacher_takeover": false,
+  "seed_tuning": false
+}

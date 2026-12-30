@@ -1,0 +1,28 @@
+﻿类别,复用层级,模块,证据路径相对项目根或state_based,阶段,验收关注点
+资产,适配,PSM URDF和随动结构,surrol/assets/psm/psm.urdf,I2,校验主动轴、mimic、刚体和端点，不复制 Bullet 关节下标
+资产,适配,ECM URDF和相机坐标,surrol/assets/ecm/ecm.urdf,I2/I9,对齐 RCM和TIP；相机外参独立验收
+资产,适配,视觉 Mesh和材质,evidence/asset_geometries.csv,I1/I2,检查依赖包和许可；保留网格相对尺寸
+资产,适配,PSM碰撞几何与两指,surrol/assets/psm/psm.urdf,I2/I4,标定凸体、接触材质和碰撞过滤
+资产,适配,40mm曲针与waypoint_1,surrol/assets/needle/needle_40mm.urdf,I3/I4,保留 marker、根和质心三种口径
+资产,适配,托盘垫层与台面,surrol/assets/tray/tray_pad.urdf,I3/I4,核对托盘分体碰撞和静态配套
+控制,直接复用,坐标与动作语义规范,surrol/tasks/psm_env_RL.py;surrol/tasks/psm_env.py,I2,等价比较世界增量、单位乘5、夹限、偏航、jaw边界
+控制,重新实现,PSM和ECM关节控制,surrol/robots/arm.py;surrol/robots/psm.py;surrol/robots/ecm.py,I2,Articulation、DLS或显式IK；检查关节映射、RCM与零位
+控制,适配,Oracle几何航点,surrol/tasks/needle_reach_RL.py;surrol/tasks/needle_pick_RL_2.py;surrol/tasks/needle_pick_org.py,I3/I4,迁移原始航点和推进阈值
+任务,重新实现,NeedleReach环境,surrol/tasks/needle_reach_RL.py,I3,7维状态，tip达成目标；锁偏航和夹爪
+任务,重新实现,固定NeedlePick环境,surrol/tasks/needle_pick_RL_2.py,I4,同一实际布局；19维状态
+任务,重新实现,org NeedlePick环境,surrol/tasks/needle_pick_org.py;3D-Final-Evaluation/org_adapter.py,I4,针位置、偏航、目标分布及分阶段评价
+任务,直接复用,历史布局及集合隔离,1B-Final/evaluation/test_layout_gate.json;3D-Final-Evaluation/TEST_LAYOUT_MANIFEST.json,I3–I5,读入封存档，映射实际几何；禁止以种子相同代替布局核对
+物理,重新实现,双指针接触传感器,2-NeedlePick/instrument.py,I4,碰到托盘或别的环境不得触发
+物理,重新实现,固定及org约束生命周期,surrol/tasks/psm_env_RL.py;surrol/tasks/psm_env.py,I4,保留各自建拆逻辑；独立检查约束身份和reset
+接口,适配,Gymnasium／GoalEnv适配,surrol/gym/surrol_env.py;surrol/gym/surrol_goalenv.py,I3,记录terminations/truncations与terminal observation
+接口,直接复用,稀疏奖励、成功和回合时间规格,surrol/tasks/psm_env_RL.py;surrol/gym/__init__.py,I3/I4,5mm严格小于、50步、保持窗口5
+学习,适配,DDPG,rl/agents/ddpg.py,I7,目标Q、软更新等单批数值对照
+学习,适配,HER目标重标记,rl/modules/replay_buffer.py,I7,同一env/回合future采样；ag_next重算
+学习,适配,BC-only,rl/agents/bc.py;2C-NeedlePick-Demo/train_demo.py,I7,保留HER目标与监督损失的分工
+学习,适配,DDPGBC双池更新,rl/agents/ddpgbc.py,I7,保留目标Critic、>=、示范权重及更新顺序
+推理,适配,Actor和Normalizer,1B-Final/evaluation/selection.json;3D-Final-Evaluation/MODEL_FREEZE_MANIFEST.json,I5,只读冻结文件，先离线动作数值，再开环和闭环
+数据,直接复用,历史原始示范和日志,2C-NeedlePick-Demo/demonstrations;3B-RandomLayout-DDPGBC/demonstrations,I5/I6,读取历史数据；标注域及实际独特布局数
+数据,适配,Isaac示范记录接口,2C-NeedlePick-Demo/demonstrations/manifest.json,I6,保留逐步及逐回合字段，独立采集并区分域
+评价,直接复用,分阶段及末五步汇总,2-NeedlePick/instrument.py;3D-Final-Evaluation/org_adapter.py,I3/I4,用同一指标定义、不同引擎的实际信号
+评价,适配,逐回合记录／视频和封存统计,3D-Final-Evaluation/evaluation;4-Graduation-Research-Summary/EVIDENCE_INDEX.md,I4/I5,记录引擎、seed和真实物理阶段，按试验单位抽样
+运行,重新实现,向量化克隆和接触隔离,RELATED_PROJECTS_COMPARISON.md,I8,单环境通过后对照并行性能和跨环境污染

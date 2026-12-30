@@ -1,0 +1,20 @@
+{
+ "assets/needle/meshes/needle_40mm_vhacd.obj": "8327b960be8f6292363688727ef28f57ffa7669f77365a254b1309081cd568f2",
+ "assets/psm/psm.urdf": "f43958f57bccede3b5ca8ba4dca0704285cc202f651ec0ddf77a7254bc509cac",
+ "assets/tray/tray_pad.urdf": "64fb78eaa3aed004c734ec5c37177d43579f7989b92b9999e99610b83673c825",
+ "demos.ps1": "d7f819fe8f56c570045fd0452ae8f6c6bc55b84c58ecec1752305a864d12c537",
+ "environments/configs/local/physics_only.kit": "99daa76e2b0b0eba315730f42a3951e57f6b41375ccbc6adde9ec9f9c3434e24",
+ "environments/configs/lp4/protocol.json": "91425850ba26f6673702240f889960d6f4adbbe6757ec5607911c602cb1bca72",
+ "environments/scripts/local/needle_reach.py": "c025f8c044a0c4c7836890fbf72e91c3e6e7bd5ae638d73c7a90ead8fd8defc3",
+ "environments/scripts/local/physics_only.py": "8ca54760743585a64dc444b7d5d98d8683ad8fefa502e3d908b7b76684bfb20d",
+ "environments/scripts/local/source_control.py": "cc5dda48c68e00304c4789e7b719374301252562671999609ea49f095630e55c",
+ "environments/scripts/lp1/grasp.py": "f5bee0a26419f98409e753a7d850fb6b1abd1efd4bfafc5f93f6031c295d5b48",
+ "environments/scripts/lp1/needle_pick.py": "6e420146515b07e234334948fb80b5b4c34df83c77a368f784ba4212348adb4a",
+ "environments/scripts/lp1/probe_contacts.py": "4170aac0903458e43d3ffe77c446352edd22f39a81f57c273fe4f9189118dd0d",
+ "environments/scripts/lp4/layouts.py": "727668dd4a0389cd23143ceef17095783493bf18142399a203a048d606aa4a87",
+ "environments/scripts/lp4/org_task.py": "e90f41ba8ca44bea1a40964922a6a46a4ec63ba5387b586173a99cff34b0b7f0",
+ "isaac.ps1": "57bb5142adbf6a1f9e10b4699eb23b78daf88740deb1b38a67fd4cae568abe45",
+ "kit.py": "ba87a2bf6311fb619536ebeba9b791311b134f7649cb42a1dabbe6a7fb6a537d",
+ "native_env.py": "598a26740bc4acbafd545d44c5208f0f6247d70663df31e6f3253924bdfc2675",
+ "psm.usdc": "c539dc63a4755b136ed903881b844b6d6c35c9d27be28636b1eeed33eb9d6602"
+}

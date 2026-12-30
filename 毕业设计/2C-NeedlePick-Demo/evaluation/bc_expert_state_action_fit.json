@@ -1,0 +1,38 @@
+{
+  "selected": 6000,
+  "nodes": {
+    "3000": {
+      "action_rmse": 0.05370540767890689,
+      "incorrect_jaw_steps": [
+        33
+      ],
+      "matching_layout_only": true
+    },
+    "6000": {
+      "action_rmse": 0.05645831715368839,
+      "incorrect_jaw_steps": [
+        33
+      ],
+      "matching_layout_only": true
+    },
+    "9000": {
+      "action_rmse": 0.056588019801711686,
+      "incorrect_jaw_steps": [
+        33
+      ],
+      "matching_layout_only": true
+    },
+    "12000": {
+      "action_rmse": 0.04391981777389365,
+      "incorrect_jaw_steps": [],
+      "matching_layout_only": true
+    },
+    "15000": {
+      "action_rmse": 0.05351428150020907,
+      "incorrect_jaw_steps": [
+        33
+      ],
+      "matching_layout_only": true
+    }
+  }
+}

@@ -1,0 +1,6 @@
+x initial 8.940695868098203e-07 maximum 3.976280360094004 first >1e-5 [5]
+a initial 5.096197e-06 maximum 1.405948 first >1e-5 [4]
+ag initial 2.996136294619589e-07 maximum 0.16303344224956362 first >1e-5 [7]
+contact initial 0.0 maximum 1.0 first >1e-5 [10]
+grasp frames 35.0 peak lift 32.6064504691842 return -17.0
+grasp frames 0.0 peak lift 3.958202290174073 return -50.0

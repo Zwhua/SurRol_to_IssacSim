@@ -1,0 +1,11 @@
+{
+  "verified_run": "needle_reach_1A_pass",
+  "earlier_training_runs": [
+    "needle_reach_smoke_s20261125",
+    "needle_reach_smoke_verified",
+    "needle_reach_1A_final"
+  ],
+  "identical_replay_arrays": 15,
+  "identical_sample_indices_and_update_metrics": true,
+  "scope": "同一机器与种子的训练重跑，早期运行用于解决检查点及录像兼容问题。"
+}

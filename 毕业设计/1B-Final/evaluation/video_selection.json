@@ -1,0 +1,30 @@
+{
+  "matched_member": 71254,
+  "matched_layout": 530002,
+  "videos": {
+    "success_71254": {
+      "group": "trained_71254",
+      "seed": 530002
+    },
+    "success_71255": {
+      "group": "trained_71255",
+      "seed": 530083
+    },
+    "success_71256": {
+      "group": "trained_71256",
+      "seed": 530051
+    },
+    "random": {
+      "group": "random",
+      "seed": 530002
+    },
+    "oracle": {
+      "group": "oracle",
+      "seed": 530002
+    },
+    "untrained_71254": {
+      "group": "untrained_71254",
+      "seed": 530002
+    }
+  }
+}
